@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0.0",
   "slug": "chess-com-rapid",
-  "generated_at": "2026-11-28T13:03:14Z",
-  "as_of": "2026-11-28T13:03:14Z",
+  "generated_at": "2026-11-28T20:57:18Z",
+  "as_of": "2026-11-28T20:57:18Z",
   "period": {
     "label": "live_rapid"
   },
@@ -80,7 +80,7 @@
       "rank": 6,
       "id": "Evandro_Barbosa",
       "name": "Evandro Amorim Barbosa",
-      "value": 2805.0,
+      "value": 2807.0,
       "unit": "rating",
       "meta": {
         "username": "Evandro_Barbosa",
@@ -520,6 +520,19 @@
     },
     {
       "rank": 40,
+      "id": "SpartanKing85",
+      "name": "SpartanKing85",
+      "value": 2685.0,
+      "unit": "rating",
+      "meta": {
+        "username": "SpartanKing85",
+        "title": null,
+        "country_url": "https://api.chess.com/pub/country/US",
+        "category": "live_rapid"
+      }
+    },
+    {
+      "rank": 41,
       "id": "Tchebytchev",
       "name": "Tchebytchev",
       "value": 2684.0,
@@ -532,7 +545,7 @@
       }
     },
     {
-      "rank": 41,
+      "rank": 42,
       "id": "TenisMaster",
       "name": "Yuniesky Quesada",
       "value": 2680.0,
@@ -545,7 +558,7 @@
       }
     },
     {
-      "rank": 42,
+      "rank": 43,
       "id": "grandmastergauri",
       "name": "Gauri Shankar",
       "value": 2680.0,
@@ -558,7 +571,7 @@
       }
     },
     {
-      "rank": 43,
+      "rank": 44,
       "id": "GMBenjaminBok",
       "name": "Benjamin Bok",
       "value": 2679.0,
@@ -571,7 +584,7 @@
       }
     },
     {
-      "rank": 44,
+      "rank": 45,
       "id": "knighthunter2026",
       "name": "Vidip Kona",
       "value": 2677.0,
@@ -584,7 +597,7 @@
       }
     },
     {
-      "rank": 45,
+      "rank": 46,
       "id": "PocketPivot",
       "name": "Michael de Verdier",
       "value": 2676.0,
@@ -597,7 +610,7 @@
       }
     },
     {
-      "rank": 46,
+      "rank": 47,
       "id": "gabber2011",
       "name": "Gabriel Petcu",
       "value": 2674.0,
@@ -610,7 +623,7 @@
       }
     },
     {
-      "rank": 47,
+      "rank": 48,
       "id": "masruri_rahman",
       "name": "Masruri Rahman",
       "value": 2674.0,
@@ -623,7 +636,7 @@
       }
     },
     {
-      "rank": 48,
+      "rank": 49,
       "id": "SharathRk6",
       "name": "Sharath Radhakrishnan",
       "value": 2673.0,
@@ -636,7 +649,7 @@
       }
     },
     {
-      "rank": 49,
+      "rank": 50,
       "id": "BLITZMASTER",
       "name": "Robby Adamson",
       "value": 2672.0,
@@ -647,26 +660,13 @@
         "country_url": "https://api.chess.com/pub/country/US",
         "category": "live_rapid"
       }
-    },
-    {
-      "rank": 50,
-      "id": "Galileo22",
-      "name": "Owen McCoy",
-      "value": 2672.0,
-      "unit": "rating",
-      "meta": {
-        "username": "Galileo22",
-        "title": "NM",
-        "country_url": "https://api.chess.com/pub/country/US",
-        "category": "live_rapid"
-      }
     }
   ],
   "source_fetched": [
     {
       "name": "Chess.com",
       "url": "https://api.chess.com/pub/leaderboards",
-      "fetched_at": "2026-11-28T13:03:14Z",
+      "fetched_at": "2026-11-28T20:57:18Z",
       "http_status": 200
     }
   ]
