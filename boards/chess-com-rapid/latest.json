@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0.0",
   "slug": "chess-com-rapid",
-  "generated_at": "2026-11-29T10:28:49Z",
-  "as_of": "2026-11-29T10:28:49Z",
+  "generated_at": "2026-11-29T19:17:32Z",
+  "as_of": "2026-11-29T19:17:32Z",
   "period": {
     "label": "live_rapid"
   },
@@ -171,7 +171,7 @@
       "rank": 13,
       "id": "GigaQuparadze",
       "name": "Giga Quparadze",
-      "value": 2755.0,
+      "value": 2757.0,
       "unit": "rating",
       "meta": {
         "username": "GigaQuparadze",
@@ -208,6 +208,19 @@
     },
     {
       "rank": 16,
+      "id": "Swiss_Fighter",
+      "name": "Gabriel Gähwiler",
+      "value": 2736.0,
+      "unit": "rating",
+      "meta": {
+        "username": "Swiss_Fighter",
+        "title": "IM",
+        "country_url": "https://api.chess.com/pub/country/CH",
+        "category": "live_rapid"
+      }
+    },
+    {
+      "rank": 17,
       "id": "FandiMazen",
       "name": "Mazen Fandi",
       "value": 2733.0,
@@ -216,19 +229,6 @@
         "username": "FandiMazen",
         "title": "FM",
         "country_url": "https://api.chess.com/pub/country/SY",
-        "category": "live_rapid"
-      }
-    },
-    {
-      "rank": 17,
-      "id": "Swiss_Fighter",
-      "name": "Gabriel Gähwiler",
-      "value": 2732.0,
-      "unit": "rating",
-      "meta": {
-        "username": "Swiss_Fighter",
-        "title": "IM",
-        "country_url": "https://api.chess.com/pub/country/CH",
         "category": "live_rapid"
       }
     },
@@ -299,6 +299,19 @@
     },
     {
       "rank": 23,
+      "id": "Semper-Vincit-100",
+      "name": "Semper-Vincit-100",
+      "value": 2713.0,
+      "unit": "rating",
+      "meta": {
+        "username": "Semper-Vincit-100",
+        "title": null,
+        "country_url": "https://api.chess.com/pub/country/UA",
+        "category": "live_rapid"
+      }
+    },
+    {
+      "rank": 24,
       "id": "LikeWater",
       "name": "Alexander Velikanov",
       "value": 2708.0,
@@ -311,7 +324,7 @@
       }
     },
     {
-      "rank": 24,
+      "rank": 25,
       "id": "last8pawns",
       "name": "William Summerfield",
       "value": 2705.0,
@@ -324,7 +337,7 @@
       }
     },
     {
-      "rank": 25,
+      "rank": 26,
       "id": "1800_strength",
       "name": "Dachey Lin",
       "value": 2702.0,
@@ -333,19 +346,6 @@
         "username": "1800_strength",
         "title": "FM",
         "country_url": "https://api.chess.com/pub/country/US",
-        "category": "live_rapid"
-      }
-    },
-    {
-      "rank": 26,
-      "id": "Semper-Vincit-100",
-      "name": "Semper-Vincit-100",
-      "value": 2701.0,
-      "unit": "rating",
-      "meta": {
-        "username": "Semper-Vincit-100",
-        "title": null,
-        "country_url": "https://api.chess.com/pub/country/UA",
         "category": "live_rapid"
       }
     },
@@ -520,19 +520,6 @@
     },
     {
       "rank": 40,
-      "id": "SpartanKing85",
-      "name": "SpartanKing85",
-      "value": 2685.0,
-      "unit": "rating",
-      "meta": {
-        "username": "SpartanKing85",
-        "title": null,
-        "country_url": "https://api.chess.com/pub/country/US",
-        "category": "live_rapid"
-      }
-    },
-    {
-      "rank": 41,
       "id": "Tchebytchev",
       "name": "Tchebytchev",
       "value": 2684.0,
@@ -545,7 +532,7 @@
       }
     },
     {
-      "rank": 42,
+      "rank": 41,
       "id": "GeneralZod",
       "name": "Joshua Alexander",
       "value": 2680.0,
@@ -558,7 +545,7 @@
       }
     },
     {
-      "rank": 43,
+      "rank": 42,
       "id": "TenisMaster",
       "name": "Yuniesky Quesada",
       "value": 2680.0,
@@ -571,7 +558,7 @@
       }
     },
     {
-      "rank": 44,
+      "rank": 43,
       "id": "grandmastergauri",
       "name": "Gauri Shankar",
       "value": 2680.0,
@@ -584,7 +571,7 @@
       }
     },
     {
-      "rank": 45,
+      "rank": 44,
       "id": "GMBenjaminBok",
       "name": "Benjamin Bok",
       "value": 2679.0,
@@ -597,7 +584,7 @@
       }
     },
     {
-      "rank": 46,
+      "rank": 45,
       "id": "knighthunter2026",
       "name": "Vidip Kona",
       "value": 2677.0,
@@ -610,7 +597,7 @@
       }
     },
     {
-      "rank": 47,
+      "rank": 46,
       "id": "PocketPivot",
       "name": "Michael de Verdier",
       "value": 2676.0,
@@ -619,6 +606,19 @@
         "username": "PocketPivot",
         "title": "FM",
         "country_url": "https://api.chess.com/pub/country/SE",
+        "category": "live_rapid"
+      }
+    },
+    {
+      "rank": 47,
+      "id": "SpartanKing85",
+      "name": "SpartanKing85",
+      "value": 2674.0,
+      "unit": "rating",
+      "meta": {
+        "username": "SpartanKing85",
+        "title": null,
+        "country_url": "https://api.chess.com/pub/country/US",
         "category": "live_rapid"
       }
     },
@@ -666,7 +666,7 @@
     {
       "name": "Chess.com",
       "url": "https://api.chess.com/pub/leaderboards",
-      "fetched_at": "2026-11-29T10:28:49Z",
+      "fetched_at": "2026-11-29T19:17:32Z",
       "http_status": 200
     }
   ]
