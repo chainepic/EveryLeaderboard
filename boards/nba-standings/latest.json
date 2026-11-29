@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0.0",
   "slug": "nba-standings",
-  "generated_at": "2026-11-28T20:57:21Z",
-  "as_of": "2026-11-28T20:57:21Z",
+  "generated_at": "2026-11-29T02:07:17Z",
+  "as_of": "2026-11-29T02:07:17Z",
   "period": {
     "label": "2026-27"
   },
@@ -285,14 +285,14 @@
       "rank": 19,
       "id": "19",
       "name": "Orlando Magic",
-      "value": 0.4118,
+      "value": 0.4444,
       "unit": "ratio",
       "meta": {
         "conference": "Eastern Conference",
         "conference_rank": 8,
-        "wins": 7.0,
+        "wins": 8.0,
         "losses": 10.0,
-        "games_behind": 7.5,
+        "games_behind": 7.0,
         "playoff_seed": 8.0
       }
     },
@@ -315,14 +315,14 @@
       "rank": 21,
       "id": "27",
       "name": "Washington Wizards",
-      "value": 0.3684,
+      "value": 0.35,
       "unit": "ratio",
       "meta": {
         "conference": "Eastern Conference",
         "conference_rank": 10,
         "wins": 7.0,
-        "losses": 12.0,
-        "games_behind": 8.5,
+        "losses": 13.0,
+        "games_behind": 9.0,
         "playoff_seed": 10.0
       }
     },
@@ -373,23 +373,23 @@
     },
     {
       "rank": 25,
-      "id": "30",
-      "name": "Charlotte Hornets",
-      "value": 0.2353,
+      "id": "17",
+      "name": "Brooklyn Nets",
+      "value": 0.2632,
       "unit": "ratio",
       "meta": {
         "conference": "Eastern Conference",
         "conference_rank": 13,
-        "wins": 4.0,
-        "losses": 13.0,
+        "wins": 5.0,
+        "losses": 14.0,
         "games_behind": 10.5,
         "playoff_seed": 13.0
       }
     },
     {
       "rank": 26,
-      "id": "17",
-      "name": "Brooklyn Nets",
+      "id": "30",
+      "name": "Charlotte Hornets",
       "value": 0.2222,
       "unit": "ratio",
       "meta": {
@@ -466,7 +466,7 @@
     {
       "name": "ESPN",
       "url": "https://site.web.api.espn.com/apis/v2/sports/basketball/nba/standings",
-      "fetched_at": "2026-11-28T20:57:21Z",
+      "fetched_at": "2026-11-29T02:07:17Z",
       "http_status": 200
     }
   ]
