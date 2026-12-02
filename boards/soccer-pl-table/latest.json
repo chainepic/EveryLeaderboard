@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0.0",
   "slug": "soccer-pl-table",
-  "generated_at": "2026-12-01T19:30:31Z",
-  "as_of": "2026-12-01T19:30:31Z",
+  "generated_at": "2026-12-02T16:11:34Z",
+  "as_of": "2026-12-02T16:11:34Z",
   "period": {
     "label": "2026-27 English Premier League"
   },
@@ -221,6 +221,22 @@
     },
     {
       "rank": 14,
+      "id": "388",
+      "name": "Coventry City",
+      "value": 15.0,
+      "unit": "pts",
+      "meta": {
+        "group": "2026-27 English Premier League",
+        "wins": 5.0,
+        "losses": 8.0,
+        "ties": 0.0,
+        "games_played": 13.0,
+        "goal_diff": -9.0,
+        "season": "2026-27 English Premier League"
+      }
+    },
+    {
+      "rank": 15,
       "id": "393",
       "name": "Nottingham Forest",
       "value": 12.0,
@@ -236,7 +252,7 @@
       }
     },
     {
-      "rank": 15,
+      "rank": 16,
       "id": "373",
       "name": "Ipswich Town",
       "value": 12.0,
@@ -244,26 +260,10 @@
       "meta": {
         "group": "2026-27 English Premier League",
         "wins": 3.0,
-        "losses": 6.0,
+        "losses": 7.0,
         "ties": 3.0,
-        "games_played": 12.0,
-        "goal_diff": -7.0,
-        "season": "2026-27 English Premier League"
-      }
-    },
-    {
-      "rank": 16,
-      "id": "388",
-      "name": "Coventry City",
-      "value": 12.0,
-      "unit": "pts",
-      "meta": {
-        "group": "2026-27 English Premier League",
-        "wins": 4.0,
-        "losses": 8.0,
-        "ties": 0.0,
-        "games_played": 12.0,
-        "goal_diff": -11.0,
+        "games_played": 13.0,
+        "goal_diff": -9.0,
         "season": "2026-27 English Premier League"
       }
     },
@@ -336,7 +336,7 @@
     {
       "name": "ESPN",
       "url": "https://site.web.api.espn.com/apis/v2/sports/soccer/eng.1/standings",
-      "fetched_at": "2026-12-01T19:30:31Z",
+      "fetched_at": "2026-12-02T16:11:34Z",
       "http_status": 200
     }
   ]

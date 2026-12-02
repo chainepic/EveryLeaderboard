@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0.0",
   "slug": "chess-com-rapid",
-  "generated_at": "2026-12-01T19:30:29Z",
-  "as_of": "2026-12-01T19:30:29Z",
+  "generated_at": "2026-12-02T16:11:32Z",
+  "as_of": "2026-12-02T16:11:32Z",
   "period": {
     "label": "live_rapid"
   },
@@ -169,6 +169,19 @@
     },
     {
       "rank": 13,
+      "id": "Swiss_Fighter",
+      "name": "Gabriel Gähwiler",
+      "value": 2746.0,
+      "unit": "rating",
+      "meta": {
+        "username": "Swiss_Fighter",
+        "title": "IM",
+        "country_url": "https://api.chess.com/pub/country/CH",
+        "category": "live_rapid"
+      }
+    },
+    {
+      "rank": 14,
       "id": "GigaQuparadze",
       "name": "Giga Quparadze",
       "value": 2743.0,
@@ -177,19 +190,6 @@
         "username": "GigaQuparadze",
         "title": "GM",
         "country_url": "https://api.chess.com/pub/country/GE",
-        "category": "live_rapid"
-      }
-    },
-    {
-      "rank": 14,
-      "id": "Swiss_Fighter",
-      "name": "Gabriel Gähwiler",
-      "value": 2741.0,
-      "unit": "rating",
-      "meta": {
-        "username": "Swiss_Fighter",
-        "title": "IM",
-        "country_url": "https://api.chess.com/pub/country/CH",
         "category": "live_rapid"
       }
     },
@@ -494,19 +494,6 @@
     },
     {
       "rank": 38,
-      "id": "ClydeHillKid",
-      "name": "Joseph Levine",
-      "value": 2690.0,
-      "unit": "rating",
-      "meta": {
-        "username": "ClydeHillKid",
-        "title": "IM",
-        "country_url": "https://api.chess.com/pub/country/US",
-        "category": "live_rapid"
-      }
-    },
-    {
-      "rank": 39,
       "id": "RaunakSadhwani2005",
       "name": "Raunak Sadhwani",
       "value": 2686.0,
@@ -519,7 +506,7 @@
       }
     },
     {
-      "rank": 40,
+      "rank": 39,
       "id": "chessdude",
       "name": "Daniel Sadzikowski",
       "value": 2686.0,
@@ -532,7 +519,7 @@
       }
     },
     {
-      "rank": 41,
+      "rank": 40,
       "id": "Tchebytchev",
       "name": "Tchebytchev",
       "value": 2684.0,
@@ -545,10 +532,10 @@
       }
     },
     {
-      "rank": 42,
+      "rank": 41,
       "id": "knighthunter2026",
       "name": "Vidip Kona",
-      "value": 2684.0,
+      "value": 2682.0,
       "unit": "rating",
       "meta": {
         "username": "knighthunter2026",
@@ -558,7 +545,7 @@
       }
     },
     {
-      "rank": 43,
+      "rank": 42,
       "id": "TenisMaster",
       "name": "Yuniesky Quesada",
       "value": 2680.0,
@@ -571,7 +558,7 @@
       }
     },
     {
-      "rank": 44,
+      "rank": 43,
       "id": "grandmastergauri",
       "name": "Gauri Shankar",
       "value": 2680.0,
@@ -584,7 +571,7 @@
       }
     },
     {
-      "rank": 45,
+      "rank": 44,
       "id": "GMBenjaminBok",
       "name": "Benjamin Bok",
       "value": 2679.0,
@@ -593,6 +580,19 @@
         "username": "GMBenjaminBok",
         "title": "GM",
         "country_url": "https://api.chess.com/pub/country/NL",
+        "category": "live_rapid"
+      }
+    },
+    {
+      "rank": 45,
+      "id": "ClydeHillKid",
+      "name": "Joseph Levine",
+      "value": 2679.0,
+      "unit": "rating",
+      "meta": {
+        "username": "ClydeHillKid",
+        "title": "IM",
+        "country_url": "https://api.chess.com/pub/country/US",
         "category": "live_rapid"
       }
     },
@@ -644,7 +644,7 @@
       "meta": {
         "username": "gabber2011",
         "title": "FM",
-        "country_url": "https://api.chess.com/pub/country/NR",
+        "country_url": "https://api.chess.com/pub/country/IT",
         "category": "live_rapid"
       }
     },
@@ -666,7 +666,7 @@
     {
       "name": "Chess.com",
       "url": "https://api.chess.com/pub/leaderboards",
-      "fetched_at": "2026-12-01T19:30:29Z",
+      "fetched_at": "2026-12-02T16:11:32Z",
       "http_status": 200
     }
   ]
