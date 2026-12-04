@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0.0",
   "slug": "soccer-pl-table",
-  "generated_at": "2026-12-03T18:14:03Z",
-  "as_of": "2026-12-03T18:14:03Z",
+  "generated_at": "2026-12-04T09:43:22Z",
+  "as_of": "2026-12-04T09:43:22Z",
   "period": {
     "label": "2026-27 English Premier League"
   },
@@ -125,6 +125,22 @@
     },
     {
       "rank": 8,
+      "id": "367",
+      "name": "Tottenham Hotspur",
+      "value": 19.0,
+      "unit": "pts",
+      "meta": {
+        "group": "2026-27 English Premier League",
+        "wins": 5.0,
+        "losses": 4.0,
+        "ties": 4.0,
+        "games_played": 13.0,
+        "goal_diff": 3.0,
+        "season": "2026-27 English Premier League"
+      }
+    },
+    {
+      "rank": 9,
       "id": "363",
       "name": "Chelsea",
       "value": 19.0,
@@ -140,7 +156,7 @@
       }
     },
     {
-      "rank": 9,
+      "rank": 10,
       "id": "361",
       "name": "Newcastle United",
       "value": 19.0,
@@ -152,22 +168,6 @@
         "ties": 4.0,
         "games_played": 13.0,
         "goal_diff": -1.0,
-        "season": "2026-27 English Premier League"
-      }
-    },
-    {
-      "rank": 10,
-      "id": "367",
-      "name": "Tottenham Hotspur",
-      "value": 18.0,
-      "unit": "pts",
-      "meta": {
-        "group": "2026-27 English Premier League",
-        "wins": 5.0,
-        "losses": 4.0,
-        "ties": 3.0,
-        "games_played": 12.0,
-        "goal_diff": 3.0,
         "season": "2026-27 English Premier League"
       }
     },
@@ -253,6 +253,22 @@
     },
     {
       "rank": 16,
+      "id": "370",
+      "name": "Fulham",
+      "value": 12.0,
+      "unit": "pts",
+      "meta": {
+        "group": "2026-27 English Premier League",
+        "wins": 2.0,
+        "losses": 5.0,
+        "ties": 6.0,
+        "games_played": 13.0,
+        "goal_diff": -3.0,
+        "season": "2026-27 English Premier League"
+      }
+    },
+    {
+      "rank": 17,
       "id": "373",
       "name": "Ipswich Town",
       "value": 12.0,
@@ -264,22 +280,6 @@
         "ties": 3.0,
         "games_played": 13.0,
         "goal_diff": -9.0,
-        "season": "2026-27 English Premier League"
-      }
-    },
-    {
-      "rank": 17,
-      "id": "370",
-      "name": "Fulham",
-      "value": 11.0,
-      "unit": "pts",
-      "meta": {
-        "group": "2026-27 English Premier League",
-        "wins": 2.0,
-        "losses": 5.0,
-        "ties": 5.0,
-        "games_played": 12.0,
-        "goal_diff": -3.0,
         "season": "2026-27 English Premier League"
       }
     },
@@ -336,7 +336,7 @@
     {
       "name": "ESPN",
       "url": "https://site.web.api.espn.com/apis/v2/sports/soccer/eng.1/standings",
-      "fetched_at": "2026-12-03T18:14:03Z",
+      "fetched_at": "2026-12-04T09:43:22Z",
       "http_status": 200
     }
   ]
