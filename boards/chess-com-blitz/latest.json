@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0.0",
   "slug": "chess-com-blitz",
-  "generated_at": "2026-12-04T19:08:36Z",
-  "as_of": "2026-12-04T19:08:36Z",
+  "generated_at": "2026-12-05T01:50:44Z",
+  "as_of": "2026-12-05T01:50:44Z",
   "period": {
     "label": "live_blitz"
   },
@@ -197,7 +197,7 @@
       "rank": 15,
       "id": "Konavets",
       "name": "Sam Sevian",
-      "value": 3271.0,
+      "value": 3261.0,
       "unit": "rating",
       "meta": {
         "username": "Konavets",
@@ -379,7 +379,7 @@
       "rank": 29,
       "id": "GMBrewChess",
       "name": "Brewington Hardaway",
-      "value": 3234.0,
+      "value": 3236.0,
       "unit": "rating",
       "meta": {
         "username": "GMBrewChess",
@@ -390,6 +390,19 @@
     },
     {
       "rank": 30,
+      "id": "0ck0_zapaxlo",
+      "name": "Khagan Ahmad",
+      "value": 3230.0,
+      "unit": "rating",
+      "meta": {
+        "username": "0ck0_zapaxlo",
+        "title": "IM",
+        "country_url": "https://api.chess.com/pub/country/AZ",
+        "category": "live_blitz"
+      }
+    },
+    {
+      "rank": 31,
       "id": "BillieKimbah",
       "name": "Maxim Matlakov",
       "value": 3224.0,
@@ -402,7 +415,7 @@
       }
     },
     {
-      "rank": 31,
+      "rank": 32,
       "id": "GHANDEEVAM2003",
       "name": "Arjun Erigaisi",
       "value": 3223.0,
@@ -415,7 +428,7 @@
       }
     },
     {
-      "rank": 32,
+      "rank": 33,
       "id": "LyonBeast",
       "name": "Maxime Vachier-Lagrave",
       "value": 3221.0,
@@ -428,7 +441,7 @@
       }
     },
     {
-      "rank": 33,
+      "rank": 34,
       "id": "TRadjabov",
       "name": "Teimour Radjabov",
       "value": 3219.0,
@@ -441,7 +454,7 @@
       }
     },
     {
-      "rank": 34,
+      "rank": 35,
       "id": "chess_master_8820",
       "name": "Radin Yadegar",
       "value": 3218.0,
@@ -454,7 +467,7 @@
       }
     },
     {
-      "rank": 35,
+      "rank": 36,
       "id": "amintabatabaei",
       "name": "Amin Tabatabaei",
       "value": 3217.0,
@@ -463,19 +476,6 @@
         "username": "amintabatabaei",
         "title": "GM",
         "country_url": "https://api.chess.com/pub/country/IR",
-        "category": "live_blitz"
-      }
-    },
-    {
-      "rank": 36,
-      "id": "0ck0_zapaxlo",
-      "name": "Khagan Ahmad",
-      "value": 3215.0,
-      "unit": "rating",
-      "meta": {
-        "username": "0ck0_zapaxlo",
-        "title": "IM",
-        "country_url": "https://api.chess.com/pub/country/AZ",
         "category": "live_blitz"
       }
     },
@@ -650,14 +650,14 @@
     },
     {
       "rank": 50,
-      "id": "Philippians46",
-      "name": "Andy Woodward",
-      "value": 3204.0,
+      "id": "IMaster_01",
+      "name": "Arda Camlar",
+      "value": 3203.0,
       "unit": "rating",
       "meta": {
-        "username": "Philippians46",
-        "title": "GM",
-        "country_url": "https://api.chess.com/pub/country/US",
+        "username": "IMaster_01",
+        "title": "IM",
+        "country_url": "https://api.chess.com/pub/country/TR",
         "category": "live_blitz"
       }
     }
@@ -666,7 +666,7 @@
     {
       "name": "Chess.com",
       "url": "https://api.chess.com/pub/leaderboards",
-      "fetched_at": "2026-12-04T19:08:36Z",
+      "fetched_at": "2026-12-05T01:50:44Z",
       "http_status": 200
     }
   ]
