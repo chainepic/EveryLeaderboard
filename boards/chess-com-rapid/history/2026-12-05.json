@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0.0",
   "slug": "chess-com-rapid",
-  "generated_at": "2026-12-05T10:46:35Z",
-  "as_of": "2026-12-05T10:46:35Z",
+  "generated_at": "2026-12-05T19:17:40Z",
+  "as_of": "2026-12-05T19:17:40Z",
   "period": {
     "label": "live_rapid"
   },
@@ -236,7 +236,7 @@
       "rank": 18,
       "id": "lethalspider7",
       "name": "lethalspider7",
-      "value": 2737.0,
+      "value": 2739.0,
       "unit": "rating",
       "meta": {
         "username": "lethalspider7",
@@ -390,6 +390,19 @@
     },
     {
       "rank": 30,
+      "id": "SashaMasha11",
+      "name": "SashaMasha11",
+      "value": 2702.0,
+      "unit": "rating",
+      "meta": {
+        "username": "SashaMasha11",
+        "title": null,
+        "country_url": "https://api.chess.com/pub/country/US",
+        "category": "live_rapid"
+      }
+    },
+    {
+      "rank": 31,
       "id": "WIDBIFS",
       "name": "Erik Obgolts",
       "value": 2701.0,
@@ -402,7 +415,7 @@
       }
     },
     {
-      "rank": 31,
+      "rank": 32,
       "id": "KNVB",
       "name": "Aman Hambleton",
       "value": 2701.0,
@@ -415,7 +428,7 @@
       }
     },
     {
-      "rank": 32,
+      "rank": 33,
       "id": "GeneralZod",
       "name": "Joshua Alexander",
       "value": 2701.0,
@@ -428,7 +441,7 @@
       }
     },
     {
-      "rank": 33,
+      "rank": 34,
       "id": "koziororo",
       "name": "Michal Koziorowicz",
       "value": 2700.0,
@@ -441,7 +454,7 @@
       }
     },
     {
-      "rank": 34,
+      "rank": 35,
       "id": "AnthonyWirig",
       "name": "Anthony Wirig",
       "value": 2700.0,
@@ -454,7 +467,7 @@
       }
     },
     {
-      "rank": 35,
+      "rank": 36,
       "id": "Aoitsukibluemoon",
       "name": "Wang Hao",
       "value": 2694.0,
@@ -467,7 +480,7 @@
       }
     },
     {
-      "rank": 36,
+      "rank": 37,
       "id": "Adept",
       "name": "Vladyslav Khil",
       "value": 2693.0,
@@ -475,19 +488,6 @@
       "meta": {
         "username": "Adept",
         "title": "NM",
-        "country_url": "https://api.chess.com/pub/country/US",
-        "category": "live_rapid"
-      }
-    },
-    {
-      "rank": 37,
-      "id": "SashaMasha11",
-      "name": "SashaMasha11",
-      "value": 2692.0,
-      "unit": "rating",
-      "meta": {
-        "username": "SashaMasha11",
-        "title": null,
         "country_url": "https://api.chess.com/pub/country/US",
         "category": "live_rapid"
       }
@@ -624,22 +624,9 @@
     },
     {
       "rank": 48,
-      "id": "SharathRk6",
-      "name": "Sharath Radhakrishnan",
-      "value": 2673.0,
-      "unit": "rating",
-      "meta": {
-        "username": "SharathRk6",
-        "title": "NM",
-        "country_url": "https://api.chess.com/pub/country/PM",
-        "category": "live_rapid"
-      }
-    },
-    {
-      "rank": 49,
       "id": "tacticaldeep",
       "name": "Praise God",
-      "value": 2673.0,
+      "value": 2675.0,
       "unit": "rating",
       "meta": {
         "username": "tacticaldeep",
@@ -649,7 +636,7 @@
       }
     },
     {
-      "rank": 50,
+      "rank": 49,
       "id": "BLITZMASTER",
       "name": "Robby Adamson",
       "value": 2672.0,
@@ -660,13 +647,26 @@
         "country_url": "https://api.chess.com/pub/country/US",
         "category": "live_rapid"
       }
+    },
+    {
+      "rank": 50,
+      "id": "Galileo22",
+      "name": "Owen McCoy",
+      "value": 2672.0,
+      "unit": "rating",
+      "meta": {
+        "username": "Galileo22",
+        "title": "NM",
+        "country_url": "https://api.chess.com/pub/country/US",
+        "category": "live_rapid"
+      }
     }
   ],
   "source_fetched": [
     {
       "name": "Chess.com",
       "url": "https://api.chess.com/pub/leaderboards",
-      "fetched_at": "2026-12-05T10:46:35Z",
+      "fetched_at": "2026-12-05T19:17:40Z",
       "http_status": 200
     }
   ]
