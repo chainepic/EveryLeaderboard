@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0.0",
   "slug": "chess-com-rapid",
-  "generated_at": "2026-12-06T01:43:09Z",
-  "as_of": "2026-12-06T01:43:09Z",
+  "generated_at": "2026-12-06T10:26:55Z",
+  "as_of": "2026-12-06T10:26:55Z",
   "period": {
     "label": "live_rapid"
   },
@@ -286,6 +286,19 @@
     },
     {
       "rank": 22,
+      "id": "ClydeHillKid",
+      "name": "Joseph Levine",
+      "value": 2719.0,
+      "unit": "rating",
+      "meta": {
+        "username": "ClydeHillKid",
+        "title": "IM",
+        "country_url": "https://api.chess.com/pub/country/US",
+        "category": "live_rapid"
+      }
+    },
+    {
+      "rank": 23,
       "id": "Nitzan_Steinberg",
       "name": "Nitzan Steinberg",
       "value": 2717.0,
@@ -298,7 +311,7 @@
       }
     },
     {
-      "rank": 23,
+      "rank": 24,
       "id": "Liindseeyy",
       "name": "Liindseeyy",
       "value": 2716.0,
@@ -311,26 +324,13 @@
       }
     },
     {
-      "rank": 24,
+      "rank": 25,
       "id": "JohnDanielBryantIII",
       "name": "John Daniel Bryant",
       "value": 2716.0,
       "unit": "rating",
       "meta": {
         "username": "JohnDanielBryantIII",
-        "title": "IM",
-        "country_url": "https://api.chess.com/pub/country/US",
-        "category": "live_rapid"
-      }
-    },
-    {
-      "rank": 25,
-      "id": "ClydeHillKid",
-      "name": "Joseph Levine",
-      "value": 2715.0,
-      "unit": "rating",
-      "meta": {
-        "username": "ClydeHillKid",
         "title": "IM",
         "country_url": "https://api.chess.com/pub/country/US",
         "category": "live_rapid"
@@ -624,6 +624,19 @@
     },
     {
       "rank": 48,
+      "id": "LSChess",
+      "name": "Logan Clark Shafer",
+      "value": 2676.0,
+      "unit": "rating",
+      "meta": {
+        "username": "LSChess",
+        "title": "FM",
+        "country_url": "https://api.chess.com/pub/country/US",
+        "category": "live_rapid"
+      }
+    },
+    {
+      "rank": 49,
       "id": "BLITZMASTER",
       "name": "Robby Adamson",
       "value": 2672.0,
@@ -636,7 +649,7 @@
       }
     },
     {
-      "rank": 49,
+      "rank": 50,
       "id": "Galileo22",
       "name": "Owen McCoy",
       "value": 2672.0,
@@ -647,26 +660,13 @@
         "country_url": "https://api.chess.com/pub/country/US",
         "category": "live_rapid"
       }
-    },
-    {
-      "rank": 50,
-      "id": "gabber2011",
-      "name": "Gabriel Petcu",
-      "value": 2671.0,
-      "unit": "rating",
-      "meta": {
-        "username": "gabber2011",
-        "title": "FM",
-        "country_url": "https://api.chess.com/pub/country/IT",
-        "category": "live_rapid"
-      }
     }
   ],
   "source_fetched": [
     {
       "name": "Chess.com",
       "url": "https://api.chess.com/pub/leaderboards",
-      "fetched_at": "2026-12-06T01:43:09Z",
+      "fetched_at": "2026-12-06T10:26:55Z",
       "http_status": 200
     }
   ]
