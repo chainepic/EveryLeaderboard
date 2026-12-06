@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0.0",
   "slug": "soccer-pl-table",
-  "generated_at": "2026-12-05T19:17:42Z",
-  "as_of": "2026-12-05T19:17:42Z",
+  "generated_at": "2026-12-06T01:43:11Z",
+  "as_of": "2026-12-06T01:43:11Z",
   "period": {
     "label": "2026-27 English Premier League"
   },
@@ -31,14 +31,14 @@
       "rank": 2,
       "id": "382",
       "name": "Manchester City",
-      "value": 26.0,
+      "value": 27.0,
       "unit": "pts",
       "meta": {
         "group": "2026-27 English Premier League",
         "wins": 8.0,
         "losses": 3.0,
-        "ties": 2.0,
-        "games_played": 13.0,
+        "ties": 3.0,
+        "games_played": 14.0,
         "goal_diff": 10.0,
         "season": "2026-27 English Premier League"
       }
@@ -63,14 +63,14 @@
       "rank": 4,
       "id": "331",
       "name": "Brighton & Hove Albion",
-      "value": 23.0,
+      "value": 24.0,
       "unit": "pts",
       "meta": {
         "group": "2026-27 English Premier League",
         "wins": 7.0,
         "losses": 4.0,
-        "ties": 2.0,
-        "games_played": 13.0,
+        "ties": 3.0,
+        "games_played": 14.0,
         "goal_diff": 16.0,
         "season": "2026-27 English Premier League"
       }
@@ -93,6 +93,22 @@
     },
     {
       "rank": 6,
+      "id": "337",
+      "name": "Brentford",
+      "value": 22.0,
+      "unit": "pts",
+      "meta": {
+        "group": "2026-27 English Premier League",
+        "wins": 5.0,
+        "losses": 2.0,
+        "ties": 7.0,
+        "games_played": 14.0,
+        "goal_diff": 13.0,
+        "season": "2026-27 English Premier League"
+      }
+    },
+    {
+      "rank": 7,
       "id": "363",
       "name": "Chelsea",
       "value": 22.0,
@@ -108,7 +124,7 @@
       }
     },
     {
-      "rank": 7,
+      "rank": 8,
       "id": "349",
       "name": "AFC Bournemouth",
       "value": 22.0,
@@ -120,22 +136,6 @@
         "ties": 4.0,
         "games_played": 14.0,
         "goal_diff": 3.0,
-        "season": "2026-27 English Premier League"
-      }
-    },
-    {
-      "rank": 8,
-      "id": "337",
-      "name": "Brentford",
-      "value": 21.0,
-      "unit": "pts",
-      "meta": {
-        "group": "2026-27 English Premier League",
-        "wins": 5.0,
-        "losses": 2.0,
-        "ties": 6.0,
-        "games_played": 13.0,
-        "goal_diff": 13.0,
         "season": "2026-27 English Premier League"
       }
     },
@@ -239,14 +239,14 @@
       "rank": 15,
       "id": "393",
       "name": "Nottingham Forest",
-      "value": 13.0,
+      "value": 14.0,
       "unit": "pts",
       "meta": {
         "group": "2026-27 English Premier League",
         "wins": 3.0,
         "losses": 6.0,
-        "ties": 4.0,
-        "games_played": 13.0,
+        "ties": 5.0,
+        "games_played": 14.0,
         "goal_diff": -5.0,
         "season": "2026-27 English Premier League"
       }
@@ -336,7 +336,7 @@
     {
       "name": "ESPN",
       "url": "https://site.web.api.espn.com/apis/v2/sports/soccer/eng.1/standings",
-      "fetched_at": "2026-12-05T19:17:42Z",
+      "fetched_at": "2026-12-06T01:43:11Z",
       "http_status": 200
     }
   ]
