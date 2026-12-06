@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0.0",
   "slug": "chess-com-rapid",
-  "generated_at": "2026-12-06T10:26:55Z",
-  "as_of": "2026-12-06T10:26:55Z",
+  "generated_at": "2026-12-06T19:18:15Z",
+  "as_of": "2026-12-06T19:18:15Z",
   "period": {
     "label": "live_rapid"
   },
@@ -273,6 +273,19 @@
     },
     {
       "rank": 21,
+      "id": "Nitzan_Steinberg",
+      "name": "Nitzan Steinberg",
+      "value": 2722.0,
+      "unit": "rating",
+      "meta": {
+        "username": "Nitzan_Steinberg",
+        "title": "GM",
+        "country_url": "https://api.chess.com/pub/country/IL",
+        "category": "live_rapid"
+      }
+    },
+    {
+      "rank": 22,
       "id": "Berardino",
       "name": "Diego Berardino",
       "value": 2720.0,
@@ -285,7 +298,7 @@
       }
     },
     {
-      "rank": 22,
+      "rank": 23,
       "id": "ClydeHillKid",
       "name": "Joseph Levine",
       "value": 2719.0,
@@ -294,19 +307,6 @@
         "username": "ClydeHillKid",
         "title": "IM",
         "country_url": "https://api.chess.com/pub/country/US",
-        "category": "live_rapid"
-      }
-    },
-    {
-      "rank": 23,
-      "id": "Nitzan_Steinberg",
-      "name": "Nitzan Steinberg",
-      "value": 2717.0,
-      "unit": "rating",
-      "meta": {
-        "username": "Nitzan_Steinberg",
-        "title": "GM",
-        "country_url": "https://api.chess.com/pub/country/IL",
         "category": "live_rapid"
       }
     },
@@ -377,6 +377,19 @@
     },
     {
       "rank": 29,
+      "id": "SashaMasha11",
+      "name": "SashaMasha11",
+      "value": 2704.0,
+      "unit": "rating",
+      "meta": {
+        "username": "SashaMasha11",
+        "title": null,
+        "country_url": "https://api.chess.com/pub/country/US",
+        "category": "live_rapid"
+      }
+    },
+    {
+      "rank": 30,
       "id": "1800_strength",
       "name": "Dachey Lin",
       "value": 2702.0,
@@ -384,19 +397,6 @@
       "meta": {
         "username": "1800_strength",
         "title": "FM",
-        "country_url": "https://api.chess.com/pub/country/US",
-        "category": "live_rapid"
-      }
-    },
-    {
-      "rank": 30,
-      "id": "SashaMasha11",
-      "name": "SashaMasha11",
-      "value": 2702.0,
-      "unit": "rating",
-      "meta": {
-        "username": "SashaMasha11",
-        "title": null,
         "country_url": "https://api.chess.com/pub/country/US",
         "category": "live_rapid"
       }
@@ -666,7 +666,7 @@
     {
       "name": "Chess.com",
       "url": "https://api.chess.com/pub/leaderboards",
-      "fetched_at": "2026-12-06T10:26:55Z",
+      "fetched_at": "2026-12-06T19:18:15Z",
       "http_status": 200
     }
   ]
