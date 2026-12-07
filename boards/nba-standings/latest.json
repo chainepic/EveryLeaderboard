@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0.0",
   "slug": "nba-standings",
-  "generated_at": "2026-12-07T01:53:16Z",
-  "as_of": "2026-12-07T01:53:16Z",
+  "generated_at": "2026-12-07T11:38:17Z",
+  "as_of": "2026-12-07T11:38:17Z",
   "period": {
     "label": "2026-27"
   },
@@ -45,14 +45,14 @@
       "rank": 3,
       "id": "13",
       "name": "Los Angeles Lakers",
-      "value": 0.7727,
+      "value": 0.7826,
       "unit": "ratio",
       "meta": {
         "conference": "Western Conference",
         "conference_rank": 3,
-        "wins": 17.0,
+        "wins": 18.0,
         "losses": 5.0,
-        "games_behind": 1.0,
+        "games_behind": 0.5,
         "playoff_seed": 3.0
       }
     },
@@ -75,14 +75,14 @@
       "rank": 5,
       "id": "16",
       "name": "Minnesota Timberwolves",
-      "value": 0.7391,
+      "value": 0.75,
       "unit": "ratio",
       "meta": {
         "conference": "Western Conference",
         "conference_rank": 4,
-        "wins": 17.0,
+        "wins": 18.0,
         "losses": 6.0,
-        "games_behind": 1.5,
+        "games_behind": 1.0,
         "playoff_seed": 4.0
       }
     },
@@ -180,14 +180,14 @@
       "rank": 12,
       "id": "7",
       "name": "Denver Nuggets",
-      "value": 0.55,
+      "value": 0.5714,
       "unit": "ratio",
       "meta": {
         "conference": "Western Conference",
         "conference_rank": 7,
-        "wins": 11.0,
+        "wins": 12.0,
         "losses": 9.0,
-        "games_behind": 6.0,
+        "games_behind": 5.5,
         "playoff_seed": 7.0
       }
     },
@@ -255,14 +255,14 @@
       "rank": 17,
       "id": "25",
       "name": "Oklahoma City Thunder",
-      "value": 0.5,
+      "value": 0.4783,
       "unit": "ratio",
       "meta": {
         "conference": "Western Conference",
         "conference_rank": 10,
         "wins": 11.0,
-        "losses": 11.0,
-        "games_behind": 7.0,
+        "losses": 12.0,
+        "games_behind": 7.5,
         "playoff_seed": 10.0
       }
     },
@@ -420,14 +420,14 @@
       "rank": 28,
       "id": "12",
       "name": "LA Clippers",
-      "value": 0.2381,
+      "value": 0.2273,
       "unit": "ratio",
       "meta": {
         "conference": "Western Conference",
         "conference_rank": 14,
         "wins": 5.0,
-        "losses": 16.0,
-        "games_behind": 12.5,
+        "losses": 17.0,
+        "games_behind": 13.0,
         "playoff_seed": 14.0
       }
     },
@@ -450,14 +450,14 @@
       "rank": 30,
       "id": "23",
       "name": "Sacramento Kings",
-      "value": 0.0952,
+      "value": 0.0909,
       "unit": "ratio",
       "meta": {
         "conference": "Western Conference",
         "conference_rank": 15,
         "wins": 2.0,
-        "losses": 19.0,
-        "games_behind": 15.5,
+        "losses": 20.0,
+        "games_behind": 16.0,
         "playoff_seed": 15.0
       }
     }
@@ -466,7 +466,7 @@
     {
       "name": "ESPN",
       "url": "https://site.web.api.espn.com/apis/v2/sports/basketball/nba/standings",
-      "fetched_at": "2026-12-07T01:53:16Z",
+      "fetched_at": "2026-12-07T11:38:17Z",
       "http_status": 200
     }
   ]
