@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0.0",
   "slug": "chess-com-rapid",
-  "generated_at": "2026-12-06T19:18:15Z",
-  "as_of": "2026-12-06T19:18:15Z",
+  "generated_at": "2026-12-07T01:53:14Z",
+  "as_of": "2026-12-07T01:53:14Z",
   "period": {
     "label": "live_rapid"
   },
@@ -286,6 +286,19 @@
     },
     {
       "rank": 22,
+      "id": "ClydeHillKid",
+      "name": "Joseph Levine",
+      "value": 2721.0,
+      "unit": "rating",
+      "meta": {
+        "username": "ClydeHillKid",
+        "title": "IM",
+        "country_url": "https://api.chess.com/pub/country/US",
+        "category": "live_rapid"
+      }
+    },
+    {
+      "rank": 23,
       "id": "Berardino",
       "name": "Diego Berardino",
       "value": 2720.0,
@@ -294,19 +307,6 @@
         "username": "Berardino",
         "title": "IM",
         "country_url": "https://api.chess.com/pub/country/BR",
-        "category": "live_rapid"
-      }
-    },
-    {
-      "rank": 23,
-      "id": "ClydeHillKid",
-      "name": "Joseph Levine",
-      "value": 2719.0,
-      "unit": "rating",
-      "meta": {
-        "username": "ClydeHillKid",
-        "title": "IM",
-        "country_url": "https://api.chess.com/pub/country/US",
         "category": "live_rapid"
       }
     },
@@ -340,7 +340,7 @@
       "rank": 26,
       "id": "linlin1812",
       "name": "Patrick Liu",
-      "value": 2711.0,
+      "value": 2715.0,
       "unit": "rating",
       "meta": {
         "username": "linlin1812",
@@ -507,6 +507,19 @@
     },
     {
       "rank": 39,
+      "id": "knighthunter2026",
+      "name": "Vidip Kona",
+      "value": 2688.0,
+      "unit": "rating",
+      "meta": {
+        "username": "knighthunter2026",
+        "title": "NM",
+        "country_url": "https://api.chess.com/pub/country/US",
+        "category": "live_rapid"
+      }
+    },
+    {
+      "rank": 40,
       "id": "RaunakSadhwani2005",
       "name": "Raunak Sadhwani",
       "value": 2686.0,
@@ -519,7 +532,7 @@
       }
     },
     {
-      "rank": 40,
+      "rank": 41,
       "id": "chessdude",
       "name": "Daniel Sadzikowski",
       "value": 2686.0,
@@ -532,7 +545,7 @@
       }
     },
     {
-      "rank": 41,
+      "rank": 42,
       "id": "Tchebytchev",
       "name": "Tchebytchev",
       "value": 2684.0,
@@ -545,26 +558,13 @@
       }
     },
     {
-      "rank": 42,
+      "rank": 43,
       "id": "last8pawns",
       "name": "William Summerfield",
       "value": 2684.0,
       "unit": "rating",
       "meta": {
         "username": "last8pawns",
-        "title": "NM",
-        "country_url": "https://api.chess.com/pub/country/US",
-        "category": "live_rapid"
-      }
-    },
-    {
-      "rank": 43,
-      "id": "knighthunter2026",
-      "name": "Vidip Kona",
-      "value": 2682.0,
-      "unit": "rating",
-      "meta": {
-        "username": "knighthunter2026",
         "title": "NM",
         "country_url": "https://api.chess.com/pub/country/US",
         "category": "live_rapid"
@@ -624,19 +624,6 @@
     },
     {
       "rank": 48,
-      "id": "LSChess",
-      "name": "Logan Clark Shafer",
-      "value": 2676.0,
-      "unit": "rating",
-      "meta": {
-        "username": "LSChess",
-        "title": "FM",
-        "country_url": "https://api.chess.com/pub/country/US",
-        "category": "live_rapid"
-      }
-    },
-    {
-      "rank": 49,
       "id": "BLITZMASTER",
       "name": "Robby Adamson",
       "value": 2672.0,
@@ -649,7 +636,7 @@
       }
     },
     {
-      "rank": 50,
+      "rank": 49,
       "id": "Galileo22",
       "name": "Owen McCoy",
       "value": 2672.0,
@@ -660,13 +647,26 @@
         "country_url": "https://api.chess.com/pub/country/US",
         "category": "live_rapid"
       }
+    },
+    {
+      "rank": 50,
+      "id": "gabber2011",
+      "name": "Gabriel Petcu",
+      "value": 2671.0,
+      "unit": "rating",
+      "meta": {
+        "username": "gabber2011",
+        "title": "FM",
+        "country_url": "https://api.chess.com/pub/country/IT",
+        "category": "live_rapid"
+      }
     }
   ],
   "source_fetched": [
     {
       "name": "Chess.com",
       "url": "https://api.chess.com/pub/leaderboards",
-      "fetched_at": "2026-12-06T19:18:15Z",
+      "fetched_at": "2026-12-07T01:53:14Z",
       "http_status": 200
     }
   ]
