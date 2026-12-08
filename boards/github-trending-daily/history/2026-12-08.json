@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0.0",
   "slug": "github-trending-daily",
-  "generated_at": "2026-12-08T02:05:44Z",
-  "as_of": "2026-12-08T02:05:44Z",
+  "generated_at": "2026-12-08T13:17:13Z",
+  "as_of": "2026-12-08T13:17:13Z",
   "period": {
     "label": "daily"
   },
@@ -13,241 +13,316 @@
   "items": [
     {
       "rank": 1,
-      "id": "RinDig/icm-architect",
-      "name": "RinDig/icm-architect",
-      "value": 1292.0,
-      "unit": "stars",
-      "meta": {
-        "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
-        "language": "Python",
-        "url": "https://github.com/RinDig/icm-architect",
-        "total_stars": 8542.0,
-        "forks": 777.0,
-        "since": "daily"
-      }
-    },
-    {
-      "rank": 2,
-      "id": "Niko1221/Strata",
-      "name": "Niko1221/Strata",
-      "value": 2847.0,
-      "unit": "stars",
-      "meta": {
-        "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
-        "language": "C++",
-        "url": "https://github.com/Niko1221/Strata",
-        "total_stars": 56000.0,
-        "forks": 6473.0,
-        "since": "daily"
-      }
-    },
-    {
-      "rank": 3,
-      "id": "bitcoin/bitcoin",
-      "name": "bitcoin/bitcoin",
-      "value": 573.0,
-      "unit": "stars",
-      "meta": {
-        "description": "Bitcoin Core integration/staging tree",
-        "language": "C++",
-        "url": "https://github.com/bitcoin/bitcoin",
-        "total_stars": 92030.0,
-        "forks": 39827.0,
-        "since": "daily"
-      }
-    },
-    {
-      "rank": 4,
-      "id": "thesysdev/openui",
-      "name": "thesysdev/openui",
-      "value": 1306.0,
-      "unit": "stars",
-      "meta": {
-        "description": "The Open Standard for Generative UI",
-        "language": "TypeScript",
-        "url": "https://github.com/thesysdev/openui",
-        "total_stars": 20425.0,
-        "forks": 1569.0,
-        "since": "daily"
-      }
-    },
-    {
-      "rank": 5,
-      "id": "Infisical/infisical",
-      "name": "Infisical/infisical",
-      "value": 582.0,
-      "unit": "stars",
-      "meta": {
-        "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
-        "language": "TypeScript",
-        "url": "https://github.com/Infisical/infisical",
-        "total_stars": 33011.0,
-        "forks": 2881.0,
-        "since": "daily"
-      }
-    },
-    {
-      "rank": 6,
-      "id": "jesdga95/basalt",
-      "name": "jesdga95/basalt",
-      "value": 304.0,
-      "unit": "stars",
-      "meta": {
-        "description": "Local inference engine optimized for NVIDIA Blackwell",
-        "language": "C++",
-        "url": "https://github.com/jesdga95/basalt",
-        "total_stars": 3955.0,
-        "forks": 747.0,
-        "since": "daily"
-      }
-    },
-    {
-      "rank": 7,
-      "id": "magnitudedev/magnitude",
-      "name": "magnitudedev/magnitude",
-      "value": 1026.0,
-      "unit": "stars",
-      "meta": {
-        "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
-        "language": "Rust",
-        "url": "https://github.com/magnitudedev/magnitude",
-        "total_stars": 11593.0,
-        "forks": 897.0,
-        "since": "daily"
-      }
-    },
-    {
-      "rank": 8,
-      "id": "unslothai/unsloth",
-      "name": "unslothai/unsloth",
-      "value": 483.0,
-      "unit": "stars",
-      "meta": {
-        "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
-        "language": "Python",
-        "url": "https://github.com/unslothai/unsloth",
-        "total_stars": 82052.0,
-        "forks": 7826.0,
-        "since": "daily"
-      }
-    },
-    {
-      "rank": 9,
-      "id": "jundot/omlx",
-      "name": "jundot/omlx",
-      "value": 305.0,
-      "unit": "stars",
-      "meta": {
-        "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
-        "language": "Python",
-        "url": "https://github.com/jundot/omlx",
-        "total_stars": 24988.0,
-        "forks": 2512.0,
-        "since": "daily"
-      }
-    },
-    {
-      "rank": 10,
-      "id": "lukasz-madon/awesome-remote-job",
-      "name": "lukasz-madon/awesome-remote-job",
-      "value": 1076.0,
-      "unit": "stars",
-      "meta": {
-        "description": "A curated list of awesome remote jobs and resources. Inspired by https://github.com/vinta/awesome-python",
-        "language": "",
-        "url": "https://github.com/lukasz-madon/awesome-remote-job",
-        "total_stars": 54077.0,
-        "forks": 5225.0,
-        "since": "daily"
-      }
-    },
-    {
-      "rank": 11,
-      "id": "flectar/mail",
-      "name": "flectar/mail",
-      "value": 268.0,
-      "unit": "stars",
-      "meta": {
-        "description": "Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle.",
-        "language": "Rust",
-        "url": "https://github.com/flectar/mail",
-        "total_stars": 2857.0,
-        "forks": 217.0,
-        "since": "daily"
-      }
-    },
-    {
-      "rank": 12,
-      "id": "jackwener/OpenCLI",
-      "name": "jackwener/OpenCLI",
-      "value": 217.0,
-      "unit": "stars",
-      "meta": {
-        "description": "Make Any Website into CLI & Use your logged-in browser by AI agent.",
-        "language": "JavaScript",
-        "url": "https://github.com/jackwener/OpenCLI",
-        "total_stars": 32121.0,
-        "forks": 3169.0,
-        "since": "daily"
-      }
-    },
-    {
-      "rank": 13,
       "id": "ChromeDevTools/chrome-devtools-mcp",
       "name": "ChromeDevTools/chrome-devtools-mcp",
-      "value": 432.0,
+      "value": 400.0,
       "unit": "stars",
       "meta": {
         "description": "Chrome DevTools for coding agents",
         "language": "TypeScript",
         "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
-        "total_stars": 61716.0,
-        "forks": 5172.0,
+        "total_stars": 61979.0,
+        "forks": 5242.0,
         "since": "daily"
       }
     },
     {
-      "rank": 14,
-      "id": "avelino/awesome-go",
-      "name": "avelino/awesome-go",
-      "value": 210.0,
+      "rank": 2,
+      "id": "helm/helm",
+      "name": "helm/helm",
+      "value": 17.0,
       "unit": "stars",
       "meta": {
-        "description": "A curated list of awesome Go frameworks, libraries and software",
+        "description": "The Kubernetes Package Manager",
         "language": "Go",
-        "url": "https://github.com/avelino/awesome-go",
-        "total_stars": 198140.0,
-        "forks": 13858.0,
+        "url": "https://github.com/helm/helm",
+        "total_stars": 30645.0,
+        "forks": 7969.0,
         "since": "daily"
       }
     },
     {
-      "rank": 15,
-      "id": "tt-a1i/archify",
-      "name": "tt-a1i/archify",
-      "value": 713.0,
+      "rank": 3,
+      "id": "RinDig/icm-architect",
+      "name": "RinDig/icm-architect",
+      "value": 1704.0,
       "unit": "stars",
       "meta": {
-        "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
-        "language": "JavaScript",
-        "url": "https://github.com/tt-a1i/archify",
-        "total_stars": 105266.0,
-        "forks": 7228.0,
+        "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+        "language": "Python",
+        "url": "https://github.com/RinDig/icm-architect",
+        "total_stars": 9557.0,
+        "forks": 904.0,
         "since": "daily"
       }
     },
     {
-      "rank": 16,
+      "rank": 4,
+      "id": "ruvnet/ruflo",
+      "name": "ruvnet/ruflo",
+      "value": 135.0,
+      "unit": "stars",
+      "meta": {
+        "description": "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated",
+        "language": "TypeScript",
+        "url": "https://github.com/ruvnet/ruflo",
+        "total_stars": 83177.0,
+        "forks": 9822.0,
+        "since": "daily"
+      }
+    },
+    {
+      "rank": 5,
+      "id": "prettier/prettier",
+      "name": "prettier/prettier",
+      "value": 17.0,
+      "unit": "stars",
+      "meta": {
+        "description": "Prettier is an opinionated code formatter.",
+        "language": "JavaScript",
+        "url": "https://github.com/prettier/prettier",
+        "total_stars": 52531.0,
+        "forks": 5080.0,
+        "since": "daily"
+      }
+    },
+    {
+      "rank": 6,
+      "id": "fluxcd/flux2",
+      "name": "fluxcd/flux2",
+      "value": 5.0,
+      "unit": "stars",
+      "meta": {
+        "description": "Open and extensible continuous delivery solution for Kubernetes. Powered by GitOps Toolkit.",
+        "language": "Go",
+        "url": "https://github.com/fluxcd/flux2",
+        "total_stars": 8598.0,
+        "forks": 843.0,
+        "since": "daily"
+      }
+    },
+    {
+      "rank": 7,
+      "id": "rohitg00/ai-engineering-from-scratch",
+      "name": "rohitg00/ai-engineering-from-scratch",
+      "value": 219.0,
+      "unit": "stars",
+      "meta": {
+        "description": "Learn AI Engineering! Learn it. Build it. Ship it for others.",
+        "language": "Python",
+        "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
+        "total_stars": 82131.0,
+        "forks": 14833.0,
+        "since": "daily"
+      }
+    },
+    {
+      "rank": 8,
+      "id": "thesysdev/openui",
+      "name": "thesysdev/openui",
+      "value": 1182.0,
+      "unit": "stars",
+      "meta": {
+        "description": "The Open Standard for Generative UI",
+        "language": "TypeScript",
+        "url": "https://github.com/thesysdev/openui",
+        "total_stars": 21151.0,
+        "forks": 1670.0,
+        "since": "daily"
+      }
+    },
+    {
+      "rank": 9,
+      "id": "elastic/elasticsearch",
+      "name": "elastic/elasticsearch",
+      "value": 40.0,
+      "unit": "stars",
+      "meta": {
+        "description": "Free and Open Source, Distributed, RESTful Search Engine",
+        "language": "Java",
+        "url": "https://github.com/elastic/elasticsearch",
+        "total_stars": 79000.0,
+        "forks": 26140.0,
+        "since": "daily"
+      }
+    },
+    {
+      "rank": 10,
+      "id": "nodejs/node",
+      "name": "nodejs/node",
+      "value": 79.0,
+      "unit": "stars",
+      "meta": {
+        "description": "Node.js JavaScript runtime ✨🐢🚀✨",
+        "language": "JavaScript",
+        "url": "https://github.com/nodejs/node",
+        "total_stars": 123673.0,
+        "forks": 37968.0,
+        "since": "daily"
+      }
+    },
+    {
+      "rank": 11,
+      "id": "magnitudedev/magnitude",
+      "name": "magnitudedev/magnitude",
+      "value": 1416.0,
+      "unit": "stars",
+      "meta": {
+        "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+        "language": "Rust",
+        "url": "https://github.com/magnitudedev/magnitude",
+        "total_stars": 12373.0,
+        "forks": 1034.0,
+        "since": "daily"
+      }
+    },
+    {
+      "rank": 12,
       "id": "BitterSecurity/Decepticon",
       "name": "BitterSecurity/Decepticon",
-      "value": 751.0,
+      "value": 713.0,
       "unit": "stars",
       "meta": {
         "description": "Autonomous Hacking Agent for Red Team",
         "language": "Python",
         "url": "https://github.com/BitterSecurity/Decepticon",
-        "total_stars": 8430.0,
-        "forks": 1679.0,
+        "total_stars": 8892.0,
+        "forks": 1789.0,
+        "since": "daily"
+      }
+    },
+    {
+      "rank": 13,
+      "id": "unslothai/unsloth",
+      "name": "unslothai/unsloth",
+      "value": 464.0,
+      "unit": "stars",
+      "meta": {
+        "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+        "language": "Python",
+        "url": "https://github.com/unslothai/unsloth",
+        "total_stars": 82347.0,
+        "forks": 7921.0,
+        "since": "daily"
+      }
+    },
+    {
+      "rank": 14,
+      "id": "rancher/rancher",
+      "name": "rancher/rancher",
+      "value": 2.0,
+      "unit": "stars",
+      "meta": {
+        "description": "Complete container management platform",
+        "language": "Go",
+        "url": "https://github.com/rancher/rancher",
+        "total_stars": 26132.0,
+        "forks": 3254.0,
+        "since": "daily"
+      }
+    },
+    {
+      "rank": 15,
+      "id": "goharbor/harbor",
+      "name": "goharbor/harbor",
+      "value": 22.0,
+      "unit": "stars",
+      "meta": {
+        "description": "Harbor is a CNCF graduated open-source container registry to manage container images and other OCI artifacts securely with policies, role-based access control, vulnerability scans and signing.",
+        "language": "Go",
+        "url": "https://github.com/goharbor/harbor",
+        "total_stars": 29888.0,
+        "forks": 5468.0,
+        "since": "daily"
+      }
+    },
+    {
+      "rank": 16,
+      "id": "zeux/meshoptimizer",
+      "name": "zeux/meshoptimizer",
+      "value": 60.0,
+      "unit": "stars",
+      "meta": {
+        "description": "Mesh optimization library that makes meshes smaller and faster to render",
+        "language": "C++",
+        "url": "https://github.com/zeux/meshoptimizer",
+        "total_stars": 9222.0,
+        "forks": 800.0,
+        "since": "daily"
+      }
+    },
+    {
+      "rank": 17,
+      "id": "jesdga95/basalt",
+      "name": "jesdga95/basalt",
+      "value": 616.0,
+      "unit": "stars",
+      "meta": {
+        "description": "Local inference engine optimized for NVIDIA Blackwell",
+        "language": "C++",
+        "url": "https://github.com/jesdga95/basalt",
+        "total_stars": 4350.0,
+        "forks": 853.0,
+        "since": "daily"
+      }
+    },
+    {
+      "rank": 18,
+      "id": "prometheus/prometheus",
+      "name": "prometheus/prometheus",
+      "value": 42.0,
+      "unit": "stars",
+      "meta": {
+        "description": "The Prometheus monitoring system and time series database.",
+        "language": "Go",
+        "url": "https://github.com/prometheus/prometheus",
+        "total_stars": 68308.0,
+        "forks": 11121.0,
+        "since": "daily"
+      }
+    },
+    {
+      "rank": 19,
+      "id": "grafana/loki",
+      "name": "grafana/loki",
+      "value": 28.0,
+      "unit": "stars",
+      "meta": {
+        "description": "Like Prometheus, but for logs.",
+        "language": "Go",
+        "url": "https://github.com/grafana/loki",
+        "total_stars": 29413.0,
+        "forks": 4246.0,
+        "since": "daily"
+      }
+    },
+    {
+      "rank": 20,
+      "id": "jackwener/OpenCLI",
+      "name": "jackwener/OpenCLI",
+      "value": 576.0,
+      "unit": "stars",
+      "meta": {
+        "description": "Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.",
+        "language": "JavaScript",
+        "url": "https://github.com/jackwener/OpenCLI",
+        "total_stars": 32525.0,
+        "forks": 3263.0,
+        "since": "daily"
+      }
+    },
+    {
+      "rank": 21,
+      "id": "andrewyng/openworker",
+      "name": "andrewyng/openworker",
+      "value": 241.0,
+      "unit": "stars",
+      "meta": {
+        "description": "",
+        "language": "Python",
+        "url": "https://github.com/andrewyng/openworker",
+        "total_stars": 21999.0,
+        "forks": 3266.0,
         "since": "daily"
       }
     }
@@ -256,7 +331,7 @@
     {
       "name": "isboyjc/github-trending-api",
       "url": "https://raw.githubusercontent.com/isboyjc/github-trending-api/main/data/daily/all.json",
-      "fetched_at": "2026-12-08T02:05:44Z",
+      "fetched_at": "2026-12-08T13:17:13Z",
       "http_status": 200
     }
   ]
