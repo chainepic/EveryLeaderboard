@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0.0",
   "slug": "soccer-ucl-table",
-  "generated_at": "2026-12-09T11:30:51Z",
-  "as_of": "2026-12-09T11:30:51Z",
+  "generated_at": "2026-12-10T03:09:31Z",
+  "as_of": "2026-12-10T03:09:31Z",
   "period": {
     "label": "2026-27 UEFA Champions League"
   },
@@ -13,6 +13,22 @@
   "items": [
     {
       "rank": 1,
+      "id": "86",
+      "name": "Real Madrid",
+      "value": 18.0,
+      "unit": "pts",
+      "meta": {
+        "group": "League Phase",
+        "wins": 6.0,
+        "losses": 0.0,
+        "ties": 0.0,
+        "games_played": 6.0,
+        "goal_diff": 12.0,
+        "season": "2026-27 UEFA Champions League"
+      }
+    },
+    {
+      "rank": 2,
       "id": "83",
       "name": "Barcelona",
       "value": 15.0,
@@ -24,22 +40,6 @@
         "ties": 0.0,
         "games_played": 6.0,
         "goal_diff": 12.0,
-        "season": "2026-27 UEFA Champions League"
-      }
-    },
-    {
-      "rank": 2,
-      "id": "86",
-      "name": "Real Madrid",
-      "value": 15.0,
-      "unit": "pts",
-      "meta": {
-        "group": "League Phase",
-        "wins": 5.0,
-        "losses": 0.0,
-        "ties": 0.0,
-        "games_played": 5.0,
-        "goal_diff": 10.0,
         "season": "2026-27 UEFA Champions League"
       }
     },
@@ -63,20 +63,52 @@
       "rank": 4,
       "id": "2572",
       "name": "Como",
-      "value": 12.0,
+      "value": 13.0,
       "unit": "pts",
       "meta": {
         "group": "League Phase",
         "wins": 4.0,
         "losses": 1.0,
-        "ties": 0.0,
-        "games_played": 5.0,
+        "ties": 1.0,
+        "games_played": 6.0,
         "goal_diff": 14.0,
         "season": "2026-27 UEFA Champions League"
       }
     },
     {
       "rank": 5,
+      "id": "244",
+      "name": "Real Betis",
+      "value": 13.0,
+      "unit": "pts",
+      "meta": {
+        "group": "League Phase",
+        "wins": 4.0,
+        "losses": 1.0,
+        "ties": 1.0,
+        "games_played": 6.0,
+        "goal_diff": 4.0,
+        "season": "2026-27 UEFA Champions League"
+      }
+    },
+    {
+      "rank": 6,
+      "id": "124",
+      "name": "Borussia Dortmund",
+      "value": 13.0,
+      "unit": "pts",
+      "meta": {
+        "group": "League Phase",
+        "wins": 4.0,
+        "losses": 1.0,
+        "ties": 1.0,
+        "games_played": 6.0,
+        "goal_diff": 3.0,
+        "season": "2026-27 UEFA Champions League"
+      }
+    },
+    {
+      "rank": 7,
       "id": "364",
       "name": "Liverpool",
       "value": 12.0,
@@ -84,42 +116,10 @@
       "meta": {
         "group": "League Phase",
         "wins": 4.0,
-        "losses": 1.0,
+        "losses": 2.0,
         "ties": 0.0,
-        "games_played": 5.0,
-        "goal_diff": 7.0,
-        "season": "2026-27 UEFA Champions League"
-      }
-    },
-    {
-      "rank": 6,
-      "id": "244",
-      "name": "Real Betis",
-      "value": 12.0,
-      "unit": "pts",
-      "meta": {
-        "group": "League Phase",
-        "wins": 4.0,
-        "losses": 1.0,
-        "ties": 0.0,
-        "games_played": 5.0,
-        "goal_diff": 4.0,
-        "season": "2026-27 UEFA Champions League"
-      }
-    },
-    {
-      "rank": 7,
-      "id": "359",
-      "name": "Arsenal",
-      "value": 11.0,
-      "unit": "pts",
-      "meta": {
-        "group": "League Phase",
-        "wins": 3.0,
-        "losses": 0.0,
-        "ties": 2.0,
-        "games_played": 5.0,
-        "goal_diff": 5.0,
+        "games_played": 6.0,
+        "goal_diff": 6.0,
         "season": "2026-27 UEFA Champions League"
       }
     },
@@ -141,6 +141,22 @@
     },
     {
       "rank": 9,
+      "id": "359",
+      "name": "Arsenal",
+      "value": 11.0,
+      "unit": "pts",
+      "meta": {
+        "group": "League Phase",
+        "wins": 3.0,
+        "losses": 1.0,
+        "ties": 2.0,
+        "games_played": 6.0,
+        "goal_diff": 3.0,
+        "season": "2026-27 UEFA Champions League"
+      }
+    },
+    {
+      "rank": 10,
       "id": "362",
       "name": "Aston Villa",
       "value": 10.0,
@@ -156,7 +172,7 @@
       }
     },
     {
-      "rank": 10,
+      "rank": 11,
       "id": "382",
       "name": "Manchester City",
       "value": 10.0,
@@ -168,22 +184,6 @@
         "ties": 1.0,
         "games_played": 6.0,
         "goal_diff": 4.0,
-        "season": "2026-27 UEFA Champions League"
-      }
-    },
-    {
-      "rank": 11,
-      "id": "124",
-      "name": "Borussia Dortmund",
-      "value": 10.0,
-      "unit": "pts",
-      "meta": {
-        "group": "League Phase",
-        "wins": 3.0,
-        "losses": 1.0,
-        "ties": 1.0,
-        "games_played": 5.0,
-        "goal_diff": 2.0,
         "season": "2026-27 UEFA Champions League"
       }
     },
@@ -212,15 +212,31 @@
       "meta": {
         "group": "League Phase",
         "wins": 3.0,
-        "losses": 2.0,
+        "losses": 3.0,
         "ties": 0.0,
-        "games_played": 5.0,
-        "goal_diff": 4.0,
+        "games_played": 6.0,
+        "goal_diff": 3.0,
         "season": "2026-27 UEFA Champions League"
       }
     },
     {
       "rank": 14,
+      "id": "437",
+      "name": "FC Porto",
+      "value": 9.0,
+      "unit": "pts",
+      "meta": {
+        "group": "League Phase",
+        "wins": 3.0,
+        "losses": 3.0,
+        "ties": 0.0,
+        "games_played": 6.0,
+        "goal_diff": 1.0,
+        "season": "2026-27 UEFA Champions League"
+      }
+    },
+    {
+      "rank": 15,
       "id": "570",
       "name": "Club Brugge",
       "value": 9.0,
@@ -236,7 +252,7 @@
       }
     },
     {
-      "rank": 15,
+      "rank": 16,
       "id": "102",
       "name": "Villarreal",
       "value": 9.0,
@@ -252,7 +268,23 @@
       }
     },
     {
-      "rank": 16,
+      "rank": 17,
+      "id": "436",
+      "name": "Fenerbahce",
+      "value": 9.0,
+      "unit": "pts",
+      "meta": {
+        "group": "League Phase",
+        "wins": 2.0,
+        "losses": 1.0,
+        "ties": 3.0,
+        "games_played": 6.0,
+        "goal_diff": -4.0,
+        "season": "2026-27 UEFA Champions League"
+      }
+    },
+    {
+      "rank": 18,
       "id": "132",
       "name": "Bayern Munich",
       "value": 8.0,
@@ -268,7 +300,23 @@
       }
     },
     {
-      "rank": 17,
+      "rank": 19,
+      "id": "1068",
+      "name": "Atlético Madrid",
+      "value": 8.0,
+      "unit": "pts",
+      "meta": {
+        "group": "League Phase",
+        "wins": 2.0,
+        "losses": 2.0,
+        "ties": 2.0,
+        "games_played": 6.0,
+        "goal_diff": 1.0,
+        "season": "2026-27 UEFA Champions League"
+      }
+    },
+    {
+      "rank": 20,
       "id": "360",
       "name": "Manchester United",
       "value": 8.0,
@@ -284,23 +332,39 @@
       }
     },
     {
-      "rank": 18,
-      "id": "436",
-      "name": "Fenerbahce",
-      "value": 8.0,
+      "rank": 21,
+      "id": "493",
+      "name": "Shakhtar Donetsk",
+      "value": 7.0,
       "unit": "pts",
       "meta": {
         "group": "League Phase",
         "wins": 2.0,
-        "losses": 1.0,
-        "ties": 2.0,
-        "games_played": 5.0,
-        "goal_diff": -4.0,
+        "losses": 3.0,
+        "ties": 1.0,
+        "games_played": 6.0,
+        "goal_diff": 2.0,
         "season": "2026-27 UEFA Champions League"
       }
     },
     {
-      "rank": 19,
+      "rank": 22,
+      "id": "4411",
+      "name": "LASK Linz",
+      "value": 7.0,
+      "unit": "pts",
+      "meta": {
+        "group": "League Phase",
+        "wins": 2.0,
+        "losses": 3.0,
+        "ties": 1.0,
+        "games_played": 6.0,
+        "goal_diff": 0.0,
+        "season": "2026-27 UEFA Champions League"
+      }
+    },
+    {
+      "rank": 23,
       "id": "134",
       "name": "VfB Stuttgart",
       "value": 7.0,
@@ -308,31 +372,15 @@
       "meta": {
         "group": "League Phase",
         "wins": 2.0,
-        "losses": 2.0,
+        "losses": 3.0,
         "ties": 1.0,
-        "games_played": 5.0,
-        "goal_diff": 1.0,
+        "games_played": 6.0,
+        "goal_diff": 0.0,
         "season": "2026-27 UEFA Champions League"
       }
     },
     {
-      "rank": 20,
-      "id": "1068",
-      "name": "Atlético Madrid",
-      "value": 7.0,
-      "unit": "pts",
-      "meta": {
-        "group": "League Phase",
-        "wins": 2.0,
-        "losses": 2.0,
-        "ties": 1.0,
-        "games_played": 5.0,
-        "goal_diff": 1.0,
-        "season": "2026-27 UEFA Champions League"
-      }
-    },
-    {
-      "rank": 21,
+      "rank": 24,
       "id": "510",
       "name": "Viking FK",
       "value": 7.0,
@@ -348,7 +396,7 @@
       }
     },
     {
-      "rank": 22,
+      "rank": 25,
       "id": "114",
       "name": "Napoli",
       "value": 7.0,
@@ -364,7 +412,7 @@
       }
     },
     {
-      "rank": 23,
+      "rank": 26,
       "id": "11420",
       "name": "RB Leipzig",
       "value": 7.0,
@@ -380,7 +428,23 @@
       }
     },
     {
-      "rank": 24,
+      "rank": 27,
+      "id": "166",
+      "name": "Lille",
+      "value": 7.0,
+      "unit": "pts",
+      "meta": {
+        "group": "League Phase",
+        "wins": 2.0,
+        "losses": 3.0,
+        "ties": 1.0,
+        "games_played": 6.0,
+        "goal_diff": -4.0,
+        "season": "2026-27 UEFA Champions League"
+      }
+    },
+    {
+      "rank": 28,
       "id": "2980",
       "name": "Bodo/Glimt",
       "value": 7.0,
@@ -388,15 +452,15 @@
       "meta": {
         "group": "League Phase",
         "wins": 2.0,
-        "losses": 2.0,
+        "losses": 3.0,
         "ties": 1.0,
-        "games_played": 5.0,
-        "goal_diff": -4.0,
+        "games_played": 6.0,
+        "goal_diff": -8.0,
         "season": "2026-27 UEFA Champions League"
       }
     },
     {
-      "rank": 25,
+      "rank": 29,
       "id": "104",
       "name": "AS Roma",
       "value": 6.0,
@@ -412,55 +476,39 @@
       }
     },
     {
-      "rank": 26,
-      "id": "4411",
-      "name": "LASK Linz",
+      "rank": 30,
+      "id": "175",
+      "name": "Lens",
       "value": 6.0,
       "unit": "pts",
       "meta": {
         "group": "League Phase",
         "wins": 2.0,
-        "losses": 3.0,
+        "losses": 4.0,
         "ties": 0.0,
-        "games_played": 5.0,
-        "goal_diff": 0.0,
+        "games_played": 6.0,
+        "goal_diff": -10.0,
         "season": "2026-27 UEFA Champions League"
       }
     },
     {
-      "rank": 27,
-      "id": "437",
-      "name": "FC Porto",
-      "value": 6.0,
-      "unit": "pts",
-      "meta": {
-        "group": "League Phase",
-        "wins": 2.0,
-        "losses": 3.0,
-        "ties": 0.0,
-        "games_played": 5.0,
-        "goal_diff": 0.0,
-        "season": "2026-27 UEFA Champions League"
-      }
-    },
-    {
-      "rank": 28,
-      "id": "493",
-      "name": "Shakhtar Donetsk",
-      "value": 4.0,
+      "rank": 31,
+      "id": "148",
+      "name": "PSV Eindhoven",
+      "value": 5.0,
       "unit": "pts",
       "meta": {
         "group": "League Phase",
         "wins": 1.0,
         "losses": 3.0,
-        "ties": 1.0,
-        "games_played": 5.0,
-        "goal_diff": -1.0,
+        "ties": 2.0,
+        "games_played": 6.0,
+        "goal_diff": -5.0,
         "season": "2026-27 UEFA Champions League"
       }
     },
     {
-      "rank": 29,
+      "rank": 32,
       "id": "494",
       "name": "Slavia Prague",
       "value": 4.0,
@@ -476,39 +524,7 @@
       }
     },
     {
-      "rank": 30,
-      "id": "166",
-      "name": "Lille",
-      "value": 4.0,
-      "unit": "pts",
-      "meta": {
-        "group": "League Phase",
-        "wins": 1.0,
-        "losses": 3.0,
-        "ties": 1.0,
-        "games_played": 5.0,
-        "goal_diff": -5.0,
-        "season": "2026-27 UEFA Champions League"
-      }
-    },
-    {
-      "rank": 31,
-      "id": "148",
-      "name": "PSV Eindhoven",
-      "value": 4.0,
-      "unit": "pts",
-      "meta": {
-        "group": "League Phase",
-        "wins": 1.0,
-        "losses": 3.0,
-        "ties": 1.0,
-        "games_played": 5.0,
-        "goal_diff": -5.0,
-        "season": "2026-27 UEFA Champions League"
-      }
-    },
-    {
-      "rank": 32,
+      "rank": 33,
       "id": "887",
       "name": "AEK Athens",
       "value": 4.0,
@@ -524,7 +540,7 @@
       }
     },
     {
-      "rank": 33,
+      "rank": 34,
       "id": "142",
       "name": "Feyenoord Rotterdam",
       "value": 3.0,
@@ -540,7 +556,7 @@
       }
     },
     {
-      "rank": 34,
+      "rank": 35,
       "id": "21922",
       "name": "Sabah FK",
       "value": 3.0,
@@ -556,22 +572,6 @@
       }
     },
     {
-      "rank": 35,
-      "id": "175",
-      "name": "Lens",
-      "value": 3.0,
-      "unit": "pts",
-      "meta": {
-        "group": "League Phase",
-        "wins": 1.0,
-        "losses": 4.0,
-        "ties": 0.0,
-        "games_played": 5.0,
-        "goal_diff": -14.0,
-        "season": "2026-27 UEFA Champions League"
-      }
-    },
-    {
       "rank": 36,
       "id": "521",
       "name": "Slovan Bratislava",
@@ -580,10 +580,10 @@
       "meta": {
         "group": "League Phase",
         "wins": 0.0,
-        "losses": 5.0,
+        "losses": 6.0,
         "ties": 0.0,
-        "games_played": 5.0,
-        "goal_diff": -18.0,
+        "games_played": 6.0,
+        "goal_diff": -21.0,
         "season": "2026-27 UEFA Champions League"
       }
     }
@@ -592,7 +592,7 @@
     {
       "name": "ESPN",
       "url": "https://site.web.api.espn.com/apis/v2/sports/soccer/uefa.champions/standings",
-      "fetched_at": "2026-12-09T11:30:51Z",
+      "fetched_at": "2026-12-10T03:09:31Z",
       "http_status": 200
     }
   ]

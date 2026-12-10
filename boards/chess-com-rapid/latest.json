@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0.0",
   "slug": "chess-com-rapid",
-  "generated_at": "2026-12-09T11:30:48Z",
-  "as_of": "2026-12-09T11:30:48Z",
+  "generated_at": "2026-12-10T03:09:26Z",
+  "as_of": "2026-12-10T03:09:26Z",
   "period": {
     "label": "live_rapid"
   },
@@ -494,19 +494,6 @@
     },
     {
       "rank": 38,
-      "id": "SashaMasha11",
-      "name": "SashaMasha11",
-      "value": 2692.0,
-      "unit": "rating",
-      "meta": {
-        "username": "SashaMasha11",
-        "title": null,
-        "country_url": "https://api.chess.com/pub/country/US",
-        "category": "live_rapid"
-      }
-    },
-    {
-      "rank": 39,
       "id": "PocketPivot",
       "name": "Michael de Verdier",
       "value": 2692.0,
@@ -519,7 +506,7 @@
       }
     },
     {
-      "rank": 40,
+      "rank": 39,
       "id": "JohnDanielBryantIII",
       "name": "John Daniel Bryant",
       "value": 2691.0,
@@ -532,7 +519,7 @@
       }
     },
     {
-      "rank": 41,
+      "rank": 40,
       "id": "RaunakSadhwani2005",
       "name": "Raunak Sadhwani",
       "value": 2686.0,
@@ -545,7 +532,7 @@
       }
     },
     {
-      "rank": 42,
+      "rank": 41,
       "id": "chessdude",
       "name": "Daniel Sadzikowski",
       "value": 2686.0,
@@ -554,6 +541,19 @@
         "username": "chessdude",
         "title": "GM",
         "country_url": "https://api.chess.com/pub/country/PL",
+        "category": "live_rapid"
+      }
+    },
+    {
+      "rank": 42,
+      "id": "SashaMasha11",
+      "name": "SashaMasha11",
+      "value": 2684.0,
+      "unit": "rating",
+      "meta": {
+        "username": "SashaMasha11",
+        "title": null,
+        "country_url": "https://api.chess.com/pub/country/US",
         "category": "live_rapid"
       }
     },
@@ -666,7 +666,7 @@
     {
       "name": "Chess.com",
       "url": "https://api.chess.com/pub/leaderboards",
-      "fetched_at": "2026-12-09T11:30:48Z",
+      "fetched_at": "2026-12-10T03:09:26Z",
       "http_status": 200
     }
   ]
