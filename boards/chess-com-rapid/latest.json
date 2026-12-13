@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0.0",
   "slug": "chess-com-rapid",
-  "generated_at": "2026-12-12T19:43:13Z",
-  "as_of": "2026-12-12T19:43:13Z",
+  "generated_at": "2026-12-13T08:37:12Z",
+  "as_of": "2026-12-13T08:37:12Z",
   "period": {
     "label": "live_rapid"
   },
@@ -171,7 +171,7 @@
       "rank": 13,
       "id": "Swiss_Fighter",
       "name": "Gabriel Gähwiler",
-      "value": 2753.0,
+      "value": 2752.0,
       "unit": "rating",
       "meta": {
         "username": "Swiss_Fighter",
@@ -197,7 +197,7 @@
       "rank": 15,
       "id": "lethalspider7",
       "name": "lethalspider7",
-      "value": 2743.0,
+      "value": 2741.0,
       "unit": "rating",
       "meta": {
         "username": "lethalspider7",
@@ -286,6 +286,19 @@
     },
     {
       "rank": 22,
+      "id": "linlin1812",
+      "name": "Patrick Liu",
+      "value": 2729.0,
+      "unit": "rating",
+      "meta": {
+        "username": "linlin1812",
+        "title": "FM",
+        "country_url": "https://api.chess.com/pub/country/US",
+        "category": "live_rapid"
+      }
+    },
+    {
+      "rank": 23,
       "id": "Nitzan_Steinberg",
       "name": "Nitzan Steinberg",
       "value": 2726.0,
@@ -294,19 +307,6 @@
         "username": "Nitzan_Steinberg",
         "title": "GM",
         "country_url": "https://api.chess.com/pub/country/IL",
-        "category": "live_rapid"
-      }
-    },
-    {
-      "rank": 23,
-      "id": "linlin1812",
-      "name": "Patrick Liu",
-      "value": 2725.0,
-      "unit": "rating",
-      "meta": {
-        "username": "linlin1812",
-        "title": "FM",
-        "country_url": "https://api.chess.com/pub/country/US",
         "category": "live_rapid"
       }
     },
@@ -325,6 +325,19 @@
     },
     {
       "rank": 25,
+      "id": "LikeWater",
+      "name": "Alexander Velikanov",
+      "value": 2716.0,
+      "unit": "rating",
+      "meta": {
+        "username": "LikeWater",
+        "title": "IM",
+        "country_url": "https://api.chess.com/pub/country/US",
+        "category": "live_rapid"
+      }
+    },
+    {
+      "rank": 26,
       "id": "69360420obama",
       "name": "69360420obama",
       "value": 2708.0,
@@ -333,19 +346,6 @@
         "username": "69360420obama",
         "title": null,
         "country_url": "https://api.chess.com/pub/country/SG",
-        "category": "live_rapid"
-      }
-    },
-    {
-      "rank": 26,
-      "id": "LikeWater",
-      "name": "Alexander Velikanov",
-      "value": 2708.0,
-      "unit": "rating",
-      "meta": {
-        "username": "LikeWater",
-        "title": "IM",
-        "country_url": "https://api.chess.com/pub/country/US",
         "category": "live_rapid"
       }
     },
@@ -533,19 +533,6 @@
     },
     {
       "rank": 41,
-      "id": "last8pawns",
-      "name": "William Summerfield",
-      "value": 2684.0,
-      "unit": "rating",
-      "meta": {
-        "username": "last8pawns",
-        "title": "NM",
-        "country_url": "https://api.chess.com/pub/country/US",
-        "category": "live_rapid"
-      }
-    },
-    {
-      "rank": 42,
       "id": "Tchebytchev",
       "name": "Tchebytchev",
       "value": 2682.0,
@@ -554,6 +541,19 @@
         "username": "Tchebytchev",
         "title": null,
         "country_url": "https://api.chess.com/pub/country/FR",
+        "category": "live_rapid"
+      }
+    },
+    {
+      "rank": 42,
+      "id": "last8pawns",
+      "name": "William Summerfield",
+      "value": 2682.0,
+      "unit": "rating",
+      "meta": {
+        "username": "last8pawns",
+        "title": "NM",
+        "country_url": "https://api.chess.com/pub/country/US",
         "category": "live_rapid"
       }
     },
@@ -611,19 +611,6 @@
     },
     {
       "rank": 47,
-      "id": "GeneralZod",
-      "name": "Joshua Alexander",
-      "value": 2679.0,
-      "unit": "rating",
-      "meta": {
-        "username": "GeneralZod",
-        "title": "NM",
-        "country_url": "https://api.chess.com/pub/country/US",
-        "category": "live_rapid"
-      }
-    },
-    {
-      "rank": 48,
       "id": "BLITZMASTER",
       "name": "Robby Adamson",
       "value": 2672.0,
@@ -636,7 +623,7 @@
       }
     },
     {
-      "rank": 49,
+      "rank": 48,
       "id": "Galileo22",
       "name": "Owen McCoy",
       "value": 2672.0,
@@ -649,7 +636,7 @@
       }
     },
     {
-      "rank": 50,
+      "rank": 49,
       "id": "gabber2011",
       "name": "Gabriel Petcu",
       "value": 2671.0,
@@ -660,13 +647,26 @@
         "country_url": "https://api.chess.com/pub/country/IT",
         "category": "live_rapid"
       }
+    },
+    {
+      "rank": 50,
+      "id": "jefferyx",
+      "name": "Jeffery Xiong",
+      "value": 2671.0,
+      "unit": "rating",
+      "meta": {
+        "username": "jefferyx",
+        "title": "GM",
+        "country_url": "https://api.chess.com/pub/country/US",
+        "category": "live_rapid"
+      }
     }
   ],
   "source_fetched": [
     {
       "name": "Chess.com",
       "url": "https://api.chess.com/pub/leaderboards",
-      "fetched_at": "2026-12-12T19:43:13Z",
+      "fetched_at": "2026-12-13T08:37:12Z",
       "http_status": 200
     }
   ]
