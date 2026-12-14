@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0.0",
   "slug": "chess-com-rapid",
-  "generated_at": "2026-12-14T00:58:39Z",
-  "as_of": "2026-12-14T00:58:39Z",
+  "generated_at": "2026-12-14T15:41:57Z",
+  "as_of": "2026-12-14T15:41:57Z",
   "period": {
     "label": "live_rapid"
   },
@@ -184,7 +184,7 @@
       "rank": 14,
       "id": "Swiss_Fighter",
       "name": "Gabriel Gähwiler",
-      "value": 2754.0,
+      "value": 2756.0,
       "unit": "rating",
       "meta": {
         "username": "Swiss_Fighter",
@@ -234,9 +234,22 @@
     },
     {
       "rank": 18,
+      "id": "FandiMazen",
+      "name": "Mazen Fandi",
+      "value": 2733.0,
+      "unit": "rating",
+      "meta": {
+        "username": "FandiMazen",
+        "title": "FM",
+        "country_url": "https://api.chess.com/pub/country/SY",
+        "category": "live_rapid"
+      }
+    },
+    {
+      "rank": 19,
       "id": "ClydeHillKid",
       "name": "Joseph Levine",
-      "value": 2734.0,
+      "value": 2732.0,
       "unit": "rating",
       "meta": {
         "username": "ClydeHillKid",
@@ -246,28 +259,15 @@
       }
     },
     {
-      "rank": 19,
+      "rank": 20,
       "id": "linlin1812",
       "name": "Patrick Liu",
-      "value": 2734.0,
+      "value": 2732.0,
       "unit": "rating",
       "meta": {
         "username": "linlin1812",
         "title": "FM",
         "country_url": "https://api.chess.com/pub/country/US",
-        "category": "live_rapid"
-      }
-    },
-    {
-      "rank": 20,
-      "id": "FandiMazen",
-      "name": "Mazen Fandi",
-      "value": 2733.0,
-      "unit": "rating",
-      "meta": {
-        "username": "FandiMazen",
-        "title": "FM",
-        "country_url": "https://api.chess.com/pub/country/SY",
         "category": "live_rapid"
       }
     },
@@ -286,6 +286,19 @@
     },
     {
       "rank": 22,
+      "id": "umutataakbas",
+      "name": "Umut Ata Akbas",
+      "value": 2728.0,
+      "unit": "rating",
+      "meta": {
+        "username": "umutataakbas",
+        "title": "IM",
+        "country_url": "https://api.chess.com/pub/country/TR",
+        "category": "live_rapid"
+      }
+    },
+    {
+      "rank": 23,
       "id": "Nitzan_Steinberg",
       "name": "Nitzan Steinberg",
       "value": 2728.0,
@@ -294,19 +307,6 @@
         "username": "Nitzan_Steinberg",
         "title": "GM",
         "country_url": "https://api.chess.com/pub/country/IL",
-        "category": "live_rapid"
-      }
-    },
-    {
-      "rank": 23,
-      "id": "umutataakbas",
-      "name": "Umut Ata Akbas",
-      "value": 2724.0,
-      "unit": "rating",
-      "meta": {
-        "username": "umutataakbas",
-        "title": "IM",
-        "country_url": "https://api.chess.com/pub/country/TR",
         "category": "live_rapid"
       }
     },
@@ -351,6 +351,19 @@
     },
     {
       "rank": 27,
+      "id": "Berardino",
+      "name": "Diego Berardino",
+      "value": 2712.0,
+      "unit": "rating",
+      "meta": {
+        "username": "Berardino",
+        "title": "IM",
+        "country_url": "https://api.chess.com/pub/country/BR",
+        "category": "live_rapid"
+      }
+    },
+    {
+      "rank": 28,
       "id": "69360420obama",
       "name": "69360420obama",
       "value": 2708.0,
@@ -359,19 +372,6 @@
         "username": "69360420obama",
         "title": null,
         "country_url": "https://api.chess.com/pub/country/SG",
-        "category": "live_rapid"
-      }
-    },
-    {
-      "rank": 28,
-      "id": "Berardino",
-      "name": "Diego Berardino",
-      "value": 2707.0,
-      "unit": "rating",
-      "meta": {
-        "username": "Berardino",
-        "title": "IM",
-        "country_url": "https://api.chess.com/pub/country/BR",
         "category": "live_rapid"
       }
     },
@@ -470,7 +470,7 @@
       "rank": 36,
       "id": "JohnDanielBryantIII",
       "name": "John Daniel Bryant",
-      "value": 2698.0,
+      "value": 2694.0,
       "unit": "rating",
       "meta": {
         "username": "JohnDanielBryantIII",
@@ -572,6 +572,19 @@
     },
     {
       "rank": 44,
+      "id": "SashaMasha11",
+      "name": "SashaMasha11",
+      "value": 2680.0,
+      "unit": "rating",
+      "meta": {
+        "username": "SashaMasha11",
+        "title": null,
+        "country_url": "https://api.chess.com/pub/country/US",
+        "category": "live_rapid"
+      }
+    },
+    {
+      "rank": 45,
       "id": "TenisMaster",
       "name": "Yuniesky Quesada",
       "value": 2680.0,
@@ -584,7 +597,7 @@
       }
     },
     {
-      "rank": 45,
+      "rank": 46,
       "id": "grandmastergauri",
       "name": "Gauri Shankar",
       "value": 2680.0,
@@ -597,7 +610,7 @@
       }
     },
     {
-      "rank": 46,
+      "rank": 47,
       "id": "GMBenjaminBok",
       "name": "Benjamin Bok",
       "value": 2679.0,
@@ -606,19 +619,6 @@
         "username": "GMBenjaminBok",
         "title": "GM",
         "country_url": "https://api.chess.com/pub/country/NL",
-        "category": "live_rapid"
-      }
-    },
-    {
-      "rank": 47,
-      "id": "SashaMasha11",
-      "name": "SashaMasha11",
-      "value": 2678.0,
-      "unit": "rating",
-      "meta": {
-        "username": "SashaMasha11",
-        "title": null,
-        "country_url": "https://api.chess.com/pub/country/US",
         "category": "live_rapid"
       }
     },
@@ -637,19 +637,6 @@
     },
     {
       "rank": 49,
-      "id": "Galileo22",
-      "name": "Owen McCoy",
-      "value": 2672.0,
-      "unit": "rating",
-      "meta": {
-        "username": "Galileo22",
-        "title": "NM",
-        "country_url": "https://api.chess.com/pub/country/US",
-        "category": "live_rapid"
-      }
-    },
-    {
-      "rank": 50,
       "id": "gabber2011",
       "name": "Gabriel Petcu",
       "value": 2671.0,
@@ -660,13 +647,26 @@
         "country_url": "https://api.chess.com/pub/country/IT",
         "category": "live_rapid"
       }
+    },
+    {
+      "rank": 50,
+      "id": "jefferyx",
+      "name": "Jeffery Xiong",
+      "value": 2671.0,
+      "unit": "rating",
+      "meta": {
+        "username": "jefferyx",
+        "title": "GM",
+        "country_url": "https://api.chess.com/pub/country/US",
+        "category": "live_rapid"
+      }
     }
   ],
   "source_fetched": [
     {
       "name": "Chess.com",
       "url": "https://api.chess.com/pub/leaderboards",
-      "fetched_at": "2026-12-14T00:58:39Z",
+      "fetched_at": "2026-12-14T15:41:57Z",
       "http_status": 200
     }
   ]

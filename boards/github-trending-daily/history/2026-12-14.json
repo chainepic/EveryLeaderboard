@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0.0",
   "slug": "github-trending-daily",
-  "generated_at": "2026-12-14T00:58:47Z",
-  "as_of": "2026-12-14T00:58:47Z",
+  "generated_at": "2026-12-14T15:42:00Z",
+  "as_of": "2026-12-14T15:42:00Z",
   "period": {
     "label": "daily"
   },
@@ -13,181 +13,196 @@
   "items": [
     {
       "rank": 1,
-      "id": "mksglu/context-mode",
-      "name": "mksglu/context-mode",
-      "value": 1067.0,
+      "id": "heygen-com/hyperframes",
+      "name": "heygen-com/hyperframes",
+      "value": 2731.0,
       "unit": "stars",
       "meta": {
-        "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
-        "language": "JavaScript",
-        "url": "https://github.com/mksglu/context-mode",
-        "total_stars": 38959.0,
-        "forks": 2775.0,
+        "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+        "language": "TypeScript",
+        "url": "https://github.com/heygen-com/hyperframes",
+        "total_stars": 103151.0,
+        "forks": 9788.0,
         "since": "daily"
       }
     },
     {
       "rank": 2,
-      "id": "DietrichGebert/ponytail",
-      "name": "DietrichGebert/ponytail",
-      "value": 1323.0,
+      "id": "mksglu/context-mode",
+      "name": "mksglu/context-mode",
+      "value": 1524.0,
       "unit": "stars",
       "meta": {
-        "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+        "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
         "language": "JavaScript",
-        "url": "https://github.com/DietrichGebert/ponytail",
-        "total_stars": 211844.0,
-        "forks": 12750.0,
+        "url": "https://github.com/mksglu/context-mode",
+        "total_stars": 40019.0,
+        "forks": 2832.0,
         "since": "daily"
       }
     },
     {
       "rank": 3,
-      "id": "cloudflare/security-audit-skill",
-      "name": "cloudflare/security-audit-skill",
-      "value": 835.0,
-      "unit": "stars",
-      "meta": {
-        "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
-        "language": "JavaScript",
-        "url": "https://github.com/cloudflare/security-audit-skill",
-        "total_stars": 86974.0,
-        "forks": 6354.0,
-        "since": "daily"
-      }
-    },
-    {
-      "rank": 4,
-      "id": "twobirdsfly/Hentai-Park",
-      "name": "twobirdsfly/Hentai-Park",
-      "value": 1651.0,
-      "unit": "stars",
-      "meta": {
-        "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
-        "language": "TypeScript",
-        "url": "https://github.com/twobirdsfly/Hentai-Park",
-        "total_stars": 11529.0,
-        "forks": 1472.0,
-        "since": "daily"
-      }
-    },
-    {
-      "rank": 5,
-      "id": "koala73/worldmonitor",
-      "name": "koala73/worldmonitor",
-      "value": 606.0,
-      "unit": "stars",
-      "meta": {
-        "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
-        "language": "TypeScript",
-        "url": "https://github.com/koala73/worldmonitor",
-        "total_stars": 94105.0,
-        "forks": 14921.0,
-        "since": "daily"
-      }
-    },
-    {
-      "rank": 6,
-      "id": "KeygraphHQ/shannon",
-      "name": "KeygraphHQ/shannon",
-      "value": 78.0,
-      "unit": "stars",
-      "meta": {
-        "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
-        "language": "TypeScript",
-        "url": "https://github.com/KeygraphHQ/shannon",
-        "total_stars": 53354.0,
-        "forks": 6404.0,
-        "since": "daily"
-      }
-    },
-    {
-      "rank": 7,
-      "id": "AlexsJones/llmfit",
-      "name": "AlexsJones/llmfit",
-      "value": 193.0,
-      "unit": "stars",
-      "meta": {
-        "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
-        "language": "Rust",
-        "url": "https://github.com/AlexsJones/llmfit",
-        "total_stars": 40155.0,
-        "forks": 2732.0,
-        "since": "daily"
-      }
-    },
-    {
-      "rank": 8,
-      "id": "NousResearch/hermes-agent",
-      "name": "NousResearch/hermes-agent",
-      "value": 579.0,
-      "unit": "stars",
-      "meta": {
-        "description": "The agent that grows with you",
-        "language": "Python",
-        "url": "https://github.com/NousResearch/hermes-agent",
-        "total_stars": 271625.0,
-        "forks": 62394.0,
-        "since": "daily"
-      }
-    },
-    {
-      "rank": 9,
-      "id": "shiyu-coder/Kronos",
-      "name": "shiyu-coder/Kronos",
-      "value": 65.0,
-      "unit": "stars",
-      "meta": {
-        "description": "Kronos: A Foundation Model for the Language of Financial Markets",
-        "language": "Python",
-        "url": "https://github.com/shiyu-coder/Kronos",
-        "total_stars": 49043.0,
-        "forks": 8168.0,
-        "since": "daily"
-      }
-    },
-    {
-      "rank": 10,
-      "id": "MervinPraison/PraisonAI",
-      "name": "MervinPraison/PraisonAI",
-      "value": 27.0,
-      "unit": "stars",
-      "meta": {
-        "description": "Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.",
-        "language": "Python",
-        "url": "https://github.com/MervinPraison/PraisonAI",
-        "total_stars": 10269.0,
-        "forks": 1872.0,
-        "since": "daily"
-      }
-    },
-    {
-      "rank": 11,
-      "id": "antoniaci/blackbird",
-      "name": "antoniaci/blackbird",
-      "value": 61.0,
-      "unit": "stars",
-      "meta": {
-        "description": "An OSINT tool to search for accounts by username and email in social networks.",
-        "language": "Python",
-        "url": "https://github.com/antoniaci/blackbird",
-        "total_stars": 10813.0,
-        "forks": 1646.0,
-        "since": "daily"
-      }
-    },
-    {
-      "rank": 12,
       "id": "abhinavxd/libredesk",
       "name": "abhinavxd/libredesk",
-      "value": 247.0,
+      "value": 773.0,
       "unit": "stars",
       "meta": {
         "description": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
         "language": "Go",
         "url": "https://github.com/abhinavxd/libredesk",
-        "total_stars": 4136.0,
-        "forks": 513.0,
+        "total_stars": 4721.0,
+        "forks": 624.0,
+        "since": "daily"
+      }
+    },
+    {
+      "rank": 4,
+      "id": "horizon-rust/horizon",
+      "name": "horizon-rust/horizon",
+      "value": 131.0,
+      "unit": "stars",
+      "meta": {
+        "description": "Minecraft 26.3 rewritten in Rust.",
+        "language": "Rust",
+        "url": "https://github.com/horizon-rust/horizon",
+        "total_stars": 12460.0,
+        "forks": 2439.0,
+        "since": "daily"
+      }
+    },
+    {
+      "rank": 5,
+      "id": "openai/skills",
+      "name": "openai/skills",
+      "value": 99.0,
+      "unit": "stars",
+      "meta": {
+        "description": "Skills Catalog for Codex",
+        "language": "Python",
+        "url": "https://github.com/openai/skills",
+        "total_stars": 29706.0,
+        "forks": 2155.0,
+        "since": "daily"
+      }
+    },
+    {
+      "rank": 6,
+      "id": "Alishahryar1/free-claude-code",
+      "name": "Alishahryar1/free-claude-code",
+      "value": 500.0,
+      "unit": "stars",
+      "meta": {
+        "description": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
+        "language": "Python",
+        "url": "https://github.com/Alishahryar1/free-claude-code",
+        "total_stars": 79744.0,
+        "forks": 12383.0,
+        "since": "daily"
+      }
+    },
+    {
+      "rank": 7,
+      "id": "twobirdsfly/Hentai-Park",
+      "name": "twobirdsfly/Hentai-Park",
+      "value": 3388.0,
+      "unit": "stars",
+      "meta": {
+        "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+        "language": "TypeScript",
+        "url": "https://github.com/twobirdsfly/Hentai-Park",
+        "total_stars": 14479.0,
+        "forks": 1854.0,
+        "since": "daily"
+      }
+    },
+    {
+      "rank": 8,
+      "id": "AlexsJones/llmfit",
+      "name": "AlexsJones/llmfit",
+      "value": 553.0,
+      "unit": "stars",
+      "meta": {
+        "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
+        "language": "Rust",
+        "url": "https://github.com/AlexsJones/llmfit",
+        "total_stars": 40601.0,
+        "forks": 2857.0,
+        "since": "daily"
+      }
+    },
+    {
+      "rank": 9,
+      "id": "KeygraphHQ/shannon",
+      "name": "KeygraphHQ/shannon",
+      "value": 672.0,
+      "unit": "stars",
+      "meta": {
+        "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+        "language": "TypeScript",
+        "url": "https://github.com/KeygraphHQ/shannon",
+        "total_stars": 53861.0,
+        "forks": 6557.0,
+        "since": "daily"
+      }
+    },
+    {
+      "rank": 10,
+      "id": "NousResearch/hermes-agent",
+      "name": "NousResearch/hermes-agent",
+      "value": 676.0,
+      "unit": "stars",
+      "meta": {
+        "description": "The agent that grows with you",
+        "language": "Python",
+        "url": "https://github.com/NousResearch/hermes-agent",
+        "total_stars": 272072.0,
+        "forks": 62557.0,
+        "since": "daily"
+      }
+    },
+    {
+      "rank": 11,
+      "id": "qbittorrent/qBittorrent",
+      "name": "qbittorrent/qBittorrent",
+      "value": 40.0,
+      "unit": "stars",
+      "meta": {
+        "description": "qBittorrent BitTorrent client",
+        "language": "C++",
+        "url": "https://github.com/qbittorrent/qBittorrent",
+        "total_stars": 42515.0,
+        "forks": 5105.0,
+        "since": "daily"
+      }
+    },
+    {
+      "rank": 12,
+      "id": "openai/openai-cookbook",
+      "name": "openai/openai-cookbook",
+      "value": 70.0,
+      "unit": "stars",
+      "meta": {
+        "description": "Examples and guides for using the OpenAI API",
+        "language": "Jupyter Notebook",
+        "url": "https://github.com/openai/openai-cookbook",
+        "total_stars": 77982.0,
+        "forks": 13177.0,
+        "since": "daily"
+      }
+    },
+    {
+      "rank": 13,
+      "id": "Genymobile/scrcpy",
+      "name": "Genymobile/scrcpy",
+      "value": 165.0,
+      "unit": "stars",
+      "meta": {
+        "description": "Display and control your Android device",
+        "language": "C",
+        "url": "https://github.com/Genymobile/scrcpy",
+        "total_stars": 157579.0,
+        "forks": 14443.0,
         "since": "daily"
       }
     }
@@ -196,7 +211,7 @@
     {
       "name": "isboyjc/github-trending-api",
       "url": "https://raw.githubusercontent.com/isboyjc/github-trending-api/main/data/daily/all.json",
-      "fetched_at": "2026-12-14T00:58:47Z",
+      "fetched_at": "2026-12-14T15:42:00Z",
       "http_status": 200
     }
   ]
