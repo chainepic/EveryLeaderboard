@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0.0",
   "slug": "steam-top-played",
-  "generated_at": "2026-12-14T15:42:05Z",
-  "as_of": "2026-12-14T15:42:05Z",
+  "generated_at": "2026-12-15T12:42:12Z",
+  "as_of": "2026-12-15T12:42:12Z",
   "period": {
     "label": "live"
   },
@@ -15,29 +15,18 @@
       "rank": 1,
       "id": "730",
       "name": "Counter-Strike 2",
-      "value": 1051758,
+      "value": 985767,
       "unit": "players",
       "meta": {
-        "peak_in_game": 1213763,
+        "peak_in_game": 1166082,
         "appid": 730
       }
     },
     {
       "rank": 2,
-      "id": "570",
-      "name": "Dota 2",
-      "value": 838892,
-      "unit": "players",
-      "meta": {
-        "peak_in_game": 955543,
-        "appid": 570
-      }
-    },
-    {
-      "rank": 3,
       "id": "578080",
       "name": "PUBG: BATTLEGROUNDS",
-      "value": 576533,
+      "value": 733801,
       "unit": "players",
       "meta": {
         "peak_in_game": 857456,
@@ -45,32 +34,32 @@
       }
     },
     {
+      "rank": 3,
+      "id": "570",
+      "name": "Dota 2",
+      "value": 705938,
+      "unit": "players",
+      "meta": {
+        "peak_in_game": 840802,
+        "appid": 570
+      }
+    },
+    {
       "rank": 4,
       "id": "2694490",
       "name": "Path of Exile 2",
-      "value": 491629,
+      "value": 376669,
       "unit": "players",
       "meta": {
-        "peak_in_game": 682105,
+        "peak_in_game": 589935,
         "appid": 2694490
       }
     },
     {
       "rank": 5,
-      "id": "4262460",
-      "name": "ROB RUN",
-      "value": 313536,
-      "unit": "players",
-      "meta": {
-        "peak_in_game": 448701,
-        "appid": 4262460
-      }
-    },
-    {
-      "rank": 6,
       "id": "3419430",
       "name": "Bongo Cat",
-      "value": 214187,
+      "value": 210137,
       "unit": "players",
       "meta": {
         "peak_in_game": 218263,
@@ -78,21 +67,21 @@
       }
     },
     {
-      "rank": 7,
-      "id": "1422450",
-      "name": "Deadlock",
-      "value": 134038,
+      "rank": 6,
+      "id": "4262460",
+      "name": "ROB RUN",
+      "value": 208559,
       "unit": "players",
       "meta": {
-        "peak_in_game": 219638,
-        "appid": 1422450
+        "peak_in_game": 405248,
+        "appid": 4262460
       }
     },
     {
-      "rank": 8,
+      "rank": 7,
       "id": "1172470",
       "name": "Apex Legends™",
-      "value": 130214,
+      "value": 158697,
       "unit": "players",
       "meta": {
         "peak_in_game": 195170,
@@ -100,32 +89,32 @@
       }
     },
     {
-      "rank": 9,
+      "rank": 8,
       "id": "440",
       "name": "Team Fortress 2",
-      "value": 112217,
+      "value": 113058,
       "unit": "players",
       "meta": {
-        "peak_in_game": 120359,
+        "peak_in_game": 124723,
         "appid": 440
       }
     },
     {
-      "rank": 10,
-      "id": "252490",
-      "name": "Rust",
-      "value": 101943,
+      "rank": 9,
+      "id": "1422450",
+      "name": "Deadlock",
+      "value": 100292,
       "unit": "players",
       "meta": {
-        "peak_in_game": 123591,
-        "appid": 252490
+        "peak_in_game": 189980,
+        "appid": 1422450
       }
     },
     {
-      "rank": 11,
+      "rank": 10,
       "id": "431960",
       "name": "Wallpaper Engine",
-      "value": 94240,
+      "value": 98202,
       "unit": "players",
       "meta": {
         "peak_in_game": 105542,
@@ -133,10 +122,10 @@
       }
     },
     {
-      "rank": 12,
+      "rank": 11,
       "id": "2868840",
       "name": "Slay the Spire 2",
-      "value": 92714,
+      "value": 93745,
       "unit": "players",
       "meta": {
         "peak_in_game": 110632,
@@ -144,21 +133,32 @@
       }
     },
     {
-      "rank": 13,
+      "rank": 12,
       "id": "230410",
       "name": "Warframe",
-      "value": 88408,
+      "value": 82262,
       "unit": "players",
       "meta": {
-        "peak_in_game": 103686,
+        "peak_in_game": 94234,
         "appid": 230410
+      }
+    },
+    {
+      "rank": 13,
+      "id": "252490",
+      "name": "Rust",
+      "value": 81735,
+      "unit": "players",
+      "meta": {
+        "peak_in_game": 108279,
+        "appid": 252490
       }
     },
     {
       "rank": 14,
       "id": "3240220",
       "name": "Grand Theft Auto V Enhanced",
-      "value": 80497,
+      "value": 80835,
       "unit": "players",
       "meta": {
         "peak_in_game": 96240,
@@ -167,64 +167,9 @@
     },
     {
       "rank": 15,
-      "id": "1030300",
-      "name": "Hollow Knight: Silksong",
-      "value": 76652,
-      "unit": "players",
-      "meta": {
-        "peak_in_game": 112027,
-        "appid": 1030300
-      }
-    },
-    {
-      "rank": 16,
-      "id": "271590",
-      "name": "Grand Theft Auto V Legacy",
-      "value": 69409,
-      "unit": "players",
-      "meta": {
-        "peak_in_game": 79151,
-        "appid": 271590
-      }
-    },
-    {
-      "rank": 17,
-      "id": "3393110",
-      "name": "AION 2",
-      "value": 66320,
-      "unit": "players",
-      "meta": {
-        "peak_in_game": 81272,
-        "appid": 3393110
-      }
-    },
-    {
-      "rank": 18,
-      "id": "1938090",
-      "name": "Call of Duty®",
-      "value": 65492,
-      "unit": "players",
-      "meta": {
-        "peak_in_game": 87094,
-        "appid": 1938090
-      }
-    },
-    {
-      "rank": 19,
-      "id": "236390",
-      "name": "War Thunder",
-      "value": 64578,
-      "unit": "players",
-      "meta": {
-        "peak_in_game": 79120,
-        "appid": 236390
-      }
-    },
-    {
-      "rank": 20,
       "id": "2507950",
       "name": "Delta Force",
-      "value": 63057,
+      "value": 76410,
       "unit": "players",
       "meta": {
         "peak_in_game": 85140,
@@ -232,65 +177,76 @@
       }
     },
     {
-      "rank": 21,
-      "id": "1174180",
-      "name": "Red Dead Redemption 2",
-      "value": 57494,
+      "rank": 16,
+      "id": "1938090",
+      "name": "Call of Duty®",
+      "value": 63613,
       "unit": "players",
       "meta": {
-        "peak_in_game": 77000,
-        "appid": 1174180
+        "peak_in_game": 71729,
+        "appid": 1938090
+      }
+    },
+    {
+      "rank": 17,
+      "id": "3393110",
+      "name": "AION 2",
+      "value": 59738,
+      "unit": "players",
+      "meta": {
+        "peak_in_game": 69344,
+        "appid": 3393110
+      }
+    },
+    {
+      "rank": 18,
+      "id": "271590",
+      "name": "Grand Theft Auto V Legacy",
+      "value": 59578,
+      "unit": "players",
+      "meta": {
+        "peak_in_game": 70108,
+        "appid": 271590
+      }
+    },
+    {
+      "rank": 19,
+      "id": "1030300",
+      "name": "Hollow Knight: Silksong",
+      "value": 59312,
+      "unit": "players",
+      "meta": {
+        "peak_in_game": 82325,
+        "appid": 1030300
+      }
+    },
+    {
+      "rank": 20,
+      "id": "1623730",
+      "name": "Palworld",
+      "value": 58354,
+      "unit": "players",
+      "meta": {
+        "peak_in_game": 58354,
+        "appid": 1623730
+      }
+    },
+    {
+      "rank": 21,
+      "id": "236390",
+      "name": "War Thunder",
+      "value": 57879,
+      "unit": "players",
+      "meta": {
+        "peak_in_game": 68290,
+        "appid": 236390
       }
     },
     {
       "rank": 22,
-      "id": "1091500",
-      "name": "Cyberpunk 2077",
-      "value": 55736,
-      "unit": "players",
-      "meta": {
-        "peak_in_game": 78565,
-        "appid": 1091500
-      }
-    },
-    {
-      "rank": 23,
-      "id": "4150720",
-      "name": "Drunken Goddess Reflux",
-      "value": 54282,
-      "unit": "players",
-      "meta": {
-        "peak_in_game": 66555,
-        "appid": 4150720
-      }
-    },
-    {
-      "rank": 24,
-      "id": "438100",
-      "name": "VRChat",
-      "value": 52802,
-      "unit": "players",
-      "meta": {
-        "peak_in_game": 58880,
-        "appid": 438100
-      }
-    },
-    {
-      "rank": 25,
-      "id": "3678970",
-      "name": "TBH: Task Bar Hero",
-      "value": 52370,
-      "unit": "players",
-      "meta": {
-        "peak_in_game": 55592,
-        "appid": 3678970
-      }
-    },
-    {
-      "rank": 26,
       "id": "413150",
       "name": "Stardew Valley",
-      "value": 51159,
+      "value": 54254,
       "unit": "players",
       "meta": {
         "peak_in_game": 64803,
@@ -298,32 +254,65 @@
       }
     },
     {
-      "rank": 27,
-      "id": "4530370",
-      "name": "Football Manager 27",
-      "value": 50235,
+      "rank": 23,
+      "id": "3678970",
+      "name": "TBH: Task Bar Hero",
+      "value": 54095,
       "unit": "players",
       "meta": {
-        "peak_in_game": 63505,
-        "appid": 4530370
+        "peak_in_game": 55592,
+        "appid": 3678970
+      }
+    },
+    {
+      "rank": 24,
+      "id": "1174180",
+      "name": "Red Dead Redemption 2",
+      "value": 50651,
+      "unit": "players",
+      "meta": {
+        "peak_in_game": 61685,
+        "appid": 1174180
+      }
+    },
+    {
+      "rank": 25,
+      "id": "4115450",
+      "name": "Phantom Blade Zero",
+      "value": 48775,
+      "unit": "players",
+      "meta": {
+        "peak_in_game": 61411,
+        "appid": 4115450
+      }
+    },
+    {
+      "rank": 26,
+      "id": "4150720",
+      "name": "Drunken Goddess Reflux",
+      "value": 47414,
+      "unit": "players",
+      "meta": {
+        "peak_in_game": 63089,
+        "appid": 4150720
+      }
+    },
+    {
+      "rank": 27,
+      "id": "1091500",
+      "name": "Cyberpunk 2077",
+      "value": 47408,
+      "unit": "players",
+      "meta": {
+        "peak_in_game": 58257,
+        "appid": 1091500
       }
     },
     {
       "rank": 28,
-      "id": "381210",
-      "name": "Dead by Daylight",
-      "value": 48467,
-      "unit": "players",
-      "meta": {
-        "peak_in_game": 60644,
-        "appid": 381210
-      }
-    },
-    {
-      "rank": 29,
       "id": "4348910",
       "name": "Probably Stolen - Cyberpunk Shopkeeper Sim",
-      "value": 47074,
+      "value": 47244,
       "unit": "players",
       "meta": {
         "peak_in_game": 53771,
@@ -331,14 +320,25 @@
       }
     },
     {
-      "rank": 30,
-      "id": "4115450",
-      "name": "Phantom Blade Zero",
-      "value": 47060,
+      "rank": 29,
+      "id": "1973530",
+      "name": "Limbus Company",
+      "value": 46503,
       "unit": "players",
       "meta": {
-        "peak_in_game": 61411,
-        "appid": 4115450
+        "peak_in_game": 47986,
+        "appid": 1973530
+      }
+    },
+    {
+      "rank": 30,
+      "id": "1203220",
+      "name": "NARAKA: BLADEPOINT",
+      "value": 46228,
+      "unit": "players",
+      "meta": {
+        "peak_in_game": 52742,
+        "appid": 1203220
       }
     }
   ],
@@ -346,9 +346,9 @@
     {
       "name": "Steam Web API",
       "url": "https://api.steampowered.com/ISteamChartsService/GetGamesByConcurrentPlayers/v1/",
-      "fetched_at": "2026-12-14T15:42:05Z",
+      "fetched_at": "2026-12-15T12:42:12Z",
       "http_status": 200
     }
   ],
-  "notes": "steam last_update=1797262609"
+  "notes": "steam last_update=1797338221"
 }
