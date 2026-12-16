@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0.0",
   "slug": "nba-standings",
-  "generated_at": "2026-12-16T06:35:33Z",
-  "as_of": "2026-12-16T06:35:33Z",
+  "generated_at": "2026-12-16T17:59:27Z",
+  "as_of": "2026-12-16T17:59:27Z",
   "period": {
     "label": "2026-27"
   },
@@ -163,23 +163,23 @@
     },
     {
       "rank": 11,
-      "id": "22",
-      "name": "Portland Trail Blazers",
-      "value": 0.6,
+      "id": "6",
+      "name": "Dallas Mavericks",
+      "value": 0.5833,
       "unit": "ratio",
       "meta": {
         "conference": "Western Conference",
         "conference_rank": 6,
-        "wins": 15.0,
+        "wins": 14.0,
         "losses": 10.0,
-        "games_behind": 6.0,
+        "games_behind": 6.5,
         "playoff_seed": 6.0
       }
     },
     {
       "rank": 12,
-      "id": "6",
-      "name": "Dallas Mavericks",
+      "id": "7",
+      "name": "Denver Nuggets",
       "value": 0.5833,
       "unit": "ratio",
       "meta": {
@@ -193,16 +193,16 @@
     },
     {
       "rank": 13,
-      "id": "7",
-      "name": "Denver Nuggets",
-      "value": 0.5652,
+      "id": "22",
+      "name": "Portland Trail Blazers",
+      "value": 0.5769,
       "unit": "ratio",
       "meta": {
         "conference": "Western Conference",
         "conference_rank": 8,
-        "wins": 13.0,
-        "losses": 10.0,
-        "games_behind": 7.0,
+        "wins": 15.0,
+        "losses": 11.0,
+        "games_behind": 6.5,
         "playoff_seed": 8.0
       }
     },
@@ -466,7 +466,7 @@
     {
       "name": "ESPN",
       "url": "https://site.web.api.espn.com/apis/v2/sports/basketball/nba/standings",
-      "fetched_at": "2026-12-16T06:35:33Z",
+      "fetched_at": "2026-12-16T17:59:27Z",
       "http_status": 200
     }
   ]
