@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0.0",
   "slug": "chess-com-rapid",
-  "generated_at": "2026-12-17T05:56:53Z",
-  "as_of": "2026-12-17T05:56:53Z",
+  "generated_at": "2026-12-17T13:12:15Z",
+  "as_of": "2026-12-17T13:12:15Z",
   "period": {
     "label": "live_rapid"
   },
@@ -273,27 +273,27 @@
     },
     {
       "rank": 21,
-      "id": "AntrolaChess",
-      "name": "AntrolaChess",
-      "value": 2725.0,
-      "unit": "rating",
-      "meta": {
-        "username": "AntrolaChess",
-        "title": null,
-        "country_url": "https://api.chess.com/pub/country/GB",
-        "category": "live_rapid"
-      }
-    },
-    {
-      "rank": 22,
       "id": "Nitzan_Steinberg",
       "name": "Nitzan Steinberg",
-      "value": 2725.0,
+      "value": 2728.0,
       "unit": "rating",
       "meta": {
         "username": "Nitzan_Steinberg",
         "title": "GM",
         "country_url": "https://api.chess.com/pub/country/IL",
+        "category": "live_rapid"
+      }
+    },
+    {
+      "rank": 22,
+      "id": "AntrolaChess",
+      "name": "AntrolaChess",
+      "value": 2726.0,
+      "unit": "rating",
+      "meta": {
+        "username": "AntrolaChess",
+        "title": null,
+        "country_url": "https://api.chess.com/pub/country/GB",
         "category": "live_rapid"
       }
     },
@@ -666,7 +666,7 @@
     {
       "name": "Chess.com",
       "url": "https://api.chess.com/pub/leaderboards",
-      "fetched_at": "2026-12-17T05:56:53Z",
+      "fetched_at": "2026-12-17T13:12:15Z",
       "http_status": 200
     }
   ]
