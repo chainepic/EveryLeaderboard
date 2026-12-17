@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0.0",
   "slug": "chess-com-rapid",
-  "generated_at": "2026-12-17T18:28:14Z",
-  "as_of": "2026-12-17T18:28:14Z",
+  "generated_at": "2026-12-17T22:49:53Z",
+  "as_of": "2026-12-17T22:49:53Z",
   "period": {
     "label": "live_rapid"
   },
@@ -195,6 +195,19 @@
     },
     {
       "rank": 15,
+      "id": "AntrolaChess",
+      "name": "AntrolaChess",
+      "value": 2746.0,
+      "unit": "rating",
+      "meta": {
+        "username": "AntrolaChess",
+        "title": null,
+        "country_url": "https://api.chess.com/pub/country/GB",
+        "category": "live_rapid"
+      }
+    },
+    {
+      "rank": 16,
       "id": "GigaQuparadze",
       "name": "Giga Quparadze",
       "value": 2743.0,
@@ -207,7 +220,7 @@
       }
     },
     {
-      "rank": 16,
+      "rank": 17,
       "id": "alexboy14",
       "name": "Oleksii Nakonechnyi",
       "value": 2740.0,
@@ -220,7 +233,7 @@
       }
     },
     {
-      "rank": 17,
+      "rank": 18,
       "id": "Szparu",
       "name": "Miłosz Szpar",
       "value": 2739.0,
@@ -233,7 +246,7 @@
       }
     },
     {
-      "rank": 18,
+      "rank": 19,
       "id": "FandiMazen",
       "name": "Mazen Fandi",
       "value": 2733.0,
@@ -246,7 +259,7 @@
       }
     },
     {
-      "rank": 19,
+      "rank": 20,
       "id": "umutataakbas",
       "name": "Umut Ata Akbas",
       "value": 2730.0,
@@ -259,7 +272,7 @@
       }
     },
     {
-      "rank": 20,
+      "rank": 21,
       "id": "Khvicha_Supatashvili",
       "name": "Khvicha Supatashvili",
       "value": 2729.0,
@@ -272,7 +285,7 @@
       }
     },
     {
-      "rank": 21,
+      "rank": 22,
       "id": "Nitzan_Steinberg",
       "name": "Nitzan Steinberg",
       "value": 2728.0,
@@ -281,19 +294,6 @@
         "username": "Nitzan_Steinberg",
         "title": "GM",
         "country_url": "https://api.chess.com/pub/country/IL",
-        "category": "live_rapid"
-      }
-    },
-    {
-      "rank": 22,
-      "id": "AntrolaChess",
-      "name": "AntrolaChess",
-      "value": 2726.0,
-      "unit": "rating",
-      "meta": {
-        "username": "AntrolaChess",
-        "title": null,
-        "country_url": "https://api.chess.com/pub/country/GB",
         "category": "live_rapid"
       }
     },
@@ -666,7 +666,7 @@
     {
       "name": "Chess.com",
       "url": "https://api.chess.com/pub/leaderboards",
-      "fetched_at": "2026-12-17T18:28:14Z",
+      "fetched_at": "2026-12-17T22:49:53Z",
       "http_status": 200
     }
   ]
