@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0.0",
   "slug": "chess-com-rapid",
-  "generated_at": "2026-12-17T13:12:15Z",
-  "as_of": "2026-12-17T13:12:15Z",
+  "generated_at": "2026-12-17T18:28:14Z",
+  "as_of": "2026-12-17T18:28:14Z",
   "period": {
     "label": "live_rapid"
   },
@@ -158,7 +158,7 @@
       "rank": 12,
       "id": "Swiss_Fighter",
       "name": "Gabriel Gähwiler",
-      "value": 2769.0,
+      "value": 2762.0,
       "unit": "rating",
       "meta": {
         "username": "Swiss_Fighter",
@@ -247,6 +247,19 @@
     },
     {
       "rank": 19,
+      "id": "umutataakbas",
+      "name": "Umut Ata Akbas",
+      "value": 2730.0,
+      "unit": "rating",
+      "meta": {
+        "username": "umutataakbas",
+        "title": "IM",
+        "country_url": "https://api.chess.com/pub/country/TR",
+        "category": "live_rapid"
+      }
+    },
+    {
+      "rank": 20,
       "id": "Khvicha_Supatashvili",
       "name": "Khvicha Supatashvili",
       "value": 2729.0,
@@ -255,19 +268,6 @@
         "username": "Khvicha_Supatashvili",
         "title": "IM",
         "country_url": "https://api.chess.com/pub/country/GE",
-        "category": "live_rapid"
-      }
-    },
-    {
-      "rank": 20,
-      "id": "umutataakbas",
-      "name": "Umut Ata Akbas",
-      "value": 2728.0,
-      "unit": "rating",
-      "meta": {
-        "username": "umutataakbas",
-        "title": "IM",
-        "country_url": "https://api.chess.com/pub/country/TR",
         "category": "live_rapid"
       }
     },
@@ -626,7 +626,7 @@
       "rank": 48,
       "id": "SashaMasha11",
       "name": "SashaMasha11",
-      "value": 2674.0,
+      "value": 2678.0,
       "unit": "rating",
       "meta": {
         "username": "SashaMasha11",
@@ -666,7 +666,7 @@
     {
       "name": "Chess.com",
       "url": "https://api.chess.com/pub/leaderboards",
-      "fetched_at": "2026-12-17T13:12:15Z",
+      "fetched_at": "2026-12-17T18:28:14Z",
       "http_status": 200
     }
   ]
