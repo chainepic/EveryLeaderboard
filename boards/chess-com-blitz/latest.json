@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0.0",
   "slug": "chess-com-blitz",
-  "generated_at": "2026-12-17T22:49:53Z",
-  "as_of": "2026-12-17T22:49:53Z",
+  "generated_at": "2026-12-18T02:22:57Z",
+  "as_of": "2026-12-18T02:22:57Z",
   "period": {
     "label": "live_blitz"
   },
@@ -15,7 +15,7 @@
       "rank": 1,
       "id": "Hikaru",
       "name": "Hikaru Nakamura",
-      "value": 3443.0,
+      "value": 3436.0,
       "unit": "rating",
       "meta": {
         "username": "Hikaru",
@@ -195,19 +195,6 @@
     },
     {
       "rank": 15,
-      "id": "wonderfultime",
-      "name": "Tuan Minh Le",
-      "value": 3262.0,
-      "unit": "rating",
-      "meta": {
-        "username": "wonderfultime",
-        "title": "GM",
-        "country_url": "https://api.chess.com/pub/country/VN",
-        "category": "live_blitz"
-      }
-    },
-    {
-      "rank": 16,
       "id": "amintabatabaei",
       "name": "Amin Tabatabaei",
       "value": 3258.0,
@@ -220,20 +207,7 @@
       }
     },
     {
-      "rank": 17,
-      "id": "ChristopherYoo",
-      "name": "Christopher Woojin Yoo",
-      "value": 3256.0,
-      "unit": "rating",
-      "meta": {
-        "username": "ChristopherYoo",
-        "title": "GM",
-        "country_url": "https://api.chess.com/pub/country/TV",
-        "category": "live_blitz"
-      }
-    },
-    {
-      "rank": 18,
+      "rank": 16,
       "id": "Sibelephant",
       "name": "Vladislav Artemiev",
       "value": 3255.0,
@@ -246,7 +220,7 @@
       }
     },
     {
-      "rank": 19,
+      "rank": 17,
       "id": "Polish_fighter3000",
       "name": "Jan-Krzysztof Duda",
       "value": 3252.0,
@@ -259,7 +233,7 @@
       }
     },
     {
-      "rank": 20,
+      "rank": 18,
       "id": "LyonBeast",
       "name": "Maxime Vachier-Lagrave",
       "value": 3252.0,
@@ -272,7 +246,46 @@
       }
     },
     {
+      "rank": 19,
+      "id": "wonderfultime",
+      "name": "Tuan Minh Le",
+      "value": 3250.0,
+      "unit": "rating",
+      "meta": {
+        "username": "wonderfultime",
+        "title": "GM",
+        "country_url": "https://api.chess.com/pub/country/VN",
+        "category": "live_blitz"
+      }
+    },
+    {
+      "rank": 20,
+      "id": "ChristopherYoo",
+      "name": "Christopher Woojin Yoo",
+      "value": 3250.0,
+      "unit": "rating",
+      "meta": {
+        "username": "ChristopherYoo",
+        "title": "GM",
+        "country_url": "https://api.chess.com/pub/country/TV",
+        "category": "live_blitz"
+      }
+    },
+    {
       "rank": 21,
+      "id": "FabianoCaruana",
+      "name": "Fabiano Caruana",
+      "value": 3250.0,
+      "unit": "rating",
+      "meta": {
+        "username": "FabianoCaruana",
+        "title": "GM",
+        "country_url": "https://api.chess.com/pub/country/US",
+        "category": "live_blitz"
+      }
+    },
+    {
+      "rank": 22,
       "id": "spicycaterpillar",
       "name": "Ray Robson",
       "value": 3248.0,
@@ -285,7 +298,7 @@
       }
     },
     {
-      "rank": 22,
+      "rank": 23,
       "id": "mishanick",
       "name": "Aleksei Sarana",
       "value": 3248.0,
@@ -298,26 +311,13 @@
       }
     },
     {
-      "rank": 23,
+      "rank": 24,
       "id": "Konavets",
       "name": "Sam Sevian",
       "value": 3246.0,
       "unit": "rating",
       "meta": {
         "username": "Konavets",
-        "title": "GM",
-        "country_url": "https://api.chess.com/pub/country/US",
-        "category": "live_blitz"
-      }
-    },
-    {
-      "rank": 24,
-      "id": "FabianoCaruana",
-      "name": "Fabiano Caruana",
-      "value": 3246.0,
-      "unit": "rating",
-      "meta": {
-        "username": "FabianoCaruana",
         "title": "GM",
         "country_url": "https://api.chess.com/pub/country/US",
         "category": "live_blitz"
@@ -481,6 +481,19 @@
     },
     {
       "rank": 37,
+      "id": "Oleksandr_Bortnyk",
+      "name": "Oleksandr Bortnyk",
+      "value": 3228.0,
+      "unit": "rating",
+      "meta": {
+        "username": "Oleksandr_Bortnyk",
+        "title": "GM",
+        "country_url": "https://api.chess.com/pub/country/US",
+        "category": "live_blitz"
+      }
+    },
+    {
+      "rank": 38,
       "id": "GHANDEEVAM2003",
       "name": "Arjun Erigaisi",
       "value": 3226.0,
@@ -493,7 +506,7 @@
       }
     },
     {
-      "rank": 38,
+      "rank": 39,
       "id": "Micki-taryan",
       "name": "Haik Martirosyan",
       "value": 3225.0,
@@ -502,19 +515,6 @@
         "username": "Micki-taryan",
         "title": "GM",
         "country_url": "https://api.chess.com/pub/country/AM",
-        "category": "live_blitz"
-      }
-    },
-    {
-      "rank": 39,
-      "id": "Oleksandr_Bortnyk",
-      "name": "Oleksandr Bortnyk",
-      "value": 3224.0,
-      "unit": "rating",
-      "meta": {
-        "username": "Oleksandr_Bortnyk",
-        "title": "GM",
-        "country_url": "https://api.chess.com/pub/country/US",
         "category": "live_blitz"
       }
     },
@@ -535,7 +535,7 @@
       "rank": 41,
       "id": "lachesisQ",
       "name": "Ian Nepomniachtchi",
-      "value": 3222.0,
+      "value": 3223.0,
       "unit": "rating",
       "meta": {
         "username": "lachesisQ",
@@ -559,6 +559,19 @@
     },
     {
       "rank": 43,
+      "id": "Duhless",
+      "name": "Daniil Dubov",
+      "value": 3221.0,
+      "unit": "rating",
+      "meta": {
+        "username": "Duhless",
+        "title": "GM",
+        "country_url": "https://api.chess.com/pub/country/RU",
+        "category": "live_blitz"
+      }
+    },
+    {
+      "rank": 44,
       "id": "FairChess_on_YouTube",
       "name": "Dmitry Andreikin",
       "value": 3220.0,
@@ -571,7 +584,7 @@
       }
     },
     {
-      "rank": 44,
+      "rank": 45,
       "id": "chess_master_8820",
       "name": "Radin Yadegar",
       "value": 3218.0,
@@ -584,7 +597,20 @@
       }
     },
     {
-      "rank": 45,
+      "rank": 46,
+      "id": "jefferyx",
+      "name": "Jeffery Xiong",
+      "value": 3218.0,
+      "unit": "rating",
+      "meta": {
+        "username": "jefferyx",
+        "title": "GM",
+        "country_url": "https://api.chess.com/pub/country/US",
+        "category": "live_blitz"
+      }
+    },
+    {
+      "rank": 47,
       "id": "Zhuu96",
       "name": "Zhamsaran Tsydypov",
       "value": 3216.0,
@@ -597,36 +623,10 @@
       }
     },
     {
-      "rank": 46,
-      "id": "jefferyx",
-      "name": "Jeffery Xiong",
-      "value": 3214.0,
-      "unit": "rating",
-      "meta": {
-        "username": "jefferyx",
-        "title": "GM",
-        "country_url": "https://api.chess.com/pub/country/US",
-        "category": "live_blitz"
-      }
-    },
-    {
-      "rank": 47,
-      "id": "Sargsyan_Shant",
-      "name": "Shant Sargsyan",
-      "value": 3210.0,
-      "unit": "rating",
-      "meta": {
-        "username": "Sargsyan_Shant",
-        "title": "GM",
-        "country_url": "https://api.chess.com/pub/country/AM",
-        "category": "live_blitz"
-      }
-    },
-    {
       "rank": 48,
       "id": "MITerryble",
       "name": "Renato Terry",
-      "value": 3210.0,
+      "value": 3213.0,
       "unit": "rating",
       "meta": {
         "username": "MITerryble",
@@ -637,27 +637,27 @@
     },
     {
       "rank": 49,
-      "id": "Salem-AR",
-      "name": "Salem AR Saleh",
-      "value": 3207.0,
+      "id": "Jospem",
+      "name": "Jose Martinez",
+      "value": 3211.0,
       "unit": "rating",
       "meta": {
-        "username": "Salem-AR",
+        "username": "Jospem",
         "title": "GM",
-        "country_url": "https://api.chess.com/pub/country/AE",
+        "country_url": "https://api.chess.com/pub/country/MX",
         "category": "live_blitz"
       }
     },
     {
       "rank": 50,
-      "id": "Orange_Ghost",
-      "name": "Yoav Milikow",
-      "value": 3206.0,
+      "id": "Sargsyan_Shant",
+      "name": "Shant Sargsyan",
+      "value": 3210.0,
       "unit": "rating",
       "meta": {
-        "username": "Orange_Ghost",
-        "title": "IM",
-        "country_url": "https://api.chess.com/pub/country/IL",
+        "username": "Sargsyan_Shant",
+        "title": "GM",
+        "country_url": "https://api.chess.com/pub/country/AM",
         "category": "live_blitz"
       }
     }
@@ -666,7 +666,7 @@
     {
       "name": "Chess.com",
       "url": "https://api.chess.com/pub/leaderboards",
-      "fetched_at": "2026-12-17T22:49:53Z",
+      "fetched_at": "2026-12-18T02:22:57Z",
       "http_status": 200
     }
   ]
