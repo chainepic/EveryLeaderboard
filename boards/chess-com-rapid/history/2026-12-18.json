@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0.0",
   "slug": "chess-com-rapid",
-  "generated_at": "2026-12-18T09:41:14Z",
-  "as_of": "2026-12-18T09:41:14Z",
+  "generated_at": "2026-12-18T16:16:43Z",
+  "as_of": "2026-12-18T16:16:43Z",
   "period": {
     "label": "live_rapid"
   },
@@ -158,7 +158,7 @@
       "rank": 12,
       "id": "Swiss_Fighter",
       "name": "Gabriel Gähwiler",
-      "value": 2762.0,
+      "value": 2763.0,
       "unit": "rating",
       "meta": {
         "username": "Swiss_Fighter",
@@ -260,6 +260,19 @@
     },
     {
       "rank": 20,
+      "id": "Nitzan_Steinberg",
+      "name": "Nitzan Steinberg",
+      "value": 2732.0,
+      "unit": "rating",
+      "meta": {
+        "username": "Nitzan_Steinberg",
+        "title": "GM",
+        "country_url": "https://api.chess.com/pub/country/IL",
+        "category": "live_rapid"
+      }
+    },
+    {
+      "rank": 21,
       "id": "umutataakbas",
       "name": "Umut Ata Akbas",
       "value": 2730.0,
@@ -272,7 +285,7 @@
       }
     },
     {
-      "rank": 21,
+      "rank": 22,
       "id": "Khvicha_Supatashvili",
       "name": "Khvicha Supatashvili",
       "value": 2729.0,
@@ -281,19 +294,6 @@
         "username": "Khvicha_Supatashvili",
         "title": "IM",
         "country_url": "https://api.chess.com/pub/country/GE",
-        "category": "live_rapid"
-      }
-    },
-    {
-      "rank": 22,
-      "id": "Nitzan_Steinberg",
-      "name": "Nitzan Steinberg",
-      "value": 2728.0,
-      "unit": "rating",
-      "meta": {
-        "username": "Nitzan_Steinberg",
-        "title": "GM",
-        "country_url": "https://api.chess.com/pub/country/IL",
         "category": "live_rapid"
       }
     },
@@ -559,19 +559,6 @@
     },
     {
       "rank": 43,
-      "id": "SashaMasha11",
-      "name": "SashaMasha11",
-      "value": 2684.0,
-      "unit": "rating",
-      "meta": {
-        "username": "SashaMasha11",
-        "title": null,
-        "country_url": "https://api.chess.com/pub/country/US",
-        "category": "live_rapid"
-      }
-    },
-    {
-      "rank": 44,
       "id": "Tchebytchev",
       "name": "Tchebytchev",
       "value": 2682.0,
@@ -584,7 +571,7 @@
       }
     },
     {
-      "rank": 45,
+      "rank": 44,
       "id": "last8pawns",
       "name": "William Summerfield",
       "value": 2682.0,
@@ -597,7 +584,7 @@
       }
     },
     {
-      "rank": 46,
+      "rank": 45,
       "id": "JohnDanielBryantIII",
       "name": "John Daniel Bryant",
       "value": 2681.0,
@@ -610,7 +597,7 @@
       }
     },
     {
-      "rank": 47,
+      "rank": 46,
       "id": "TenisMaster",
       "name": "Yuniesky Quesada",
       "value": 2680.0,
@@ -623,7 +610,7 @@
       }
     },
     {
-      "rank": 48,
+      "rank": 47,
       "id": "grandmastergauri",
       "name": "Gauri Shankar",
       "value": 2680.0,
@@ -636,7 +623,7 @@
       }
     },
     {
-      "rank": 49,
+      "rank": 48,
       "id": "GMBenjaminBok",
       "name": "Benjamin Bok",
       "value": 2679.0,
@@ -649,7 +636,7 @@
       }
     },
     {
-      "rank": 50,
+      "rank": 49,
       "id": "BLITZMASTER",
       "name": "Robby Adamson",
       "value": 2672.0,
@@ -660,13 +647,26 @@
         "country_url": "https://api.chess.com/pub/country/US",
         "category": "live_rapid"
       }
+    },
+    {
+      "rank": 50,
+      "id": "SashaMasha11",
+      "name": "SashaMasha11",
+      "value": 2671.0,
+      "unit": "rating",
+      "meta": {
+        "username": "SashaMasha11",
+        "title": null,
+        "country_url": "https://api.chess.com/pub/country/US",
+        "category": "live_rapid"
+      }
     }
   ],
   "source_fetched": [
     {
       "name": "Chess.com",
       "url": "https://api.chess.com/pub/leaderboards",
-      "fetched_at": "2026-12-18T09:41:14Z",
+      "fetched_at": "2026-12-18T16:16:43Z",
       "http_status": 200
     }
   ]
