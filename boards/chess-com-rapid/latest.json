@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0.0",
   "slug": "chess-com-rapid",
-  "generated_at": "2026-12-18T02:22:57Z",
-  "as_of": "2026-12-18T02:22:57Z",
+  "generated_at": "2026-12-18T09:41:14Z",
+  "as_of": "2026-12-18T09:41:14Z",
   "period": {
     "label": "live_rapid"
   },
@@ -559,6 +559,19 @@
     },
     {
       "rank": 43,
+      "id": "SashaMasha11",
+      "name": "SashaMasha11",
+      "value": 2684.0,
+      "unit": "rating",
+      "meta": {
+        "username": "SashaMasha11",
+        "title": null,
+        "country_url": "https://api.chess.com/pub/country/US",
+        "category": "live_rapid"
+      }
+    },
+    {
+      "rank": 44,
       "id": "Tchebytchev",
       "name": "Tchebytchev",
       "value": 2682.0,
@@ -571,7 +584,7 @@
       }
     },
     {
-      "rank": 44,
+      "rank": 45,
       "id": "last8pawns",
       "name": "William Summerfield",
       "value": 2682.0,
@@ -584,7 +597,20 @@
       }
     },
     {
-      "rank": 45,
+      "rank": 46,
+      "id": "JohnDanielBryantIII",
+      "name": "John Daniel Bryant",
+      "value": 2681.0,
+      "unit": "rating",
+      "meta": {
+        "username": "JohnDanielBryantIII",
+        "title": "IM",
+        "country_url": "https://api.chess.com/pub/country/US",
+        "category": "live_rapid"
+      }
+    },
+    {
+      "rank": 47,
       "id": "TenisMaster",
       "name": "Yuniesky Quesada",
       "value": 2680.0,
@@ -597,7 +623,7 @@
       }
     },
     {
-      "rank": 46,
+      "rank": 48,
       "id": "grandmastergauri",
       "name": "Gauri Shankar",
       "value": 2680.0,
@@ -610,7 +636,7 @@
       }
     },
     {
-      "rank": 47,
+      "rank": 49,
       "id": "GMBenjaminBok",
       "name": "Benjamin Bok",
       "value": 2679.0,
@@ -619,32 +645,6 @@
         "username": "GMBenjaminBok",
         "title": "GM",
         "country_url": "https://api.chess.com/pub/country/NL",
-        "category": "live_rapid"
-      }
-    },
-    {
-      "rank": 48,
-      "id": "JohnDanielBryantIII",
-      "name": "John Daniel Bryant",
-      "value": 2679.0,
-      "unit": "rating",
-      "meta": {
-        "username": "JohnDanielBryantIII",
-        "title": "IM",
-        "country_url": "https://api.chess.com/pub/country/US",
-        "category": "live_rapid"
-      }
-    },
-    {
-      "rank": 49,
-      "id": "SashaMasha11",
-      "name": "SashaMasha11",
-      "value": 2678.0,
-      "unit": "rating",
-      "meta": {
-        "username": "SashaMasha11",
-        "title": null,
-        "country_url": "https://api.chess.com/pub/country/US",
         "category": "live_rapid"
       }
     },
@@ -666,7 +666,7 @@
     {
       "name": "Chess.com",
       "url": "https://api.chess.com/pub/leaderboards",
-      "fetched_at": "2026-12-18T02:22:57Z",
+      "fetched_at": "2026-12-18T09:41:14Z",
       "http_status": 200
     }
   ]
