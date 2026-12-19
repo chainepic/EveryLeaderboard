@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0.0",
   "slug": "chess-com-rapid",
-  "generated_at": "2026-12-19T06:16:52Z",
-  "as_of": "2026-12-19T06:16:52Z",
+  "generated_at": "2026-12-19T12:31:24Z",
+  "as_of": "2026-12-19T12:31:24Z",
   "period": {
     "label": "live_rapid"
   },
@@ -156,19 +156,6 @@
     },
     {
       "rank": 12,
-      "id": "Swiss_Fighter",
-      "name": "Gabriel Gähwiler",
-      "value": 2765.0,
-      "unit": "rating",
-      "meta": {
-        "username": "Swiss_Fighter",
-        "title": "IM",
-        "country_url": "https://api.chess.com/pub/country/CH",
-        "category": "live_rapid"
-      }
-    },
-    {
-      "rank": 13,
       "id": "Chasing_Checkmate",
       "name": "Corey Acor",
       "value": 2759.0,
@@ -181,7 +168,7 @@
       }
     },
     {
-      "rank": 14,
+      "rank": 13,
       "id": "astralpulse",
       "name": "Alex Goldin",
       "value": 2759.0,
@@ -190,6 +177,19 @@
         "username": "astralpulse",
         "title": "GM",
         "country_url": "https://api.chess.com/pub/country/US",
+        "category": "live_rapid"
+      }
+    },
+    {
+      "rank": 14,
+      "id": "Swiss_Fighter",
+      "name": "Gabriel Gähwiler",
+      "value": 2748.0,
+      "unit": "rating",
+      "meta": {
+        "username": "Swiss_Fighter",
+        "title": "IM",
+        "country_url": "https://api.chess.com/pub/country/CH",
         "category": "live_rapid"
       }
     },
@@ -666,7 +666,7 @@
     {
       "name": "Chess.com",
       "url": "https://api.chess.com/pub/leaderboards",
-      "fetched_at": "2026-12-19T06:16:52Z",
+      "fetched_at": "2026-12-19T12:31:24Z",
       "http_status": 200
     }
   ]
