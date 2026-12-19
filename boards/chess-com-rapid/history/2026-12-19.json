@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0.0",
   "slug": "chess-com-rapid",
-  "generated_at": "2026-12-19T00:32:27Z",
-  "as_of": "2026-12-19T00:32:27Z",
+  "generated_at": "2026-12-19T06:16:52Z",
+  "as_of": "2026-12-19T06:16:52Z",
   "period": {
     "label": "live_rapid"
   },
@@ -312,6 +312,19 @@
     },
     {
       "rank": 24,
+      "id": "LikeWater",
+      "name": "Alexander Velikanov",
+      "value": 2721.0,
+      "unit": "rating",
+      "meta": {
+        "username": "LikeWater",
+        "title": "IM",
+        "country_url": "https://api.chess.com/pub/country/US",
+        "category": "live_rapid"
+      }
+    },
+    {
+      "rank": 25,
       "id": "Liindseeyy",
       "name": "Liindseeyy",
       "value": 2716.0,
@@ -324,7 +337,7 @@
       }
     },
     {
-      "rank": 25,
+      "rank": 26,
       "id": "lethalspider7",
       "name": "lethalspider7",
       "value": 2716.0,
@@ -337,33 +350,7 @@
       }
     },
     {
-      "rank": 26,
-      "id": "LikeWater",
-      "name": "Alexander Velikanov",
-      "value": 2716.0,
-      "unit": "rating",
-      "meta": {
-        "username": "LikeWater",
-        "title": "IM",
-        "country_url": "https://api.chess.com/pub/country/US",
-        "category": "live_rapid"
-      }
-    },
-    {
       "rank": 27,
-      "id": "linlin1812",
-      "name": "Patrick Liu",
-      "value": 2716.0,
-      "unit": "rating",
-      "meta": {
-        "username": "linlin1812",
-        "title": "FM",
-        "country_url": "https://api.chess.com/pub/country/US",
-        "category": "live_rapid"
-      }
-    },
-    {
-      "rank": 28,
       "id": "69360420obama",
       "name": "69360420obama",
       "value": 2708.0,
@@ -372,6 +359,19 @@
         "username": "69360420obama",
         "title": null,
         "country_url": "https://api.chess.com/pub/country/SG",
+        "category": "live_rapid"
+      }
+    },
+    {
+      "rank": 28,
+      "id": "linlin1812",
+      "name": "Patrick Liu",
+      "value": 2708.0,
+      "unit": "rating",
+      "meta": {
+        "username": "linlin1812",
+        "title": "FM",
+        "country_url": "https://api.chess.com/pub/country/US",
         "category": "live_rapid"
       }
     },
@@ -666,7 +666,7 @@
     {
       "name": "Chess.com",
       "url": "https://api.chess.com/pub/leaderboards",
-      "fetched_at": "2026-12-19T00:32:27Z",
+      "fetched_at": "2026-12-19T06:16:52Z",
       "http_status": 200
     }
   ]
