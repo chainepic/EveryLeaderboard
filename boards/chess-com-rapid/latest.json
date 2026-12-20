@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0.0",
   "slug": "chess-com-rapid",
-  "generated_at": "2026-12-20T06:25:20Z",
-  "as_of": "2026-12-20T06:25:20Z",
+  "generated_at": "2026-12-20T13:24:12Z",
+  "as_of": "2026-12-20T13:24:12Z",
   "period": {
     "label": "live_rapid"
   },
@@ -182,6 +182,19 @@
     },
     {
       "rank": 14,
+      "id": "AntrolaChess",
+      "name": "AntrolaChess",
+      "value": 2755.0,
+      "unit": "rating",
+      "meta": {
+        "username": "AntrolaChess",
+        "title": null,
+        "country_url": "https://api.chess.com/pub/country/GB",
+        "category": "live_rapid"
+      }
+    },
+    {
+      "rank": 15,
       "id": "Swiss_Fighter",
       "name": "Gabriel Gähwiler",
       "value": 2754.0,
@@ -190,19 +203,6 @@
         "username": "Swiss_Fighter",
         "title": "IM",
         "country_url": "https://api.chess.com/pub/country/CH",
-        "category": "live_rapid"
-      }
-    },
-    {
-      "rank": 15,
-      "id": "AntrolaChess",
-      "name": "AntrolaChess",
-      "value": 2746.0,
-      "unit": "rating",
-      "meta": {
-        "username": "AntrolaChess",
-        "title": null,
-        "country_url": "https://api.chess.com/pub/country/GB",
         "category": "live_rapid"
       }
     },
@@ -650,13 +650,13 @@
     },
     {
       "rank": 50,
-      "id": "SashaMasha11",
-      "name": "SashaMasha11",
+      "id": "jefferyx",
+      "name": "Jeffery Xiong",
       "value": 2671.0,
       "unit": "rating",
       "meta": {
-        "username": "SashaMasha11",
-        "title": null,
+        "username": "jefferyx",
+        "title": "GM",
         "country_url": "https://api.chess.com/pub/country/US",
         "category": "live_rapid"
       }
@@ -666,7 +666,7 @@
     {
       "name": "Chess.com",
       "url": "https://api.chess.com/pub/leaderboards",
-      "fetched_at": "2026-12-20T06:25:20Z",
+      "fetched_at": "2026-12-20T13:24:12Z",
       "http_status": 200
     }
   ]
