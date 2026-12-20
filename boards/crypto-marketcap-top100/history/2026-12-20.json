@@ -1,0 +1,1223 @@
+{
+  "schema_version": "1.0.0",
+  "slug": "crypto-marketcap-top100",
+  "generated_at": "2026-12-20T06:25:21Z",
+  "as_of": "2026-12-20T06:25:21Z",
+  "period": {
+    "label": "live"
+  },
+  "metric": {
+    "id": "market_cap_usd",
+    "unit": "USD"
+  },
+  "items": [
+    {
+      "rank": 1,
+      "id": "bitcoin",
+      "name": "Bitcoin",
+      "value": 938438746740.0,
+      "unit": "USD",
+      "meta": {
+        "symbol": "btc",
+        "price": 46633,
+        "market_cap_rank": 1
+      }
+    },
+    {
+      "rank": 2,
+      "id": "ethereum",
+      "name": "Ethereum",
+      "value": 189736012286.0,
+      "unit": "USD",
+      "meta": {
+        "symbol": "eth",
+        "price": 1551.11,
+        "market_cap_rank": 2
+      }
+    },
+    {
+      "rank": 3,
+      "id": "tether",
+      "name": "Tether",
+      "value": 170062724552.0,
+      "unit": "USD",
+      "meta": {
+        "symbol": "usdt",
+        "price": 0.999356,
+        "market_cap_rank": 3
+      }
+    },
+    {
+      "rank": 4,
+      "id": "usd-coin",
+      "name": "USDC",
+      "value": 69313892229.0,
+      "unit": "USD",
+      "meta": {
+        "symbol": "usdc",
+        "price": 0.99964,
+        "market_cap_rank": 4
+      }
+    },
+    {
+      "rank": 5,
+      "id": "binancecoin",
+      "name": "BNB",
+      "value": 59400608953.0,
+      "unit": "USD",
+      "meta": {
+        "symbol": "bnb",
+        "price": 451.72,
+        "market_cap_rank": 5
+      }
+    },
+    {
+      "rank": 6,
+      "id": "ripple",
+      "name": "XRP",
+      "value": 49924258374.0,
+      "unit": "USD",
+      "meta": {
+        "symbol": "xrp",
+        "price": 0.783297,
+        "market_cap_rank": 6
+      }
+    },
+    {
+      "rank": 7,
+      "id": "solana",
+      "name": "Solana",
+      "value": 35436698278.0,
+      "unit": "USD",
+      "meta": {
+        "symbol": "sol",
+        "price": 59.47,
+        "market_cap_rank": 7
+      }
+    },
+    {
+      "rank": 8,
+      "id": "figure-heloc",
+      "name": "Figure Heloc",
+      "value": 30386997043.0,
+      "unit": "USD",
+      "meta": {
+        "symbol": "figr_heloc",
+        "price": 1.065,
+        "market_cap_rank": 8
+      }
+    },
+    {
+      "rank": 9,
+      "id": "tron",
+      "name": "TRON",
+      "value": 26905894662.0,
+      "unit": "USD",
+      "meta": {
+        "symbol": "trx",
+        "price": 0.28294,
+        "market_cap_rank": 9
+      }
+    },
+    {
+      "rank": 10,
+      "id": "hyperliquid",
+      "name": "Hyperliquid",
+      "value": 15599901475.0,
+      "unit": "USD",
+      "meta": {
+        "symbol": "hype",
+        "price": 66.29,
+        "market_cap_rank": 10
+      }
+    },
+    {
+      "rank": 11,
+      "id": "zcash",
+      "name": "Zcash",
+      "value": 11452860184.0,
+      "unit": "USD",
+      "meta": {
+        "symbol": "zec",
+        "price": 670.07,
+        "market_cap_rank": 11
+      }
+    },
+    {
+      "rank": 12,
+      "id": "leo-token",
+      "name": "LEO Token",
+      "value": 8172683709.0,
+      "unit": "USD",
+      "meta": {
+        "symbol": "leo",
+        "price": 8.88,
+        "market_cap_rank": 12
+      }
+    },
+    {
+      "rank": 13,
+      "id": "dogecoin",
+      "name": "Dogecoin",
+      "value": 7814870416.0,
+      "unit": "USD",
+      "meta": {
+        "symbol": "doge",
+        "price": 0.04970396,
+        "market_cap_rank": 13
+      }
+    },
+    {
+      "rank": 14,
+      "id": "usds",
+      "name": "USDS",
+      "value": 7492532833.0,
+      "unit": "USD",
+      "meta": {
+        "symbol": "usds",
+        "price": 1.0,
+        "market_cap_rank": 14
+      }
+    },
+    {
+      "rank": 15,
+      "id": "monero",
+      "name": "Monero",
+      "value": 7135092694.0,
+      "unit": "USD",
+      "meta": {
+        "symbol": "xmr",
+        "price": 378.6,
+        "market_cap_rank": 15
+      }
+    },
+    {
+      "rank": 16,
+      "id": "chainlink",
+      "name": "Chainlink",
+      "value": 6112932952.0,
+      "unit": "USD",
+      "meta": {
+        "symbol": "link",
+        "price": 7.86,
+        "market_cap_rank": 16
+      }
+    },
+    {
+      "rank": 17,
+      "id": "whitebit",
+      "name": "WhiteBIT Coin",
+      "value": 5790505820.0,
+      "unit": "USD",
+      "meta": {
+        "symbol": "wbt",
+        "price": 48.88,
+        "market_cap_rank": 17
+      }
+    },
+    {
+      "rank": 18,
+      "id": "cardano",
+      "name": "Cardano",
+      "value": 4954644899.0,
+      "unit": "USD",
+      "meta": {
+        "symbol": "ada",
+        "price": 0.131754,
+        "market_cap_rank": 18
+      }
+    },
+    {
+      "rank": 19,
+      "id": "ethena-usde",
+      "name": "Ethena USDe",
+      "value": 4735769167.0,
+      "unit": "USD",
+      "meta": {
+        "symbol": "usde",
+        "price": 0.999532,
+        "market_cap_rank": 19
+      }
+    },
+    {
+      "rank": 20,
+      "id": "dai",
+      "name": "Dai",
+      "value": 4221353595.0,
+      "unit": "USD",
+      "meta": {
+        "symbol": "dai",
+        "price": 1.0,
+        "market_cap_rank": 20
+      }
+    },
+    {
+      "rank": 21,
+      "id": "stellar",
+      "name": "Stellar",
+      "value": 4211160054.0,
+      "unit": "USD",
+      "meta": {
+        "symbol": "xlm",
+        "price": 0.11807,
+        "market_cap_rank": 21
+      }
+    },
+    {
+      "rank": 22,
+      "id": "bitcoin-cash",
+      "name": "Bitcoin Cash",
+      "value": 3692335502.0,
+      "unit": "USD",
+      "meta": {
+        "symbol": "bch",
+        "price": 183.42,
+        "market_cap_rank": 22
+      }
+    },
+    {
+      "rank": 23,
+      "id": "litecoin",
+      "name": "Litecoin",
+      "value": 3332958488.0,
+      "unit": "USD",
+      "meta": {
+        "symbol": "ltc",
+        "price": 42.76,
+        "market_cap_rank": 23
+      }
+    },
+    {
+      "rank": 24,
+      "id": "near",
+      "name": "NEAR Protocol",
+      "value": 3146864738.0,
+      "unit": "USD",
+      "meta": {
+        "symbol": "near",
+        "price": 2.39,
+        "market_cap_rank": 24
+      }
+    },
+    {
+      "rank": 25,
+      "id": "canton-network",
+      "name": "Canton",
+      "value": 3098854127.0,
+      "unit": "USD",
+      "meta": {
+        "symbol": "cc",
+        "price": 0.076987,
+        "market_cap_rank": 25
+      }
+    },
+    {
+      "rank": 26,
+      "id": "ripple-usd",
+      "name": "Ripple USD",
+      "value": 3066568283.0,
+      "unit": "USD",
+      "meta": {
+        "symbol": "rlusd",
+        "price": 0.99983,
+        "market_cap_rank": 26
+      }
+    },
+    {
+      "rank": 27,
+      "id": "tether-gold",
+      "name": "Tether Gold",
+      "value": 2942426015.0,
+      "unit": "USD",
+      "meta": {
+        "symbol": "xaut",
+        "price": 3637.26,
+        "market_cap_rank": 27
+      }
+    },
+    {
+      "rank": 28,
+      "id": "uniswap",
+      "name": "Uniswap",
+      "value": 2707640112.0,
+      "unit": "USD",
+      "meta": {
+        "symbol": "uni",
+        "price": 4.47,
+        "market_cap_rank": 28
+      }
+    },
+    {
+      "rank": 29,
+      "id": "avalanche-2",
+      "name": "Avalanche",
+      "value": 2693424240.0,
+      "unit": "USD",
+      "meta": {
+        "symbol": "avax",
+        "price": 6.03,
+        "market_cap_rank": 29
+      }
+    },
+    {
+      "rank": 30,
+      "id": "global-dollar",
+      "name": "Global Dollar",
+      "value": 2584935802.0,
+      "unit": "USD",
+      "meta": {
+        "symbol": "usdg",
+        "price": 1.0,
+        "market_cap_rank": 30
+      }
+    },
+    {
+      "rank": 31,
+      "id": "hashnote-usyc",
+      "name": "Circle USYC",
+      "value": 2522393259.0,
+      "unit": "USD",
+      "meta": {
+        "symbol": "usyc",
+        "price": 1.15,
+        "market_cap_rank": 31
+      }
+    },
+    {
+      "rank": 32,
+      "id": "paypal-usd",
+      "name": "PayPal USD",
+      "value": 2518252127.0,
+      "unit": "USD",
+      "meta": {
+        "symbol": "pyusd",
+        "price": 1.0,
+        "market_cap_rank": 32
+      }
+    },
+    {
+      "rank": 33,
+      "id": "sui",
+      "name": "Sui",
+      "value": 2482935290.0,
+      "unit": "USD",
+      "meta": {
+        "symbol": "sui",
+        "price": 0.596867,
+        "market_cap_rank": 33
+      }
+    },
+    {
+      "rank": 34,
+      "id": "blackrock-usd-institutional-digital-liquidity-fund",
+      "name": "BlackRock USD Institutional Digital Liquidity Fund",
+      "value": 2380888062.0,
+      "unit": "USD",
+      "meta": {
+        "symbol": "buidl",
+        "price": 1.0,
+        "market_cap_rank": 34
+      }
+    },
+    {
+      "rank": 35,
+      "id": "ondo-us-dollar-yield",
+      "name": "Ondo US Dollar Yield",
+      "value": 2380836813.0,
+      "unit": "USD",
+      "meta": {
+        "symbol": "usdy",
+        "price": 1.16,
+        "market_cap_rank": 35
+      }
+    },
+    {
+      "rank": 36,
+      "id": "spiko-amundi-overnight-swap-fund-eur",
+      "name": "Spiko Amundi Overnight Swap Fund (EUR)",
+      "value": 2317126108.0,
+      "unit": "USD",
+      "meta": {
+        "symbol": "eursafo",
+        "price": 1.088,
+        "market_cap_rank": 36
+      }
+    },
+    {
+      "rank": 37,
+      "id": "the-open-network",
+      "name": "Gram (prev. Toncoin)",
+      "value": 2223491391.0,
+      "unit": "USD",
+      "meta": {
+        "symbol": "gram",
+        "price": 0.759954,
+        "market_cap_rank": 37
+      }
+    },
+    {
+      "rank": 38,
+      "id": "hedera-hashgraph",
+      "name": "Hedera",
+      "value": 2122068588.0,
+      "unit": "USD",
+      "meta": {
+        "symbol": "hbar",
+        "price": 0.04783379,
+        "market_cap_rank": 38
+      }
+    },
+    {
+      "rank": 39,
+      "id": "bitway",
+      "name": "Bitway",
+      "value": 2105432271.0,
+      "unit": "USD",
+      "meta": {
+        "symbol": "btw",
+        "price": 2.93,
+        "market_cap_rank": 39
+      }
+    },
+    {
+      "rank": 40,
+      "id": "bittensor",
+      "name": "Bittensor",
+      "value": 2060984047.0,
+      "unit": "USD",
+      "meta": {
+        "symbol": "tao",
+        "price": 175.65,
+        "market_cap_rank": 40
+      }
+    },
+    {
+      "rank": 41,
+      "id": "usd1-wlfi",
+      "name": "USD1",
+      "value": 1982159638.0,
+      "unit": "USD",
+      "meta": {
+        "symbol": "usd1",
+        "price": 0.998597,
+        "market_cap_rank": 41
+      }
+    },
+    {
+      "rank": 42,
+      "id": "shiba-inu",
+      "name": "Shiba Inu",
+      "value": 1913835004.0,
+      "unit": "USD",
+      "meta": {
+        "symbol": "shib",
+        "price": 3.25e-06,
+        "market_cap_rank": 42
+      }
+    },
+    {
+      "rank": 43,
+      "id": "quant-network",
+      "name": "Quant",
+      "value": 1817617540.0,
+      "unit": "USD",
+      "meta": {
+        "symbol": "qnt",
+        "price": 124.76,
+        "market_cap_rank": 43
+      }
+    },
+    {
+      "rank": 44,
+      "id": "united-stables",
+      "name": "United Stables",
+      "value": 1776300103.0,
+      "unit": "USD",
+      "meta": {
+        "symbol": "u",
+        "price": 0.999808,
+        "market_cap_rank": 44
+      }
+    },
+    {
+      "rank": 45,
+      "id": "ethena",
+      "name": "Ethena",
+      "value": 1751498484.0,
+      "unit": "USD",
+      "meta": {
+        "symbol": "ena",
+        "price": 0.128786,
+        "market_cap_rank": 45
+      }
+    },
+    {
+      "rank": 46,
+      "id": "crypto-com-chain",
+      "name": "Cronos",
+      "value": 1748988396.0,
+      "unit": "USD",
+      "meta": {
+        "symbol": "cro",
+        "price": 0.03289454,
+        "market_cap_rank": 46
+      }
+    },
+    {
+      "rank": 47,
+      "id": "pepe",
+      "name": "Pepe",
+      "value": 1730338578.0,
+      "unit": "USD",
+      "meta": {
+        "symbol": "pepe",
+        "price": 4.12e-06,
+        "market_cap_rank": 47
+      }
+    },
+    {
+      "rank": 48,
+      "id": "okb",
+      "name": "OKB",
+      "value": 1710523379.0,
+      "unit": "USD",
+      "meta": {
+        "symbol": "okb",
+        "price": 81.46,
+        "market_cap_rank": 48
+      }
+    },
+    {
+      "rank": 49,
+      "id": "falcon-finance",
+      "name": "Falcon USD",
+      "value": 1620938305.0,
+      "unit": "USD",
+      "meta": {
+        "symbol": "usdf",
+        "price": 0.995757,
+        "market_cap_rank": 49
+      }
+    },
+    {
+      "rank": 50,
+      "id": "pax-gold",
+      "name": "PAX Gold",
+      "value": 1582741788.0,
+      "unit": "USD",
+      "meta": {
+        "symbol": "paxg",
+        "price": 3629.43,
+        "market_cap_rank": 50
+      }
+    },
+    {
+      "rank": 51,
+      "id": "open-usd",
+      "name": "Open USD",
+      "value": 1526525054.0,
+      "unit": "USD",
+      "meta": {
+        "symbol": "ousd",
+        "price": 1.0,
+        "market_cap_rank": 51
+      }
+    },
+    {
+      "rank": 52,
+      "id": "usdd",
+      "name": "USDD",
+      "value": 1476861981.0,
+      "unit": "USD",
+      "meta": {
+        "symbol": "usdd",
+        "price": 0.9984,
+        "market_cap_rank": 52
+      }
+    },
+    {
+      "rank": 53,
+      "id": "aave",
+      "name": "Aave",
+      "value": 1474237456.0,
+      "unit": "USD",
+      "meta": {
+        "symbol": "aave",
+        "price": 95.44,
+        "market_cap_rank": 53
+      }
+    },
+    {
+      "rank": 54,
+      "id": "venice-token",
+      "name": "Venice Token",
+      "value": 1469452328.0,
+      "unit": "USD",
+      "meta": {
+        "symbol": "vvv",
+        "price": 29.61,
+        "market_cap_rank": 54
+      }
+    },
+    {
+      "rank": 55,
+      "id": "memecore",
+      "name": "MemeCore",
+      "value": 1346963491.0,
+      "unit": "USD",
+      "meta": {
+        "symbol": "m",
+        "price": 0.582809,
+        "market_cap_rank": 55
+      }
+    },
+    {
+      "rank": 56,
+      "id": "bfusd",
+      "name": "BFUSD",
+      "value": 1318531362.0,
+      "unit": "USD",
+      "meta": {
+        "symbol": "bfusd",
+        "price": 0.998889,
+        "market_cap_rank": 56
+      }
+    },
+    {
+      "rank": 57,
+      "id": "just",
+      "name": "JUST",
+      "value": 1268767332.0,
+      "unit": "USD",
+      "meta": {
+        "symbol": "jst",
+        "price": 0.158326,
+        "market_cap_rank": 57
+      }
+    },
+    {
+      "rank": 58,
+      "id": "morpho",
+      "name": "Morpho",
+      "value": 1235771172.0,
+      "unit": "USD",
+      "meta": {
+        "symbol": "morpho",
+        "price": 1.74,
+        "market_cap_rank": 58
+      }
+    },
+    {
+      "rank": 59,
+      "id": "usdgo",
+      "name": "USDGO",
+      "value": 1214670938.0,
+      "unit": "USD",
+      "meta": {
+        "symbol": "usdgo",
+        "price": 0.999789,
+        "market_cap_rank": 59
+      }
+    },
+    {
+      "rank": 60,
+      "id": "rain",
+      "name": "Rain",
+      "value": 1206171478.0,
+      "unit": "USD",
+      "meta": {
+        "symbol": "rain",
+        "price": 0.00168842,
+        "market_cap_rank": 60
+      }
+    },
+    {
+      "rank": 61,
+      "id": "htx-dao",
+      "name": "HTX DAO",
+      "value": 1162574265.0,
+      "unit": "USD",
+      "meta": {
+        "symbol": "htx",
+        "price": 1.31e-06,
+        "market_cap_rank": 61
+      }
+    },
+    {
+      "rank": 62,
+      "id": "sky",
+      "name": "Sky",
+      "value": 1085825562.0,
+      "unit": "USD",
+      "meta": {
+        "symbol": "sky",
+        "price": 0.0467224,
+        "market_cap_rank": 62
+      }
+    },
+    {
+      "rank": 63,
+      "id": "ondo-finance",
+      "name": "Ondo",
+      "value": 1070556374.0,
+      "unit": "USD",
+      "meta": {
+        "symbol": "ondo",
+        "price": 0.219855,
+        "market_cap_rank": 63
+      }
+    },
+    {
+      "rank": 64,
+      "id": "aster-2",
+      "name": "Aster",
+      "value": 1023568305.0,
+      "unit": "USD",
+      "meta": {
+        "symbol": "aster",
+        "price": 0.404593,
+        "market_cap_rank": 64
+      }
+    },
+    {
+      "rank": 65,
+      "id": "polkadot",
+      "name": "Polkadot",
+      "value": 1019933693.0,
+      "unit": "USD",
+      "meta": {
+        "symbol": "dot",
+        "price": 0.593744,
+        "market_cap_rank": 65
+      }
+    },
+    {
+      "rank": 66,
+      "id": "pump-fun",
+      "name": "Pump.fun",
+      "value": 999638694.0,
+      "unit": "USD",
+      "meta": {
+        "symbol": "pump",
+        "price": 0.00287069,
+        "market_cap_rank": 66
+      }
+    },
+    {
+      "rank": 67,
+      "id": "worldcoin-wld",
+      "name": "Worldcoin",
+      "value": 993547704.0,
+      "unit": "USD",
+      "meta": {
+        "symbol": "wld",
+        "price": 0.258751,
+        "market_cap_rank": 67
+      }
+    },
+    {
+      "rank": 68,
+      "id": "pieverse",
+      "name": "Pieverse",
+      "value": 982338333.0,
+      "unit": "USD",
+      "meta": {
+        "symbol": "pieverse",
+        "price": 3.57,
+        "market_cap_rank": 68
+      }
+    },
+    {
+      "rank": 69,
+      "id": "algorand",
+      "name": "Algorand",
+      "value": 955091266.0,
+      "unit": "USD",
+      "meta": {
+        "symbol": "algo",
+        "price": 0.105097,
+        "market_cap_rank": 69
+      }
+    },
+    {
+      "rank": 70,
+      "id": "internet-computer",
+      "name": "Internet Computer",
+      "value": 858443883.0,
+      "unit": "USD",
+      "meta": {
+        "symbol": "icp",
+        "price": 1.53,
+        "market_cap_rank": 70
+      }
+    },
+    {
+      "rank": 71,
+      "id": "bitget-token",
+      "name": "Bitget Token",
+      "value": 853915237.0,
+      "unit": "USD",
+      "meta": {
+        "symbol": "bgb",
+        "price": 1.22,
+        "market_cap_rank": 71
+      }
+    },
+    {
+      "rank": 72,
+      "id": "arbitrum",
+      "name": "Arbitrum",
+      "value": 825017683.0,
+      "unit": "USD",
+      "meta": {
+        "symbol": "arb",
+        "price": 0.114471,
+        "market_cap_rank": 72
+      }
+    },
+    {
+      "rank": 73,
+      "id": "ethereum-classic",
+      "name": "Ethereum Classic",
+      "value": 794025544.0,
+      "unit": "USD",
+      "meta": {
+        "symbol": "etc",
+        "price": 4.98,
+        "market_cap_rank": 73
+      }
+    },
+    {
+      "rank": 74,
+      "id": "superstate-short-duration-us-government-securities-fund-ustb",
+      "name": "Invesco Short Duration US Government Securities Fund",
+      "value": 759688655.0,
+      "unit": "USD",
+      "meta": {
+        "symbol": "ustb",
+        "price": 11.32,
+        "market_cap_rank": 74
+      }
+    },
+    {
+      "rank": 75,
+      "id": "gatechain-token",
+      "name": "Gate",
+      "value": 745861156.0,
+      "unit": "USD",
+      "meta": {
+        "symbol": "gt",
+        "price": 6.39,
+        "market_cap_rank": 75
+      }
+    },
+    {
+      "rank": 76,
+      "id": "societe-generale-forge-eurcv",
+      "name": "EUR CoinVertible",
+      "value": 712511586.0,
+      "unit": "USD",
+      "meta": {
+        "symbol": "eurcv",
+        "price": 1.066,
+        "market_cap_rank": 76
+      }
+    },
+    {
+      "rank": 77,
+      "id": "sofiusd",
+      "name": "SoFiUSD",
+      "value": 711482667.0,
+      "unit": "USD",
+      "meta": {
+        "symbol": "sofid",
+        "price": 0.999306,
+        "market_cap_rank": 77
+      }
+    },
+    {
+      "rank": 78,
+      "id": "gho",
+      "name": "GHO",
+      "value": 709435058.0,
+      "unit": "USD",
+      "meta": {
+        "symbol": "gho",
+        "price": 0.999206,
+        "market_cap_rank": 78
+      }
+    },
+    {
+      "rank": 79,
+      "id": "mantle",
+      "name": "Mantle",
+      "value": 667548404.0,
+      "unit": "USD",
+      "meta": {
+        "symbol": "mnt",
+        "price": 0.201569,
+        "market_cap_rank": 79
+      }
+    },
+    {
+      "rank": 80,
+      "id": "jupiter-exchange-solana",
+      "name": "Jupiter",
+      "value": 664900970.0,
+      "unit": "USD",
+      "meta": {
+        "symbol": "jup",
+        "price": 0.200305,
+        "market_cap_rank": 80
+      }
+    },
+    {
+      "rank": 81,
+      "id": "lighter",
+      "name": "Lighter",
+      "value": 650334237.0,
+      "unit": "USD",
+      "meta": {
+        "symbol": "lit",
+        "price": 2.61,
+        "market_cap_rank": 81
+      }
+    },
+    {
+      "rank": 82,
+      "id": "midnight-3",
+      "name": "Midnight",
+      "value": 646476842.0,
+      "unit": "USD",
+      "meta": {
+        "symbol": "night",
+        "price": 0.0389243,
+        "market_cap_rank": 82
+      }
+    },
+    {
+      "rank": 83,
+      "id": "polygon-ecosystem-token",
+      "name": "POL (ex-MATIC)",
+      "value": 635241669.0,
+      "unit": "USD",
+      "meta": {
+        "symbol": "pol",
+        "price": 0.059531,
+        "market_cap_rank": 83
+      }
+    },
+    {
+      "rank": 84,
+      "id": "kaspa",
+      "name": "Kaspa",
+      "value": 619656647.0,
+      "unit": "USD",
+      "meta": {
+        "symbol": "kas",
+        "price": 0.02223753,
+        "market_cap_rank": 84
+      }
+    },
+    {
+      "rank": 85,
+      "id": "janus-henderson-anemoy-aaa-clo-fund",
+      "name": "Janus Henderson Anemoy AAA CLO Fund",
+      "value": 616566937.0,
+      "unit": "USD",
+      "meta": {
+        "symbol": "jaaa",
+        "price": 1.061,
+        "market_cap_rank": 85
+      }
+    },
+    {
+      "rank": 86,
+      "id": "pearl-2",
+      "name": "Pearl",
+      "value": 602635171.0,
+      "unit": "USD",
+      "meta": {
+        "symbol": "pearl",
+        "price": 1.46,
+        "market_cap_rank": 86
+      }
+    },
+    {
+      "rank": 87,
+      "id": "render-token",
+      "name": "Render",
+      "value": 600493436.0,
+      "unit": "USD",
+      "meta": {
+        "symbol": "render",
+        "price": 1.079,
+        "market_cap_rank": 87
+      }
+    },
+    {
+      "rank": 88,
+      "id": "pi-network",
+      "name": "Pi Network",
+      "value": 596557292.0,
+      "unit": "USD",
+      "meta": {
+        "symbol": "pi",
+        "price": 0.051906,
+        "market_cap_rank": 88
+      }
+    },
+    {
+      "rank": 89,
+      "id": "usual-usd",
+      "name": "Usual USD",
+      "value": 534172299.0,
+      "unit": "USD",
+      "meta": {
+        "symbol": "usd0",
+        "price": 0.998006,
+        "market_cap_rank": 89
+      }
+    },
+    {
+      "rank": 90,
+      "id": "beldex",
+      "name": "Beldex",
+      "value": 533712847.0,
+      "unit": "USD",
+      "meta": {
+        "symbol": "bdx",
+        "price": 0.067745,
+        "market_cap_rank": 90
+      }
+    },
+    {
+      "rank": 91,
+      "id": "cosmos",
+      "name": "Cosmos Hub",
+      "value": 530140488.0,
+      "unit": "USD",
+      "meta": {
+        "symbol": "atom",
+        "price": 0.967139,
+        "market_cap_rank": 91
+      }
+    },
+    {
+      "rank": 92,
+      "id": "nexo",
+      "name": "NEXO",
+      "value": 512755041.0,
+      "unit": "USD",
+      "meta": {
+        "symbol": "nexo",
+        "price": 0.51276,
+        "market_cap_rank": 92
+      }
+    },
+    {
+      "rank": 93,
+      "id": "euro-coin",
+      "name": "EURC",
+      "value": 510631549.0,
+      "unit": "USD",
+      "meta": {
+        "symbol": "eurc",
+        "price": 1.066,
+        "market_cap_rank": 93
+      }
+    },
+    {
+      "rank": 94,
+      "id": "pancakeswap-token",
+      "name": "PancakeSwap",
+      "value": 509439915.0,
+      "unit": "USD",
+      "meta": {
+        "symbol": "cake",
+        "price": 1.44,
+        "market_cap_rank": 94
+      }
+    },
+    {
+      "rank": 95,
+      "id": "injective-protocol",
+      "name": "Injective",
+      "value": 507651640.0,
+      "unit": "USD",
+      "meta": {
+        "symbol": "inj",
+        "price": 5.08,
+        "market_cap_rank": 95
+      }
+    },
+    {
+      "rank": 96,
+      "id": "xdce-crowd-sale",
+      "name": "XDC Network",
+      "value": 495901129.0,
+      "unit": "USD",
+      "meta": {
+        "symbol": "xdc",
+        "price": 0.02486027,
+        "market_cap_rank": 96
+      }
+    },
+    {
+      "rank": 97,
+      "id": "true-usd",
+      "name": "TrueUSD",
+      "value": 493863404.0,
+      "unit": "USD",
+      "meta": {
+        "symbol": "tusd",
+        "price": 0.998684,
+        "market_cap_rank": 97
+      }
+    },
+    {
+      "rank": 98,
+      "id": "bianrensheng",
+      "name": "币安人生 (BinanceLife)",
+      "value": 488650991.0,
+      "unit": "USD",
+      "meta": {
+        "symbol": "币安人生",
+        "price": 0.48868,
+        "market_cap_rank": 98
+      }
+    },
+    {
+      "rank": 99,
+      "id": "layerzero",
+      "name": "LayerZero",
+      "value": 472349153.0,
+      "unit": "USD",
+      "meta": {
+        "symbol": "zro",
+        "price": 0.720866,
+        "market_cap_rank": 99
+      }
+    },
+    {
+      "rank": 100,
+      "id": "eutbl",
+      "name": "Spiko EU T-Bills Money Market Fund",
+      "value": 465077463.0,
+      "unit": "USD",
+      "meta": {
+        "symbol": "eutbl",
+        "price": 1.14,
+        "market_cap_rank": 100
+      }
+    }
+  ],
+  "source_fetched": [
+    {
+      "name": "CoinGecko",
+      "url": "https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&order=market_cap_desc&per_page=100&page=1&sparkline=false",
+      "fetched_at": "2026-12-20T06:25:21Z",
+      "http_status": 200
+    }
+  ]
+}
