@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0.0",
   "slug": "chess-com-rapid",
-  "generated_at": "2026-12-19T21:23:16Z",
-  "as_of": "2026-12-19T21:23:16Z",
+  "generated_at": "2026-12-20T01:01:19Z",
+  "as_of": "2026-12-20T01:01:19Z",
   "period": {
     "label": "live_rapid"
   },
@@ -507,6 +507,19 @@
     },
     {
       "rank": 39,
+      "id": "linlin1812",
+      "name": "Patrick Liu",
+      "value": 2691.0,
+      "unit": "rating",
+      "meta": {
+        "username": "linlin1812",
+        "title": "FM",
+        "country_url": "https://api.chess.com/pub/country/US",
+        "category": "live_rapid"
+      }
+    },
+    {
+      "rank": 40,
       "id": "DrakePizza011",
       "name": "Melvin Ral Lustig",
       "value": 2689.0,
@@ -519,7 +532,7 @@
       }
     },
     {
-      "rank": 40,
+      "rank": 41,
       "id": "Tchebytchev",
       "name": "Tchebytchev",
       "value": 2687.0,
@@ -532,7 +545,7 @@
       }
     },
     {
-      "rank": 41,
+      "rank": 42,
       "id": "RaunakSadhwani2005",
       "name": "Raunak Sadhwani",
       "value": 2686.0,
@@ -545,7 +558,7 @@
       }
     },
     {
-      "rank": 42,
+      "rank": 43,
       "id": "chessdude",
       "name": "Daniel Sadzikowski",
       "value": 2686.0,
@@ -554,19 +567,6 @@
         "username": "chessdude",
         "title": "GM",
         "country_url": "https://api.chess.com/pub/country/PL",
-        "category": "live_rapid"
-      }
-    },
-    {
-      "rank": 43,
-      "id": "linlin1812",
-      "name": "Patrick Liu",
-      "value": 2686.0,
-      "unit": "rating",
-      "meta": {
-        "username": "linlin1812",
-        "title": "FM",
-        "country_url": "https://api.chess.com/pub/country/US",
         "category": "live_rapid"
       }
     },
@@ -666,7 +666,7 @@
     {
       "name": "Chess.com",
       "url": "https://api.chess.com/pub/leaderboards",
-      "fetched_at": "2026-12-19T21:23:16Z",
+      "fetched_at": "2026-12-20T01:01:19Z",
       "http_status": 200
     }
   ]
