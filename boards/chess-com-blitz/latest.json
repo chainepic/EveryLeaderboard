@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0.0",
   "slug": "chess-com-blitz",
-  "generated_at": "2026-12-20T22:27:20Z",
-  "as_of": "2026-12-20T22:27:20Z",
+  "generated_at": "2026-12-21T02:10:51Z",
+  "as_of": "2026-12-21T02:10:51Z",
   "period": {
     "label": "live_blitz"
   },
@@ -559,19 +559,6 @@
     },
     {
       "rank": 43,
-      "id": "Duhless",
-      "name": "Daniil Dubov",
-      "value": 3218.0,
-      "unit": "rating",
-      "meta": {
-        "username": "Duhless",
-        "title": "GM",
-        "country_url": "https://api.chess.com/pub/country/RU",
-        "category": "live_blitz"
-      }
-    },
-    {
-      "rank": 44,
       "id": "Zhuu96",
       "name": "Zhamsaran Tsydypov",
       "value": 3216.0,
@@ -584,7 +571,7 @@
       }
     },
     {
-      "rank": 45,
+      "rank": 44,
       "id": "Msb2",
       "name": "Matthias Bluebaum",
       "value": 3214.0,
@@ -597,7 +584,7 @@
       }
     },
     {
-      "rank": 46,
+      "rank": 45,
       "id": "Sargsyan_Shant",
       "name": "Shant Sargsyan",
       "value": 3210.0,
@@ -610,7 +597,7 @@
       }
     },
     {
-      "rank": 47,
+      "rank": 46,
       "id": "wonderfultime",
       "name": "Tuan Minh Le",
       "value": 3210.0,
@@ -623,7 +610,7 @@
       }
     },
     {
-      "rank": 48,
+      "rank": 47,
       "id": "xiaotong2008",
       "name": "Xiao Tong",
       "value": 3207.0,
@@ -636,7 +623,7 @@
       }
     },
     {
-      "rank": 49,
+      "rank": 48,
       "id": "Salem-AR",
       "name": "Salem AR Saleh",
       "value": 3207.0,
@@ -649,7 +636,7 @@
       }
     },
     {
-      "rank": 50,
+      "rank": 49,
       "id": "mishanick",
       "name": "Aleksei Sarana",
       "value": 3207.0,
@@ -660,13 +647,26 @@
         "country_url": "https://api.chess.com/pub/country/RS",
         "category": "live_blitz"
       }
+    },
+    {
+      "rank": 50,
+      "id": "Orange_Ghost",
+      "name": "Yoav Milikow",
+      "value": 3206.0,
+      "unit": "rating",
+      "meta": {
+        "username": "Orange_Ghost",
+        "title": "IM",
+        "country_url": "https://api.chess.com/pub/country/IL",
+        "category": "live_blitz"
+      }
     }
   ],
   "source_fetched": [
     {
       "name": "Chess.com",
       "url": "https://api.chess.com/pub/leaderboards",
-      "fetched_at": "2026-12-20T22:27:20Z",
+      "fetched_at": "2026-12-21T02:10:51Z",
       "http_status": 200
     }
   ]
