@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0.0",
   "slug": "github-users-followers",
-  "generated_at": "2026-12-22T01:29:17Z",
-  "as_of": "2026-12-22T01:29:17Z",
+  "generated_at": "2026-12-22T08:58:47Z",
+  "as_of": "2026-12-22T08:58:47Z",
   "period": {
     "label": "followers"
   },
@@ -15,7 +15,7 @@
       "rank": 1,
       "id": "torvalds",
       "name": "Linus Torvalds",
-      "value": 333939.0,
+      "value": 334859.0,
       "unit": "followers",
       "meta": {
         "login": "torvalds",
@@ -28,7 +28,7 @@
       "rank": 2,
       "id": "claude",
       "name": "Claude",
-      "value": 276070.0,
+      "value": 284007.0,
       "unit": "followers",
       "meta": {
         "login": "claude",
@@ -41,7 +41,7 @@
       "rank": 3,
       "id": "karpathy",
       "name": "Andrej",
-      "value": 237976.0,
+      "value": 239218.0,
       "unit": "followers",
       "meta": {
         "login": "karpathy",
@@ -51,10 +51,10 @@
       }
     },
     {
-      "rank": 6,
+      "rank": 7,
       "id": "gustavoguanabara",
       "name": "Gustavo Guanabara",
-      "value": 118760.0,
+      "value": 118972.0,
       "unit": "followers",
       "meta": {
         "login": "gustavoguanabara",
@@ -67,7 +67,7 @@
       "rank": 8,
       "id": "yyx990803",
       "name": "Evan You",
-      "value": 110746.0,
+      "value": 110963.0,
       "unit": "followers",
       "meta": {
         "login": "yyx990803",
@@ -80,7 +80,7 @@
       "rank": 11,
       "id": "gaearon",
       "name": "dan",
-      "value": 92751.0,
+      "value": 92934.0,
       "unit": "followers",
       "meta": {
         "login": "gaearon",
@@ -93,7 +93,7 @@
       "rank": 12,
       "id": "ruanyf",
       "name": "Ruan YiFeng",
-      "value": 88217.0,
+      "value": 88244.0,
       "unit": "followers",
       "meta": {
         "login": "ruanyf",
@@ -106,7 +106,7 @@
       "rank": 13,
       "id": "peng-zhihui",
       "name": "稚晖",
-      "value": 87827.0,
+      "value": 87858.0,
       "unit": "followers",
       "meta": {
         "login": "peng-zhihui",
@@ -119,7 +119,7 @@
       "rank": 14,
       "id": "sindresorhus",
       "name": "Sindre Sorhus",
-      "value": 84781.0,
+      "value": 85071.0,
       "unit": "followers",
       "meta": {
         "login": "sindresorhus",
@@ -132,7 +132,7 @@
       "rank": 17,
       "id": "bradtraversy",
       "name": "Brad Traversy",
-      "value": 76795.0,
+      "value": 76815.0,
       "unit": "followers",
       "meta": {
         "login": "bradtraversy",
@@ -145,7 +145,7 @@
       "rank": 19,
       "id": "JakeWharton",
       "name": "Jake Wharton",
-      "value": 68853.0,
+      "value": 68864.0,
       "unit": "followers",
       "meta": {
         "login": "JakeWharton",
@@ -158,7 +158,7 @@
       "rank": 21,
       "id": "IDouble",
       "name": "Alp ₿📈🚀🌕",
-      "value": 63798.0,
+      "value": 63920.0,
       "unit": "followers",
       "meta": {
         "login": "IDouble",
@@ -171,7 +171,7 @@
       "rank": 22,
       "id": "hiteshchoudhary",
       "name": "Hitesh Choudhary",
-      "value": 61958.0,
+      "value": 62023.0,
       "unit": "followers",
       "meta": {
         "login": "hiteshchoudhary",
@@ -184,20 +184,33 @@
       "rank": 23,
       "id": "lucidrains",
       "name": "Phil Wang",
-      "value": 61855.0,
+      "value": 61866.0,
       "unit": "followers",
       "meta": {
         "login": "lucidrains",
-        "public_repos": 433,
+        "public_repos": 435,
         "html_url": "https://github.com/lucidrains",
         "location": "San Francisco"
       }
     },
     {
       "rank": 24,
+      "id": "mattpocock",
+      "name": "Matt Pocock",
+      "value": 61184.0,
+      "unit": "followers",
+      "meta": {
+        "login": "mattpocock",
+        "public_repos": 228,
+        "html_url": "https://github.com/mattpocock",
+        "location": "Oxfordshire"
+      }
+    },
+    {
+      "rank": 25,
       "id": "rafaballerini",
       "name": "Rafaella Ballerini",
-      "value": 60161.0,
+      "value": 60173.0,
       "unit": "followers",
       "meta": {
         "login": "rafaballerini",
@@ -207,23 +220,10 @@
       }
     },
     {
-      "rank": 25,
-      "id": "mattpocock",
-      "name": "Matt Pocock",
-      "value": 60048.0,
-      "unit": "followers",
-      "meta": {
-        "login": "mattpocock",
-        "public_repos": 226,
-        "html_url": "https://github.com/mattpocock",
-        "location": "Oxfordshire"
-      }
-    },
-    {
       "rank": 26,
       "id": "addyosmani",
       "name": "Addy Osmani",
-      "value": 56561.0,
+      "value": 56863.0,
       "unit": "followers",
       "meta": {
         "login": "addyosmani",
@@ -236,7 +236,7 @@
       "rank": 28,
       "id": "steipete",
       "name": "Peter Steinberger",
-      "value": 53853.0,
+      "value": 53925.0,
       "unit": "followers",
       "meta": {
         "login": "steipete",
@@ -249,7 +249,7 @@
       "rank": 29,
       "id": "tj",
       "name": "TJ",
-      "value": 53261.0,
+      "value": 53433.0,
       "unit": "followers",
       "meta": {
         "login": "tj",
@@ -262,7 +262,7 @@
       "rank": 31,
       "id": "ThePrimeagen",
       "name": "ThePrimeagen",
-      "value": 50147.0,
+      "value": 50297.0,
       "unit": "followers",
       "meta": {
         "login": "ThePrimeagen",
@@ -275,7 +275,7 @@
       "rank": 33,
       "id": "geohot",
       "name": "George Hotz",
-      "value": 48108.0,
+      "value": 48258.0,
       "unit": "followers",
       "meta": {
         "login": "geohot",
@@ -288,7 +288,7 @@
       "rank": 34,
       "id": "JohnMwendwa",
       "name": "John Mwendwa",
-      "value": 46119.0,
+      "value": 46304.0,
       "unit": "followers",
       "meta": {
         "login": "JohnMwendwa",
@@ -301,7 +301,7 @@
       "rank": 36,
       "id": "getify",
       "name": "Kyle Simpson",
-      "value": 45501.0,
+      "value": 45520.0,
       "unit": "followers",
       "meta": {
         "login": "getify",
@@ -314,7 +314,7 @@
       "rank": 37,
       "id": "krishnaik06",
       "name": "Krish C Naik",
-      "value": 43552.0,
+      "value": 43596.0,
       "unit": "followers",
       "meta": {
         "login": "krishnaik06",
@@ -327,7 +327,7 @@
       "rank": 38,
       "id": "CodeWithHarry",
       "name": "CodeWithHarry",
-      "value": 43509.0,
+      "value": 43572.0,
       "unit": "followers",
       "meta": {
         "login": "CodeWithHarry",
@@ -340,7 +340,7 @@
       "rank": 39,
       "id": "3b1b",
       "name": "Grant Sanderson",
-      "value": 42650.0,
+      "value": 42695.0,
       "unit": "followers",
       "meta": {
         "login": "3b1b",
@@ -353,7 +353,7 @@
       "rank": 40,
       "id": "rasbt",
       "name": "Sebastian Raschka",
-      "value": 41655.0,
+      "value": 41767.0,
       "unit": "followers",
       "meta": {
         "login": "rasbt",
@@ -366,11 +366,11 @@
       "rank": 41,
       "id": "nilbuild",
       "name": "Kamran Ahmed",
-      "value": 41651.0,
+      "value": 41685.0,
       "unit": "followers",
       "meta": {
         "login": "nilbuild",
-        "public_repos": 124,
+        "public_repos": 125,
         "html_url": "https://github.com/nilbuild",
         "location": "United Kingdom"
       }
@@ -379,7 +379,7 @@
       "rank": 43,
       "id": "antfu",
       "name": "Anthony Fu",
-      "value": 41018.0,
+      "value": 41227.0,
       "unit": "followers",
       "meta": {
         "login": "antfu",
@@ -392,7 +392,7 @@
       "rank": 44,
       "id": "filipedeschamps",
       "name": "Filipe Deschamps",
-      "value": 40781.0,
+      "value": 40790.0,
       "unit": "followers",
       "meta": {
         "login": "filipedeschamps",
@@ -405,11 +405,11 @@
       "rank": 45,
       "id": "midudev",
       "name": "Miguel Ángel Durán",
-      "value": 40465.0,
+      "value": 40540.0,
       "unit": "followers",
       "meta": {
         "login": "midudev",
-        "public_repos": 253,
+        "public_repos": 254,
         "html_url": "https://github.com/midudev",
         "location": "Barcelona"
       }
@@ -418,7 +418,7 @@
       "rank": 47,
       "id": "michaelliao",
       "name": "Crypto Michael",
-      "value": 38740.0,
+      "value": 38742.0,
       "unit": "followers",
       "meta": {
         "login": "michaelliao",
@@ -431,7 +431,7 @@
       "rank": 48,
       "id": "kunal-kushwaha",
       "name": "Kunal Kushwaha",
-      "value": 38503.0,
+      "value": 38523.0,
       "unit": "followers",
       "meta": {
         "login": "kunal-kushwaha",
@@ -444,7 +444,7 @@
       "rank": 49,
       "id": "mouredev",
       "name": "Brais Moure",
-      "value": 38309.0,
+      "value": 38341.0,
       "unit": "followers",
       "meta": {
         "login": "mouredev",
@@ -457,7 +457,7 @@
       "rank": 51,
       "id": "dmalan",
       "name": "David J. Malan",
-      "value": 37667.0,
+      "value": 37700.0,
       "unit": "followers",
       "meta": {
         "login": "dmalan",
@@ -470,7 +470,7 @@
       "rank": 52,
       "id": "adrianhajdin",
       "name": "Adrian Hajdin - JS Mastery",
-      "value": 37593.0,
+      "value": 37585.0,
       "unit": "followers",
       "meta": {
         "login": "adrianhajdin",
@@ -481,22 +481,22 @@
     },
     {
       "rank": 53,
-      "id": "llSourcell",
-      "name": "Siraj Raval",
-      "value": 36686.0,
+      "id": "wesbos",
+      "name": "Wes Bos",
+      "value": 36718.0,
       "unit": "followers",
       "meta": {
-        "login": "llSourcell",
-        "public_repos": 494,
-        "html_url": "https://github.com/llSourcell",
-        "location": null
+        "login": "wesbos",
+        "public_repos": 445,
+        "html_url": "https://github.com/wesbos",
+        "location": "Hamilton, Ontario"
       }
     },
     {
       "rank": 54,
       "id": "taylorotwell",
       "name": "Taylor Otwell",
-      "value": 36547.0,
+      "value": 36697.0,
       "unit": "followers",
       "meta": {
         "login": "taylorotwell",
@@ -507,22 +507,22 @@
     },
     {
       "rank": 55,
-      "id": "wesbos",
-      "name": "Wes Bos",
-      "value": 36539.0,
+      "id": "llSourcell",
+      "name": "Siraj Raval",
+      "value": 36676.0,
       "unit": "followers",
       "meta": {
-        "login": "wesbos",
-        "public_repos": 444,
-        "html_url": "https://github.com/wesbos",
-        "location": "Hamilton, Ontario"
+        "login": "llSourcell",
+        "public_repos": 494,
+        "html_url": "https://github.com/llSourcell",
+        "location": null
       }
     },
     {
       "rank": 56,
       "id": "kentcdodds",
       "name": "Kent C. Dodds",
-      "value": 35986.0,
+      "value": 36136.0,
       "unit": "followers",
       "meta": {
         "login": "kentcdodds",
@@ -535,7 +535,7 @@
       "rank": 58,
       "id": "pewdiepie-archdaemon",
       "name": "PewDiePie",
-      "value": 35465.0,
+      "value": 35495.0,
       "unit": "followers",
       "meta": {
         "login": "pewdiepie-archdaemon",
@@ -545,10 +545,10 @@
       }
     },
     {
-      "rank": 60,
+      "rank": 61,
       "id": "iam-veeramalla",
       "name": "Abhishek Veeramalla",
-      "value": 35231.0,
+      "value": 35308.0,
       "unit": "followers",
       "meta": {
         "login": "iam-veeramalla",
@@ -561,11 +561,11 @@
       "rank": 62,
       "id": "standardgalactic",
       "name": "Cogito Ergo Sum",
-      "value": 34258.0,
+      "value": 34607.0,
       "unit": "followers",
       "meta": {
         "login": "standardgalactic",
-        "public_repos": 24859,
+        "public_repos": 24874,
         "html_url": "https://github.com/standardgalactic",
         "location": "Canada"
       }
@@ -574,7 +574,7 @@
       "rank": 63,
       "id": "ry",
       "name": "Ryan Dahl",
-      "value": 33646.0,
+      "value": 33666.0,
       "unit": "followers",
       "meta": {
         "login": "ry",
@@ -587,7 +587,7 @@
       "rank": 66,
       "id": "antirez",
       "name": "Salvatore Sanfilippo",
-      "value": 32973.0,
+      "value": 33084.0,
       "unit": "followers",
       "meta": {
         "login": "antirez",
@@ -597,23 +597,10 @@
       }
     },
     {
-      "rank": 67,
-      "id": "diego3g",
-      "name": "Diego Fernandes",
-      "value": 32774.0,
-      "unit": "followers",
-      "meta": {
-        "login": "diego3g",
-        "public_repos": 78,
-        "html_url": "https://github.com/diego3g",
-        "location": "Brazil"
-      }
-    },
-    {
       "rank": 68,
       "id": "tiangolo",
       "name": "Sebastián Ramírez",
-      "value": 32718.0,
+      "value": 32784.0,
       "unit": "followers",
       "meta": {
         "login": "tiangolo",
@@ -623,10 +610,23 @@
       }
     },
     {
+      "rank": 69,
+      "id": "diego3g",
+      "name": "Diego Fernandes",
+      "value": 32771.0,
+      "unit": "followers",
+      "meta": {
+        "login": "diego3g",
+        "public_repos": 78,
+        "html_url": "https://github.com/diego3g",
+        "location": "Brazil"
+      }
+    },
+    {
       "rank": 70,
       "id": "iamshaunjp",
       "name": "Shaun",
-      "value": 32602.0,
+      "value": 32601.0,
       "unit": "followers",
       "meta": {
         "login": "iamshaunjp",
@@ -637,22 +637,9 @@
     },
     {
       "rank": 71,
-      "id": "WebDevSimplified",
-      "name": "WebDevSimplified",
-      "value": 32441.0,
-      "unit": "followers",
-      "meta": {
-        "login": "WebDevSimplified",
-        "public_repos": 239,
-        "html_url": "https://github.com/WebDevSimplified",
-        "location": "Nebraska"
-      }
-    },
-    {
-      "rank": 72,
       "id": "paulirish",
       "name": "Paul Irish",
-      "value": 32428.0,
+      "value": 32566.0,
       "unit": "followers",
       "meta": {
         "login": "paulirish",
@@ -662,10 +649,23 @@
       }
     },
     {
+      "rank": 72,
+      "id": "WebDevSimplified",
+      "name": "WebDevSimplified",
+      "value": 32433.0,
+      "unit": "followers",
+      "meta": {
+        "login": "WebDevSimplified",
+        "public_repos": 239,
+        "html_url": "https://github.com/WebDevSimplified",
+        "location": "Nebraska"
+      }
+    },
+    {
       "rank": 73,
       "id": "gamemann",
       "name": "Christian Deacon",
-      "value": 31652.0,
+      "value": 31743.0,
       "unit": "followers",
       "meta": {
         "login": "gamemann",
@@ -678,7 +678,7 @@
       "rank": 75,
       "id": "kennethreitz",
       "name": "Kenneth Reitz",
-      "value": 30218.0,
+      "value": 30224.0,
       "unit": "followers",
       "meta": {
         "login": "kennethreitz",
@@ -691,7 +691,7 @@
       "rank": 76,
       "id": "dhh",
       "name": "David Heinemeier Hansson",
-      "value": 29699.0,
+      "value": 29920.0,
       "unit": "followers",
       "meta": {
         "login": "dhh",
@@ -701,7 +701,7 @@
       }
     },
     {
-      "rank": 77,
+      "rank": 78,
       "id": "StephenGrider",
       "name": "Stephen Grider",
       "value": 29170.0,
@@ -714,10 +714,10 @@
       }
     },
     {
-      "rank": 78,
+      "rank": 79,
       "id": "jonasschmedtmann",
       "name": "Jonas Schmedtmann",
-      "value": 29125.0,
+      "value": 29126.0,
       "unit": "followers",
       "meta": {
         "login": "jonasschmedtmann",
@@ -730,7 +730,7 @@
       "rank": 80,
       "id": "BEPb",
       "name": "Andrej Marinchenko",
-      "value": 28867.0,
+      "value": 28947.0,
       "unit": "followers",
       "meta": {
         "login": "BEPb",
@@ -743,7 +743,7 @@
       "rank": 81,
       "id": "benawad",
       "name": "Ben Awad",
-      "value": 28851.0,
+      "value": 28843.0,
       "unit": "followers",
       "meta": {
         "login": "benawad",
@@ -754,22 +754,35 @@
     },
     {
       "rank": 82,
+      "id": "poteto",
+      "name": "lauren",
+      "value": 28231.0,
+      "unit": "followers",
+      "meta": {
+        "login": "poteto",
+        "public_repos": 86,
+        "html_url": "https://github.com/poteto",
+        "location": "socal"
+      }
+    },
+    {
+      "rank": 83,
       "id": "geerlingguy",
       "name": "Jeff Geerling",
-      "value": 27658.0,
+      "value": 27690.0,
       "unit": "followers",
       "meta": {
         "login": "geerlingguy",
-        "public_repos": 341,
+        "public_repos": 343,
         "html_url": "https://github.com/geerlingguy",
         "location": "St. Louis, MO"
       }
     },
     {
-      "rank": 83,
+      "rank": 84,
       "id": "elyxdev",
       "name": "Elyx",
-      "value": 27649.0,
+      "value": 27656.0,
       "unit": "followers",
       "meta": {
         "login": "elyxdev",
@@ -779,10 +792,10 @@
       }
     },
     {
-      "rank": 84,
+      "rank": 85,
       "id": "gvanrossum",
       "name": "Guido van Rossum",
-      "value": 27564.0,
+      "value": 27599.0,
       "unit": "followers",
       "meta": {
         "login": "gvanrossum",
@@ -792,10 +805,10 @@
       }
     },
     {
-      "rank": 85,
+      "rank": 86,
       "id": "jwasham",
       "name": "John Washam",
-      "value": 27397.0,
+      "value": 27404.0,
       "unit": "followers",
       "meta": {
         "login": "jwasham",
@@ -805,10 +818,10 @@
       }
     },
     {
-      "rank": 87,
+      "rank": 89,
       "id": "buckyroberts",
       "name": "Bucky Roberts",
-      "value": 26944.0,
+      "value": 26932.0,
       "unit": "followers",
       "meta": {
         "login": "buckyroberts",
@@ -818,10 +831,10 @@
       }
     },
     {
-      "rank": 88,
+      "rank": 90,
       "id": "mitsuhiko",
       "name": "Armin Ronacher",
-      "value": 26865.0,
+      "value": 26909.0,
       "unit": "followers",
       "meta": {
         "login": "mitsuhiko",
@@ -831,10 +844,10 @@
       }
     },
     {
-      "rank": 89,
+      "rank": 91,
       "id": "hadley",
       "name": "Hadley Wickham",
-      "value": 26844.0,
+      "value": 26852.0,
       "unit": "followers",
       "meta": {
         "login": "hadley",
@@ -844,10 +857,10 @@
       }
     },
     {
-      "rank": 91,
+      "rank": 92,
       "id": "ProgrammingHero1",
       "name": "Programming Hero",
-      "value": 26269.0,
+      "value": 26266.0,
       "unit": "followers",
       "meta": {
         "login": "ProgrammingHero1",
@@ -857,23 +870,10 @@
       }
     },
     {
-      "rank": 92,
-      "id": "mrdoob",
-      "name": "mrdoob",
-      "value": 25971.0,
-      "unit": "followers",
-      "meta": {
-        "login": "mrdoob",
-        "public_repos": 64,
-        "html_url": "https://github.com/mrdoob",
-        "location": null
-      }
-    },
-    {
       "rank": 93,
       "id": "mitchellh",
       "name": "Mitchell Hashimoto",
-      "value": 25802.0,
+      "value": 26063.0,
       "unit": "followers",
       "meta": {
         "login": "mitchellh",
@@ -884,35 +884,22 @@
     },
     {
       "rank": 94,
-      "id": "poteto",
-      "name": "lauren",
-      "value": 25690.0,
+      "id": "mrdoob",
+      "name": "mrdoob",
+      "value": 26016.0,
       "unit": "followers",
       "meta": {
-        "login": "poteto",
-        "public_repos": 85,
-        "html_url": "https://github.com/poteto",
-        "location": "socal"
+        "login": "mrdoob",
+        "public_repos": 64,
+        "html_url": "https://github.com/mrdoob",
+        "location": null
       }
     },
     {
       "rank": 95,
-      "id": "elder-plinius",
-      "name": "pliny",
-      "value": 25650.0,
-      "unit": "followers",
-      "meta": {
-        "login": "elder-plinius",
-        "public_repos": 49,
-        "html_url": "https://github.com/elder-plinius",
-        "location": "France"
-      }
-    },
-    {
-      "rank": 96,
       "id": "octocat",
       "name": "The Octocat",
-      "value": 25622.0,
+      "value": 25852.0,
       "unit": "followers",
       "meta": {
         "login": "octocat",
@@ -922,10 +909,23 @@
       }
     },
     {
+      "rank": 96,
+      "id": "elder-plinius",
+      "name": "pliny",
+      "value": 25841.0,
+      "unit": "followers",
+      "meta": {
+        "login": "elder-plinius",
+        "public_repos": 49,
+        "html_url": "https://github.com/elder-plinius",
+        "location": "France"
+      }
+    },
+    {
       "rank": 97,
       "id": "jadijadi",
       "name": "Jadi",
-      "value": 25502.0,
+      "value": 25553.0,
       "unit": "followers",
       "meta": {
         "login": "jadijadi",
@@ -935,10 +935,10 @@
       }
     },
     {
-      "rank": 99,
+      "rank": 98,
       "id": "sdras",
       "name": "Sarah Drasner",
-      "value": 25384.0,
+      "value": 25532.0,
       "unit": "followers",
       "meta": {
         "login": "sdras",
@@ -951,7 +951,7 @@
       "rank": 100,
       "id": "techwithtim",
       "name": "Tim Ruscica",
-      "value": 25334.0,
+      "value": 25335.0,
       "unit": "followers",
       "meta": {
         "login": "techwithtim",
@@ -962,22 +962,9 @@
     },
     {
       "rank": 101,
-      "id": "Visualize-ML",
-      "name": "Iris Series 鸢尾花书",
-      "value": 25258.0,
-      "unit": "followers",
-      "meta": {
-        "login": "Visualize-ML",
-        "public_repos": 12,
-        "html_url": "https://github.com/Visualize-ML",
-        "location": null
-      }
-    },
-    {
-      "rank": 102,
       "id": "chiphuyen",
       "name": "Chip Huyen",
-      "value": 25254.0,
+      "value": 25315.0,
       "unit": "followers",
       "meta": {
         "login": "chiphuyen",
@@ -987,23 +974,23 @@
       }
     },
     {
-      "rank": 103,
-      "id": "liyupi",
-      "name": "程序员鱼皮",
-      "value": 25211.0,
+      "rank": 102,
+      "id": "Visualize-ML",
+      "name": "Iris Series 鸢尾花书",
+      "value": 25288.0,
       "unit": "followers",
       "meta": {
-        "login": "liyupi",
-        "public_repos": 145,
-        "html_url": "https://github.com/liyupi",
-        "location": "China Shanghai"
+        "login": "Visualize-ML",
+        "public_repos": 12,
+        "html_url": "https://github.com/Visualize-ML",
+        "location": null
       }
     },
     {
-      "rank": 104,
+      "rank": 103,
       "id": "mojombo",
       "name": "Tom Preston-Werner",
-      "value": 25118.0,
+      "value": 25252.0,
       "unit": "followers",
       "meta": {
         "login": "mojombo",
@@ -1013,10 +1000,23 @@
       }
     },
     {
+      "rank": 104,
+      "id": "liyupi",
+      "name": "程序员鱼皮",
+      "value": 25244.0,
+      "unit": "followers",
+      "meta": {
+        "login": "liyupi",
+        "public_repos": 146,
+        "html_url": "https://github.com/liyupi",
+        "location": "China Shanghai"
+      }
+    },
+    {
       "rank": 105,
       "id": "kelseyhightower",
       "name": "Kelsey Hightower",
-      "value": 25029.0,
+      "value": 25051.0,
       "unit": "followers",
       "meta": {
         "login": "kelseyhightower",
@@ -1042,7 +1042,7 @@
       "rank": 107,
       "id": "donnemartin",
       "name": "Donne Martin",
-      "value": 24902.0,
+      "value": 24933.0,
       "unit": "followers",
       "meta": {
         "login": "donnemartin",
@@ -1055,7 +1055,7 @@
       "rank": 108,
       "id": "hkirat",
       "name": "Kirat",
-      "value": 24828.0,
+      "value": 24831.0,
       "unit": "followers",
       "meta": {
         "login": "hkirat",
@@ -1068,7 +1068,7 @@
       "rank": 109,
       "id": "SebLague",
       "name": "Sebastian Lague",
-      "value": 24659.0,
+      "value": 24683.0,
       "unit": "followers",
       "meta": {
         "login": "SebLague",
@@ -1081,11 +1081,11 @@
       "rank": 111,
       "id": "xiaolai",
       "name": "xiaolai",
-      "value": 24370.0,
+      "value": 24399.0,
       "unit": "followers",
       "meta": {
         "login": "xiaolai",
-        "public_repos": 197,
+        "public_repos": 200,
         "html_url": "https://github.com/xiaolai",
         "location": "beijing"
       }
@@ -1094,7 +1094,7 @@
       "rank": 113,
       "id": "mdo",
       "name": "Mark Otto",
-      "value": 24070.0,
+      "value": 24200.0,
       "unit": "followers",
       "meta": {
         "login": "mdo",
@@ -1107,11 +1107,11 @@
       "rank": 114,
       "id": "keijiro",
       "name": "Keijiro Takahashi",
-      "value": 23999.0,
+      "value": 24010.0,
       "unit": "followers",
       "meta": {
         "login": "keijiro",
-        "public_repos": 964,
+        "public_repos": 965,
         "html_url": "https://github.com/keijiro",
         "location": "Japan"
       }
@@ -1120,7 +1120,7 @@
       "rank": 115,
       "id": "AlexTheAnalyst",
       "name": "Alex The Analyst",
-      "value": 23969.0,
+      "value": 24005.0,
       "unit": "followers",
       "meta": {
         "login": "AlexTheAnalyst",
@@ -1133,7 +1133,7 @@
       "rank": 116,
       "id": "mli",
       "name": "Mu Li",
-      "value": 23948.0,
+      "value": 23957.0,
       "unit": "followers",
       "meta": {
         "login": "mli",
@@ -1144,22 +1144,9 @@
     },
     {
       "rank": 118,
-      "id": "tpope",
-      "name": "Tim Pope",
-      "value": 23651.0,
-      "unit": "followers",
-      "meta": {
-        "login": "tpope",
-        "public_repos": 85,
-        "html_url": "https://github.com/tpope",
-        "location": "Brooklyn, NY"
-      }
-    },
-    {
-      "rank": 119,
       "id": "kenjinote",
       "name": "kenji",
-      "value": 23647.0,
+      "value": 23791.0,
       "unit": "followers",
       "meta": {
         "login": "kenjinote",
@@ -1169,23 +1156,23 @@
       }
     },
     {
-      "rank": 120,
-      "id": "akitaonrails",
-      "name": "Fabio Akita",
-      "value": 23640.0,
+      "rank": 119,
+      "id": "tpope",
+      "name": "Tim Pope",
+      "value": 23783.0,
       "unit": "followers",
       "meta": {
-        "login": "akitaonrails",
-        "public_repos": 222,
-        "html_url": "https://github.com/akitaonrails",
-        "location": "Brazil"
+        "login": "tpope",
+        "public_repos": 85,
+        "html_url": "https://github.com/tpope",
+        "location": "Brooklyn, NY"
       }
     },
     {
-      "rank": 121,
+      "rank": 120,
       "id": "mbostock",
       "name": "Mike Bostock",
-      "value": 23626.0,
+      "value": 23772.0,
       "unit": "followers",
       "meta": {
         "login": "mbostock",
@@ -1195,23 +1182,23 @@
       }
     },
     {
-      "rank": 123,
-      "id": "codediodeio",
-      "name": "Jeff Delaney",
-      "value": 23126.0,
+      "rank": 121,
+      "id": "akitaonrails",
+      "name": "Fabio Akita",
+      "value": 23765.0,
       "unit": "followers",
       "meta": {
-        "login": "codediodeio",
-        "public_repos": 65,
-        "html_url": "https://github.com/codediodeio",
-        "location": "Phoenix, AZ"
+        "login": "akitaonrails",
+        "public_repos": 222,
+        "html_url": "https://github.com/akitaonrails",
+        "location": "Brazil"
       }
     },
     {
-      "rank": 124,
+      "rank": 122,
       "id": "defunkt",
       "name": "Chris Wanstrath",
-      "value": 23099.0,
+      "value": 23268.0,
       "unit": "followers",
       "meta": {
         "login": "defunkt",
@@ -1221,10 +1208,36 @@
       }
     },
     {
+      "rank": 123,
+      "id": "codediodeio",
+      "name": "Jeff Delaney",
+      "value": 23127.0,
+      "unit": "followers",
+      "meta": {
+        "login": "codediodeio",
+        "public_repos": 65,
+        "html_url": "https://github.com/codediodeio",
+        "location": "Phoenix, AZ"
+      }
+    },
+    {
+      "rank": 125,
+      "id": "t3dotgg",
+      "name": "Theo Browne",
+      "value": 22876.0,
+      "unit": "followers",
+      "meta": {
+        "login": "t3dotgg",
+        "public_repos": 143,
+        "html_url": "https://github.com/t3dotgg",
+        "location": "San Francisco, CA"
+      }
+    },
+    {
       "rank": 126,
       "id": "programthink",
       "name": "编程随想",
-      "value": 22853.0,
+      "value": 22861.0,
       "unit": "followers",
       "meta": {
         "login": "programthink",
@@ -1234,23 +1247,10 @@
       }
     },
     {
-      "rank": 128,
-      "id": "brunosimon",
-      "name": "Bruno Simon",
-      "value": 22671.0,
-      "unit": "followers",
-      "meta": {
-        "login": "brunosimon",
-        "public_repos": 83,
-        "html_url": "https://github.com/brunosimon",
-        "location": "Paris"
-      }
-    },
-    {
       "rank": 129,
       "id": "Asabeneh",
       "name": "Asabeneh",
-      "value": 22656.0,
+      "value": 22695.0,
       "unit": "followers",
       "meta": {
         "login": "Asabeneh",
@@ -1261,15 +1261,15 @@
     },
     {
       "rank": 130,
-      "id": "t3dotgg",
-      "name": "Theo Browne",
-      "value": 22626.0,
+      "id": "brunosimon",
+      "name": "Bruno Simon",
+      "value": 22687.0,
       "unit": "followers",
       "meta": {
-        "login": "t3dotgg",
-        "public_repos": 142,
-        "html_url": "https://github.com/t3dotgg",
-        "location": "San Francisco, CA"
+        "login": "brunosimon",
+        "public_repos": 83,
+        "html_url": "https://github.com/brunosimon",
+        "location": "Paris"
       }
     },
     {
@@ -1289,7 +1289,7 @@
       "rank": 137,
       "id": "cloudwu",
       "name": "云风",
-      "value": 21714.0,
+      "value": 21718.0,
       "unit": "followers",
       "meta": {
         "login": "cloudwu",
@@ -1302,7 +1302,7 @@
       "rank": 138,
       "id": "MorvanZhou",
       "name": "Morvan",
-      "value": 21683.0,
+      "value": 21686.0,
       "unit": "followers",
       "meta": {
         "login": "MorvanZhou",
@@ -1316,7 +1316,7 @@
     {
       "name": "jaywcjlove/github-rank",
       "url": "https://unpkg.com/@wcj/github-rank/dist/users.json",
-      "fetched_at": "2026-12-22T01:29:17Z",
+      "fetched_at": "2026-12-22T08:58:47Z",
       "http_status": 200
     }
   ]
