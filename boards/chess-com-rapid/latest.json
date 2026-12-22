@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0.0",
   "slug": "chess-com-rapid",
-  "generated_at": "2026-12-21T02:10:51Z",
-  "as_of": "2026-12-21T02:10:51Z",
+  "generated_at": "2026-12-22T01:29:14Z",
+  "as_of": "2026-12-22T01:29:14Z",
   "period": {
     "label": "live_rapid"
   },
@@ -234,6 +234,19 @@
     },
     {
       "rank": 18,
+      "id": "Nitzan_Steinberg",
+      "name": "Nitzan Steinberg",
+      "value": 2737.0,
+      "unit": "rating",
+      "meta": {
+        "username": "Nitzan_Steinberg",
+        "title": "GM",
+        "country_url": "https://api.chess.com/pub/country/IL",
+        "category": "live_rapid"
+      }
+    },
+    {
+      "rank": 19,
       "id": "FandiMazen",
       "name": "Mazen Fandi",
       "value": 2733.0,
@@ -242,19 +255,6 @@
         "username": "FandiMazen",
         "title": "FM",
         "country_url": "https://api.chess.com/pub/country/SY",
-        "category": "live_rapid"
-      }
-    },
-    {
-      "rank": 19,
-      "id": "Nitzan_Steinberg",
-      "name": "Nitzan Steinberg",
-      "value": 2732.0,
-      "unit": "rating",
-      "meta": {
-        "username": "Nitzan_Steinberg",
-        "title": "GM",
-        "country_url": "https://api.chess.com/pub/country/IL",
         "category": "live_rapid"
       }
     },
@@ -351,6 +351,19 @@
     },
     {
       "rank": 27,
+      "id": "ClydeHillKid",
+      "name": "Joseph Levine",
+      "value": 2706.0,
+      "unit": "rating",
+      "meta": {
+        "username": "ClydeHillKid",
+        "title": "IM",
+        "country_url": "https://api.chess.com/pub/country/US",
+        "category": "live_rapid"
+      }
+    },
+    {
+      "rank": 28,
       "id": "1800_strength",
       "name": "Dachey Lin",
       "value": 2702.0,
@@ -363,7 +376,7 @@
       }
     },
     {
-      "rank": 28,
+      "rank": 29,
       "id": "knighthunter2026",
       "name": "Vidip Kona",
       "value": 2702.0,
@@ -376,7 +389,7 @@
       }
     },
     {
-      "rank": 29,
+      "rank": 30,
       "id": "WIDBIFS",
       "name": "Erik Obgolts",
       "value": 2701.0,
@@ -389,7 +402,7 @@
       }
     },
     {
-      "rank": 30,
+      "rank": 31,
       "id": "KNVB",
       "name": "Aman Hambleton",
       "value": 2701.0,
@@ -402,7 +415,7 @@
       }
     },
     {
-      "rank": 31,
+      "rank": 32,
       "id": "koziororo",
       "name": "Michal Koziorowicz",
       "value": 2700.0,
@@ -415,7 +428,7 @@
       }
     },
     {
-      "rank": 32,
+      "rank": 33,
       "id": "dual_flurry",
       "name": "Jerad Docena",
       "value": 2700.0,
@@ -428,7 +441,7 @@
       }
     },
     {
-      "rank": 33,
+      "rank": 34,
       "id": "AnthonyWirig",
       "name": "Anthony Wirig",
       "value": 2700.0,
@@ -441,20 +454,20 @@
       }
     },
     {
-      "rank": 34,
-      "id": "ClydeHillKid",
-      "name": "Joseph Levine",
-      "value": 2699.0,
+      "rank": 35,
+      "id": "last8pawns",
+      "name": "William Summerfield",
+      "value": 2695.0,
       "unit": "rating",
       "meta": {
-        "username": "ClydeHillKid",
-        "title": "IM",
+        "username": "last8pawns",
+        "title": "NM",
         "country_url": "https://api.chess.com/pub/country/US",
         "category": "live_rapid"
       }
     },
     {
-      "rank": 35,
+      "rank": 36,
       "id": "Aoitsukibluemoon",
       "name": "Wang Hao",
       "value": 2694.0,
@@ -467,7 +480,7 @@
       }
     },
     {
-      "rank": 36,
+      "rank": 37,
       "id": "Adept",
       "name": "Vladyslav Khil",
       "value": 2693.0,
@@ -480,7 +493,7 @@
       }
     },
     {
-      "rank": 37,
+      "rank": 38,
       "id": "PocketPivot",
       "name": "Michael de Verdier",
       "value": 2692.0,
@@ -489,19 +502,6 @@
         "username": "PocketPivot",
         "title": "FM",
         "country_url": "https://api.chess.com/pub/country/SE",
-        "category": "live_rapid"
-      }
-    },
-    {
-      "rank": 38,
-      "id": "linlin1812",
-      "name": "Patrick Liu",
-      "value": 2691.0,
-      "unit": "rating",
-      "meta": {
-        "username": "linlin1812",
-        "title": "FM",
-        "country_url": "https://api.chess.com/pub/country/US",
         "category": "live_rapid"
       }
     },
@@ -559,13 +559,13 @@
     },
     {
       "rank": 43,
-      "id": "last8pawns",
-      "name": "William Summerfield",
+      "id": "linlin1812",
+      "name": "Patrick Liu",
       "value": 2682.0,
       "unit": "rating",
       "meta": {
-        "username": "last8pawns",
-        "title": "NM",
+        "username": "linlin1812",
+        "title": "FM",
         "country_url": "https://api.chess.com/pub/country/US",
         "category": "live_rapid"
       }
@@ -611,6 +611,32 @@
     },
     {
       "rank": 47,
+      "id": "JohnDanielBryantIII",
+      "name": "John Daniel Bryant",
+      "value": 2675.0,
+      "unit": "rating",
+      "meta": {
+        "username": "JohnDanielBryantIII",
+        "title": "IM",
+        "country_url": "https://api.chess.com/pub/country/US",
+        "category": "live_rapid"
+      }
+    },
+    {
+      "rank": 48,
+      "id": "deniss_dunaveckis",
+      "name": "Deniss Dunaveckis",
+      "value": 2673.0,
+      "unit": "rating",
+      "meta": {
+        "username": "deniss_dunaveckis",
+        "title": null,
+        "country_url": "https://api.chess.com/pub/country/LV",
+        "category": "live_rapid"
+      }
+    },
+    {
+      "rank": 49,
       "id": "BLITZMASTER",
       "name": "Robby Adamson",
       "value": 2672.0,
@@ -623,7 +649,7 @@
       }
     },
     {
-      "rank": 48,
+      "rank": 50,
       "id": "jefferyx",
       "name": "Jeffery Xiong",
       "value": 2671.0,
@@ -634,39 +660,13 @@
         "country_url": "https://api.chess.com/pub/country/US",
         "category": "live_rapid"
       }
-    },
-    {
-      "rank": 49,
-      "id": "nakajo",
-      "name": "Mateus Nakajo de Mendonça",
-      "value": 2669.0,
-      "unit": "rating",
-      "meta": {
-        "username": "nakajo",
-        "title": "FM",
-        "country_url": "https://api.chess.com/pub/country/BR",
-        "category": "live_rapid"
-      }
-    },
-    {
-      "rank": 50,
-      "id": "deniss_dunaveckis",
-      "name": "Deniss Dunaveckis",
-      "value": 2668.0,
-      "unit": "rating",
-      "meta": {
-        "username": "deniss_dunaveckis",
-        "title": null,
-        "country_url": "https://api.chess.com/pub/country/LV",
-        "category": "live_rapid"
-      }
     }
   ],
   "source_fetched": [
     {
       "name": "Chess.com",
       "url": "https://api.chess.com/pub/leaderboards",
-      "fetched_at": "2026-12-21T02:10:51Z",
+      "fetched_at": "2026-12-22T01:29:14Z",
       "http_status": 200
     }
   ]
