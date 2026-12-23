@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0.0",
   "slug": "chess-com-blitz",
-  "generated_at": "2026-12-23T10:10:53Z",
-  "as_of": "2026-12-23T10:10:53Z",
+  "generated_at": "2026-12-23T17:22:29Z",
+  "as_of": "2026-12-23T17:22:29Z",
   "period": {
     "label": "live_blitz"
   },
@@ -28,7 +28,7 @@
       "rank": 2,
       "id": "Hikaru",
       "name": "Hikaru Nakamura",
-      "value": 3409.0,
+      "value": 3412.0,
       "unit": "rating",
       "meta": {
         "username": "Hikaru",
@@ -117,32 +117,6 @@
     },
     {
       "rank": 9,
-      "id": "LyonBeast",
-      "name": "Maxime Vachier-Lagrave",
-      "value": 3291.0,
-      "unit": "rating",
-      "meta": {
-        "username": "LyonBeast",
-        "title": "GM",
-        "country_url": "https://api.chess.com/pub/country/FR",
-        "category": "live_blitz"
-      }
-    },
-    {
-      "rank": 10,
-      "id": "Sina-Movahed",
-      "name": "Sina Movahed",
-      "value": 3289.0,
-      "unit": "rating",
-      "meta": {
-        "username": "Sina-Movahed",
-        "title": "GM",
-        "country_url": "https://api.chess.com/pub/country/IR",
-        "category": "live_blitz"
-      }
-    },
-    {
-      "rank": 11,
       "id": "Grischuk",
       "name": "Alexander Grischuk",
       "value": 3289.0,
@@ -155,7 +129,20 @@
       }
     },
     {
-      "rank": 12,
+      "rank": 10,
+      "id": "LyonBeast",
+      "name": "Maxime Vachier-Lagrave",
+      "value": 3288.0,
+      "unit": "rating",
+      "meta": {
+        "username": "LyonBeast",
+        "title": "GM",
+        "country_url": "https://api.chess.com/pub/country/FR",
+        "category": "live_blitz"
+      }
+    },
+    {
+      "rank": 11,
       "id": "Javokhir_Sindarov05",
       "name": "Javokhir Sindarov",
       "value": 3282.0,
@@ -164,6 +151,19 @@
         "username": "Javokhir_Sindarov05",
         "title": "GM",
         "country_url": "https://api.chess.com/pub/country/UZ",
+        "category": "live_blitz"
+      }
+    },
+    {
+      "rank": 12,
+      "id": "Sina-Movahed",
+      "name": "Sina Movahed",
+      "value": 3277.0,
+      "unit": "rating",
+      "meta": {
+        "username": "Sina-Movahed",
+        "title": "GM",
+        "country_url": "https://api.chess.com/pub/country/IR",
         "category": "live_blitz"
       }
     },
@@ -236,7 +236,7 @@
       "rank": 18,
       "id": "GMBrewChess",
       "name": "Brewington Hardaway",
-      "value": 3255.0,
+      "value": 3261.0,
       "unit": "rating",
       "meta": {
         "username": "GMBrewChess",
@@ -327,7 +327,7 @@
       "rank": 25,
       "id": "mishanick",
       "name": "Aleksei Sarana",
-      "value": 3244.0,
+      "value": 3248.0,
       "unit": "rating",
       "meta": {
         "username": "mishanick",
@@ -351,6 +351,19 @@
     },
     {
       "rank": 27,
+      "id": "MITerryble",
+      "name": "Renato Terry",
+      "value": 3241.0,
+      "unit": "rating",
+      "meta": {
+        "username": "MITerryble",
+        "title": "IM",
+        "country_url": "https://api.chess.com/pub/country/PE",
+        "category": "live_blitz"
+      }
+    },
+    {
+      "rank": 28,
       "id": "Parhamov",
       "name": "Parham Maghsoodloo",
       "value": 3240.0,
@@ -363,7 +376,7 @@
       }
     },
     {
-      "rank": 28,
+      "rank": 29,
       "id": "Konavets",
       "name": "Sam Sevian",
       "value": 3237.0,
@@ -376,7 +389,7 @@
       }
     },
     {
-      "rank": 29,
+      "rank": 30,
       "id": "spicycaterpillar",
       "name": "Ray Robson",
       "value": 3237.0,
@@ -385,19 +398,6 @@
         "username": "spicycaterpillar",
         "title": "GM",
         "country_url": "https://api.chess.com/pub/country/US",
-        "category": "live_blitz"
-      }
-    },
-    {
-      "rank": 30,
-      "id": "MITerryble",
-      "name": "Renato Terry",
-      "value": 3236.0,
-      "unit": "rating",
-      "meta": {
-        "username": "MITerryble",
-        "title": "IM",
-        "country_url": "https://api.chess.com/pub/country/PE",
         "category": "live_blitz"
       }
     },
@@ -416,19 +416,6 @@
     },
     {
       "rank": 32,
-      "id": "Artur-too-old",
-      "name": "Artur-too-old",
-      "value": 3232.0,
-      "unit": "rating",
-      "meta": {
-        "username": "Artur-too-old",
-        "title": "GM",
-        "country_url": "https://api.chess.com/pub/country/BH",
-        "category": "live_blitz"
-      }
-    },
-    {
-      "rank": 33,
       "id": "Micki-taryan",
       "name": "Haik Martirosyan",
       "value": 3232.0,
@@ -441,7 +428,7 @@
       }
     },
     {
-      "rank": 34,
+      "rank": 33,
       "id": "wonderfultime",
       "name": "Tuan Minh Le",
       "value": 3231.0,
@@ -454,7 +441,7 @@
       }
     },
     {
-      "rank": 35,
+      "rank": 34,
       "id": "Parakon1",
       "name": "Kazybek Nogerbek",
       "value": 3230.0,
@@ -467,20 +454,20 @@
       }
     },
     {
-      "rank": 36,
-      "id": "Oleksandr_Bortnyk",
-      "name": "Oleksandr Bortnyk",
-      "value": 3227.0,
+      "rank": 35,
+      "id": "FabianoCaruana",
+      "name": "Fabiano Caruana",
+      "value": 3230.0,
       "unit": "rating",
       "meta": {
-        "username": "Oleksandr_Bortnyk",
+        "username": "FabianoCaruana",
         "title": "GM",
         "country_url": "https://api.chess.com/pub/country/US",
         "category": "live_blitz"
       }
     },
     {
-      "rank": 37,
+      "rank": 36,
       "id": "Zhuu96",
       "name": "Zhamsaran Tsydypov",
       "value": 3225.0,
@@ -489,6 +476,19 @@
         "username": "Zhuu96",
         "title": "GM",
         "country_url": "https://api.chess.com/pub/country/RU",
+        "category": "live_blitz"
+      }
+    },
+    {
+      "rank": 37,
+      "id": "Artur-too-old",
+      "name": "Artur-too-old",
+      "value": 3224.0,
+      "unit": "rating",
+      "meta": {
+        "username": "Artur-too-old",
+        "title": "GM",
+        "country_url": "https://api.chess.com/pub/country/BH",
         "category": "live_blitz"
       }
     },
@@ -520,19 +520,6 @@
     },
     {
       "rank": 40,
-      "id": "FabianoCaruana",
-      "name": "Fabiano Caruana",
-      "value": 3222.0,
-      "unit": "rating",
-      "meta": {
-        "username": "FabianoCaruana",
-        "title": "GM",
-        "country_url": "https://api.chess.com/pub/country/US",
-        "category": "live_blitz"
-      }
-    },
-    {
-      "rank": 41,
       "id": "artooon",
       "name": "Pranesh M",
       "value": 3220.0,
@@ -545,7 +532,7 @@
       }
     },
     {
-      "rank": 42,
+      "rank": 41,
       "id": "PursuitOfHappyness2",
       "name": "Abhimanyu Mishra",
       "value": 3220.0,
@@ -558,20 +545,7 @@
       }
     },
     {
-      "rank": 43,
-      "id": "Msb2",
-      "name": "Matthias Bluebaum",
-      "value": 3220.0,
-      "unit": "rating",
-      "meta": {
-        "username": "Msb2",
-        "title": "GM",
-        "country_url": "https://api.chess.com/pub/country/DE",
-        "category": "live_blitz"
-      }
-    },
-    {
-      "rank": 44,
+      "rank": 42,
       "id": "dropstoneDP",
       "name": "David Paravyan",
       "value": 3219.0,
@@ -584,7 +558,20 @@
       }
     },
     {
-      "rank": 45,
+      "rank": 43,
+      "id": "Oleksandr_Bortnyk",
+      "name": "Oleksandr Bortnyk",
+      "value": 3218.0,
+      "unit": "rating",
+      "meta": {
+        "username": "Oleksandr_Bortnyk",
+        "title": "GM",
+        "country_url": "https://api.chess.com/pub/country/US",
+        "category": "live_blitz"
+      }
+    },
+    {
+      "rank": 44,
       "id": "Sargsyan_Shant",
       "name": "Shant Sargsyan",
       "value": 3217.0,
@@ -597,20 +584,7 @@
       }
     },
     {
-      "rank": 46,
-      "id": "jefferyx",
-      "name": "Jeffery Xiong",
-      "value": 3214.0,
-      "unit": "rating",
-      "meta": {
-        "username": "jefferyx",
-        "title": "GM",
-        "country_url": "https://api.chess.com/pub/country/US",
-        "category": "live_blitz"
-      }
-    },
-    {
-      "rank": 47,
+      "rank": 45,
       "id": "frederiksvane",
       "name": "Frederik Svane",
       "value": 3213.0,
@@ -623,10 +597,10 @@
       }
     },
     {
-      "rank": 48,
+      "rank": 46,
       "id": "lachesisQ",
       "name": "Ian Nepomniachtchi",
-      "value": 3211.0,
+      "value": 3212.0,
       "unit": "rating",
       "meta": {
         "username": "lachesisQ",
@@ -636,7 +610,20 @@
       }
     },
     {
-      "rank": 49,
+      "rank": 47,
+      "id": "Jospem",
+      "name": "Jose Martinez",
+      "value": 3209.0,
+      "unit": "rating",
+      "meta": {
+        "username": "Jospem",
+        "title": "GM",
+        "country_url": "https://api.chess.com/pub/country/MX",
+        "category": "live_blitz"
+      }
+    },
+    {
+      "rank": 48,
       "id": "xiaotong2008",
       "name": "Xiao Tong",
       "value": 3207.0,
@@ -649,7 +636,7 @@
       }
     },
     {
-      "rank": 50,
+      "rank": 49,
       "id": "Orange_Ghost",
       "name": "Yoav Milikow",
       "value": 3206.0,
@@ -660,13 +647,26 @@
         "country_url": "https://api.chess.com/pub/country/IL",
         "category": "live_blitz"
       }
+    },
+    {
+      "rank": 50,
+      "id": "TRadjabov",
+      "name": "Teimour Radjabov",
+      "value": 3206.0,
+      "unit": "rating",
+      "meta": {
+        "username": "TRadjabov",
+        "title": "GM",
+        "country_url": "https://api.chess.com/pub/country/AZ",
+        "category": "live_blitz"
+      }
     }
   ],
   "source_fetched": [
     {
       "name": "Chess.com",
       "url": "https://api.chess.com/pub/leaderboards",
-      "fetched_at": "2026-12-23T10:10:53Z",
+      "fetched_at": "2026-12-23T17:22:29Z",
       "http_status": 200
     }
   ]
