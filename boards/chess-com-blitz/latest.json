@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0.0",
   "slug": "chess-com-blitz",
-  "generated_at": "2026-12-23T23:01:02Z",
-  "as_of": "2026-12-23T23:01:02Z",
+  "generated_at": "2026-12-24T03:19:11Z",
+  "as_of": "2026-12-24T03:19:11Z",
   "period": {
     "label": "live_blitz"
   },
@@ -520,6 +520,19 @@
     },
     {
       "rank": 40,
+      "id": "BogdanDeac",
+      "name": "Bogdan Daniel Deac",
+      "value": 3221.0,
+      "unit": "rating",
+      "meta": {
+        "username": "BogdanDeac",
+        "title": "GM",
+        "country_url": "https://api.chess.com/pub/country/RO",
+        "category": "live_blitz"
+      }
+    },
+    {
+      "rank": 41,
       "id": "artooon",
       "name": "Pranesh M",
       "value": 3220.0,
@@ -532,7 +545,7 @@
       }
     },
     {
-      "rank": 41,
+      "rank": 42,
       "id": "PursuitOfHappyness2",
       "name": "Abhimanyu Mishra",
       "value": 3220.0,
@@ -545,7 +558,7 @@
       }
     },
     {
-      "rank": 42,
+      "rank": 43,
       "id": "Sargsyan_Shant",
       "name": "Shant Sargsyan",
       "value": 3217.0,
@@ -558,7 +571,7 @@
       }
     },
     {
-      "rank": 43,
+      "rank": 44,
       "id": "frederiksvane",
       "name": "Frederik Svane",
       "value": 3213.0,
@@ -571,7 +584,7 @@
       }
     },
     {
-      "rank": 44,
+      "rank": 45,
       "id": "lachesisQ",
       "name": "Ian Nepomniachtchi",
       "value": 3209.0,
@@ -584,7 +597,7 @@
       }
     },
     {
-      "rank": 45,
+      "rank": 46,
       "id": "xiaotong2008",
       "name": "Xiao Tong",
       "value": 3207.0,
@@ -593,19 +606,6 @@
         "username": "xiaotong2008",
         "title": "GM",
         "country_url": "https://api.chess.com/pub/country/CN",
-        "category": "live_blitz"
-      }
-    },
-    {
-      "rank": 46,
-      "id": "BogdanDeac",
-      "name": "Bogdan Daniel Deac",
-      "value": 3207.0,
-      "unit": "rating",
-      "meta": {
-        "username": "BogdanDeac",
-        "title": "GM",
-        "country_url": "https://api.chess.com/pub/country/RO",
         "category": "live_blitz"
       }
     },
@@ -650,14 +650,14 @@
     },
     {
       "rank": 50,
-      "id": "bubeliang",
-      "name": "Havard Haug",
+      "id": "Oleksandr_Bortnyk",
+      "name": "Oleksandr Bortnyk",
       "value": 3205.0,
       "unit": "rating",
       "meta": {
-        "username": "bubeliang",
-        "title": "IM",
-        "country_url": "https://api.chess.com/pub/country/NO",
+        "username": "Oleksandr_Bortnyk",
+        "title": "GM",
+        "country_url": "https://api.chess.com/pub/country/US",
         "category": "live_blitz"
       }
     }
@@ -666,7 +666,7 @@
     {
       "name": "Chess.com",
       "url": "https://api.chess.com/pub/leaderboards",
-      "fetched_at": "2026-12-23T23:01:02Z",
+      "fetched_at": "2026-12-24T03:19:11Z",
       "http_status": 200
     }
   ]
