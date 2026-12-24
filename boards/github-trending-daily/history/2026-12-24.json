@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0.0",
   "slug": "github-trending-daily",
-  "generated_at": "2026-12-24T11:32:41Z",
-  "as_of": "2026-12-24T11:32:41Z",
+  "generated_at": "2026-12-24T23:29:11Z",
+  "as_of": "2026-12-24T23:29:11Z",
   "period": {
     "label": "daily"
   },
@@ -13,346 +13,271 @@
   "items": [
     {
       "rank": 1,
-      "id": "mlflow/mlflow",
-      "name": "mlflow/mlflow",
-      "value": 14.0,
-      "unit": "stars",
-      "meta": {
-        "description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
-        "language": "Python",
-        "url": "https://github.com/mlflow/mlflow",
-        "total_stars": 29790.0,
-        "forks": 6813.0,
-        "since": "daily"
-      }
-    },
-    {
-      "rank": 2,
-      "id": "pydantic/pydantic",
-      "name": "pydantic/pydantic",
-      "value": 34.0,
-      "unit": "stars",
-      "meta": {
-        "description": "Data validation using Python type hints",
-        "language": "Python",
-        "url": "https://github.com/pydantic/pydantic",
-        "total_stars": 30301.0,
-        "forks": 3411.0,
-        "since": "daily"
-      }
-    },
-    {
-      "rank": 3,
-      "id": "apache/kafka",
-      "name": "apache/kafka",
-      "value": 17.0,
-      "unit": "stars",
-      "meta": {
-        "description": "Apache Kafka - A distributed event streaming platform",
-        "language": "Java",
-        "url": "https://github.com/apache/kafka",
-        "total_stars": 34502.0,
-        "forks": 15793.0,
-        "since": "daily"
-      }
-    },
-    {
-      "rank": 4,
-      "id": "solidjs/solid",
-      "name": "solidjs/solid",
-      "value": 1.0,
-      "unit": "stars",
-      "meta": {
-        "description": "A declarative, efficient, and flexible JavaScript library for building user interfaces.",
-        "language": "TypeScript",
-        "url": "https://github.com/solidjs/solid",
-        "total_stars": 37245.0,
-        "forks": 1265.0,
-        "since": "daily"
-      }
-    },
-    {
-      "rank": 5,
-      "id": "sveltejs/svelte",
-      "name": "sveltejs/svelte",
-      "value": 24.0,
-      "unit": "stars",
-      "meta": {
-        "description": "web development for the rest of us",
-        "language": "JavaScript",
-        "url": "https://github.com/sveltejs/svelte",
-        "total_stars": 90283.0,
-        "forks": 5442.0,
-        "since": "daily"
-      }
-    },
-    {
-      "rank": 6,
-      "id": "golang/go",
-      "name": "golang/go",
-      "value": 45.0,
-      "unit": "stars",
-      "meta": {
-        "description": "The Go programming language",
-        "language": "Go",
-        "url": "https://github.com/golang/go",
-        "total_stars": 138446.0,
-        "forks": 19595.0,
-        "since": "daily"
-      }
-    },
-    {
-      "rank": 7,
-      "id": "dmlc/xgboost",
-      "name": "dmlc/xgboost",
-      "value": 5.0,
-      "unit": "stars",
-      "meta": {
-        "description": "Scalable, Portable and Distributed Gradient Boosting (GBDT, GBRT or GBM) Library, for Python, R, Java, Scala, C and more. Runs on single machine, Hadoop, Spark, Dask, Flink and DataFlow",
-        "language": "C++",
-        "url": "https://github.com/dmlc/xgboost",
-        "total_stars": 29208.0,
-        "forks": 9049.0,
-        "since": "daily"
-      }
-    },
-    {
-      "rank": 8,
-      "id": "vllm-project/vllm",
-      "name": "vllm-project/vllm",
-      "value": 55.0,
-      "unit": "stars",
-      "meta": {
-        "description": "A high-throughput and memory-efficient inference and serving engine for LLMs",
-        "language": "Python",
-        "url": "https://github.com/vllm-project/vllm",
-        "total_stars": 99469.0,
-        "forks": 26733.0,
-        "since": "daily"
-      }
-    },
-    {
-      "rank": 9,
-      "id": "n8n-io/n8n",
-      "name": "n8n-io/n8n",
-      "value": 139.0,
-      "unit": "stars",
-      "meta": {
-        "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
-        "language": "TypeScript",
-        "url": "https://github.com/n8n-io/n8n",
-        "total_stars": 215250.0,
-        "forks": 61974.0,
-        "since": "daily"
-      }
-    },
-    {
-      "rank": 10,
-      "id": "electron/electron",
-      "name": "electron/electron",
-      "value": 17.0,
-      "unit": "stars",
-      "meta": {
-        "description": "Build cross-platform desktop apps with JavaScript, HTML, and CSS",
-        "language": "C++",
-        "url": "https://github.com/electron/electron",
-        "total_stars": 124574.0,
-        "forks": 18010.0,
-        "since": "daily"
-      }
-    },
-    {
-      "rank": 11,
-      "id": "eslint/eslint",
-      "name": "eslint/eslint",
-      "value": 4.0,
-      "unit": "stars",
-      "meta": {
-        "description": "Find and fix problems in your JavaScript code.",
-        "language": "JavaScript",
-        "url": "https://github.com/eslint/eslint",
-        "total_stars": 27796.0,
-        "forks": 5241.0,
-        "since": "daily"
-      }
-    },
-    {
-      "rank": 12,
-      "id": "ruvnet/RuView",
-      "name": "ruvnet/RuView",
-      "value": 649.0,
-      "unit": "stars",
-      "meta": {
-        "description": "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.",
-        "language": "Rust",
-        "url": "https://github.com/ruvnet/RuView",
-        "total_stars": 110216.0,
-        "forks": 14188.0,
-        "since": "daily"
-      }
-    },
-    {
-      "rank": 13,
-      "id": "gohugoio/hugo",
-      "name": "gohugoio/hugo",
-      "value": 14.0,
-      "unit": "stars",
-      "meta": {
-        "description": "The world’s fastest framework for building websites.",
-        "language": "Go",
-        "url": "https://github.com/gohugoio/hugo",
-        "total_stars": 90980.0,
-        "forks": 8495.0,
-        "since": "daily"
-      }
-    },
-    {
-      "rank": 14,
       "id": "nextlevelbuilder/ui-ux-pro-max-skill",
       "name": "nextlevelbuilder/ui-ux-pro-max-skill",
-      "value": 1249.0,
+      "value": 1267.0,
       "unit": "stars",
       "meta": {
         "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
         "language": "Python",
         "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
-        "total_stars": 168875.0,
-        "forks": 17628.0,
+        "total_stars": 169941.0,
+        "forks": 17707.0,
         "since": "daily"
       }
     },
     {
-      "rank": 15,
-      "id": "mongodb/mongo",
-      "name": "mongodb/mongo",
-      "value": 7.0,
+      "rank": 2,
+      "id": "google-gemini/demolab",
+      "name": "google-gemini/demolab",
+      "value": 550.0,
       "unit": "stars",
       "meta": {
-        "description": "The MongoDB Database",
-        "language": "C++",
-        "url": "https://github.com/mongodb/mongo",
-        "total_stars": 28820.0,
-        "forks": 5872.0,
+        "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+        "language": "JavaScript",
+        "url": "https://github.com/google-gemini/demolab",
+        "total_stars": 9350.0,
+        "forks": 588.0,
         "since": "daily"
       }
     },
     {
-      "rank": 16,
-      "id": "keycloak/keycloak",
-      "name": "keycloak/keycloak",
-      "value": 23.0,
+      "rank": 3,
+      "id": "google/skills",
+      "name": "google/skills",
+      "value": 265.0,
       "unit": "stars",
       "meta": {
-        "description": "Open Source Identity and Access Management For Modern Applications and Services",
-        "language": "Java",
-        "url": "https://github.com/keycloak/keycloak",
-        "total_stars": 38673.0,
-        "forks": 9424.0,
-        "since": "daily"
-      }
-    },
-    {
-      "rank": 17,
-      "id": "kalil0321/reverse-api-engineer",
-      "name": "kalil0321/reverse-api-engineer",
-      "value": 851.0,
-      "unit": "stars",
-      "meta": {
-        "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+        "description": "Agent Skills for Google products and technologies",
         "language": "Python",
-        "url": "https://github.com/kalil0321/reverse-api-engineer",
-        "total_stars": 8977.0,
-        "forks": 878.0,
+        "url": "https://github.com/google/skills",
+        "total_stars": 27417.0,
+        "forks": 2271.0,
         "since": "daily"
       }
     },
     {
-      "rank": 18,
+      "rank": 4,
       "id": "NVIDIA/NOCA",
       "name": "NVIDIA/NOCA",
-      "value": 2957.0,
+      "value": 1654.0,
       "unit": "stars",
       "meta": {
         "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
         "language": "Python",
         "url": "https://github.com/NVIDIA/NOCA",
-        "total_stars": 11463.0,
-        "forks": 950.0,
+        "total_stars": 12239.0,
+        "forks": 1033.0,
         "since": "daily"
       }
     },
     {
-      "rank": 19,
+      "rank": 5,
       "id": "earendil-works/pi",
       "name": "earendil-works/pi",
-      "value": 526.0,
+      "value": 424.0,
       "unit": "stars",
       "meta": {
         "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
         "language": "TypeScript",
         "url": "https://github.com/earendil-works/pi",
-        "total_stars": 129086.0,
-        "forks": 16777.0,
+        "total_stars": 129376.0,
+        "forks": 16810.0,
         "since": "daily"
       }
     },
     {
-      "rank": 20,
-      "id": "appwrite/appwrite",
-      "name": "appwrite/appwrite",
-      "value": 34.0,
+      "rank": 6,
+      "id": "stablyai/orca",
+      "name": "stablyai/orca",
+      "value": 3015.0,
       "unit": "stars",
       "meta": {
-        "description": "The open-source cloud for agents & devs. Including Auth, Databases, Storage, Functions, Messaging, Hosting, Realtime, WAF and more",
+        "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
         "language": "TypeScript",
-        "url": "https://github.com/appwrite/appwrite",
-        "total_stars": 59297.0,
-        "forks": 5942.0,
+        "url": "https://github.com/stablyai/orca",
+        "total_stars": 210679.0,
+        "forks": 13673.0,
         "since": "daily"
       }
     },
     {
-      "rank": 21,
+      "rank": 7,
+      "id": "kalil0321/reverse-api-engineer",
+      "name": "kalil0321/reverse-api-engineer",
+      "value": 1391.0,
+      "unit": "stars",
+      "meta": {
+        "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+        "language": "Python",
+        "url": "https://github.com/kalil0321/reverse-api-engineer",
+        "total_stars": 9924.0,
+        "forks": 931.0,
+        "since": "daily"
+      }
+    },
+    {
+      "rank": 8,
+      "id": "f/prompts.chat",
+      "name": "f/prompts.chat",
+      "value": 146.0,
+      "unit": "stars",
+      "meta": {
+        "description": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.",
+        "language": "MDX",
+        "url": "https://github.com/f/prompts.chat",
+        "total_stars": 181082.0,
+        "forks": 22926.0,
+        "since": "daily"
+      }
+    },
+    {
+      "rank": 9,
+      "id": "hacksider/Deep-Live-Cam",
+      "name": "hacksider/Deep-Live-Cam",
+      "value": 447.0,
+      "unit": "stars",
+      "meta": {
+        "description": "real time face swap and one-click video deepfake with only a single image",
+        "language": "Python",
+        "url": "https://github.com/hacksider/Deep-Live-Cam",
+        "total_stars": 101872.0,
+        "forks": 14834.0,
+        "since": "daily"
+      }
+    },
+    {
+      "rank": 10,
       "id": "alibaba/open-code-review",
       "name": "alibaba/open-code-review",
-      "value": 414.0,
+      "value": 440.0,
       "unit": "stars",
       "meta": {
         "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
         "language": "Go",
         "url": "https://github.com/alibaba/open-code-review",
-        "total_stars": 60539.0,
-        "forks": 4683.0,
+        "total_stars": 60831.0,
+        "forks": 4704.0,
         "since": "daily"
       }
     },
     {
-      "rank": 22,
-      "id": "mrdoob/three.js",
-      "name": "mrdoob/three.js",
-      "value": 150.0,
+      "rank": 11,
+      "id": "BerriAI/litellm",
+      "name": "BerriAI/litellm",
+      "value": 80.0,
       "unit": "stars",
       "meta": {
-        "description": "JavaScript 3D Library.",
-        "language": "JavaScript",
-        "url": "https://github.com/mrdoob/three.js",
-        "total_stars": 122408.0,
-        "forks": 37472.0,
+        "description": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]",
+        "language": "Python",
+        "url": "https://github.com/BerriAI/litellm",
+        "total_stars": 65770.0,
+        "forks": 14380.0,
         "since": "daily"
       }
     },
     {
-      "rank": 23,
-      "id": "evanw/esbuild",
-      "name": "evanw/esbuild",
-      "value": 4.0,
+      "rank": 12,
+      "id": "fastrepl/anarlog",
+      "name": "fastrepl/anarlog",
+      "value": 378.0,
       "unit": "stars",
       "meta": {
-        "description": "An extremely fast bundler for the web",
-        "language": "Go",
-        "url": "https://github.com/evanw/esbuild",
-        "total_stars": 40359.0,
-        "forks": 1448.0,
+        "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+        "language": "Rust",
+        "url": "https://github.com/fastrepl/anarlog",
+        "total_stars": 14144.0,
+        "forks": 1052.0,
+        "since": "daily"
+      }
+    },
+    {
+      "rank": 13,
+      "id": "anthropics/skills",
+      "name": "anthropics/skills",
+      "value": 417.0,
+      "unit": "stars",
+      "meta": {
+        "description": "Public repository for Agent Skills",
+        "language": "Python",
+        "url": "https://github.com/anthropics/skills",
+        "total_stars": 211851.0,
+        "forks": 24698.0,
+        "since": "daily"
+      }
+    },
+    {
+      "rank": 14,
+      "id": "pingdotgg/t3code",
+      "name": "pingdotgg/t3code",
+      "value": 1050.0,
+      "unit": "stars",
+      "meta": {
+        "description": "The best way to control Claude Code, Codex and more from any computer or phone",
+        "language": "TypeScript",
+        "url": "https://github.com/pingdotgg/t3code",
+        "total_stars": 110939.0,
+        "forks": 18349.0,
+        "since": "daily"
+      }
+    },
+    {
+      "rank": 15,
+      "id": "anthropics/sandbox-runtime",
+      "name": "anthropics/sandbox-runtime",
+      "value": 429.0,
+      "unit": "stars",
+      "meta": {
+        "description": "A lightweight sandboxing tool for enforcing filesystem and network restrictions on arbitrary processes at the OS level, without requiring a container.",
+        "language": "TypeScript",
+        "url": "https://github.com/anthropics/sandbox-runtime",
+        "total_stars": 8343.0,
+        "forks": 753.0,
+        "since": "daily"
+      }
+    },
+    {
+      "rank": 16,
+      "id": "pydantic/monty",
+      "name": "pydantic/monty",
+      "value": 124.0,
+      "unit": "stars",
+      "meta": {
+        "description": "A secure Python sandbox, written in Rust, for code written by AI.",
+        "language": "Rust",
+        "url": "https://github.com/pydantic/monty",
+        "total_stars": 9841.0,
+        "forks": 582.0,
+        "since": "daily"
+      }
+    },
+    {
+      "rank": 17,
+      "id": "Thysrael/Horizon",
+      "name": "Thysrael/Horizon",
+      "value": 360.0,
+      "unit": "stars",
+      "meta": {
+        "description": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
+        "language": "Python",
+        "url": "https://github.com/Thysrael/Horizon",
+        "total_stars": 16898.0,
+        "forks": 2454.0,
+        "since": "daily"
+      }
+    },
+    {
+      "rank": 18,
+      "id": "x119/OpenIHU",
+      "name": "x119/OpenIHU",
+      "value": 37.0,
+      "unit": "stars",
+      "meta": {
+        "description": "Take control of your Volvo.",
+        "language": "Python",
+        "url": "https://github.com/x119/OpenIHU",
+        "total_stars": 224.0,
+        "forks": 52.0,
         "since": "daily"
       }
     }
@@ -361,7 +286,7 @@
     {
       "name": "isboyjc/github-trending-api",
       "url": "https://raw.githubusercontent.com/isboyjc/github-trending-api/main/data/daily/all.json",
-      "fetched_at": "2026-12-24T11:32:41Z",
+      "fetched_at": "2026-12-24T23:29:11Z",
       "http_status": 200
     }
   ]
