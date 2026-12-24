@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0.0",
   "slug": "chess-com-rapid",
-  "generated_at": "2026-12-24T03:19:11Z",
-  "as_of": "2026-12-24T03:19:11Z",
+  "generated_at": "2026-12-24T11:32:38Z",
+  "as_of": "2026-12-24T11:32:38Z",
   "period": {
     "label": "live_rapid"
   },
@@ -338,6 +338,19 @@
     },
     {
       "rank": 26,
+      "id": "ClydeHillKid",
+      "name": "Joseph Levine",
+      "value": 2708.0,
+      "unit": "rating",
+      "meta": {
+        "username": "ClydeHillKid",
+        "title": "IM",
+        "country_url": "https://api.chess.com/pub/country/US",
+        "category": "live_rapid"
+      }
+    },
+    {
+      "rank": 27,
       "id": "lethalspider7",
       "name": "lethalspider7",
       "value": 2706.0,
@@ -346,19 +359,6 @@
         "username": "lethalspider7",
         "title": null,
         "country_url": "https://api.chess.com/pub/country/NO",
-        "category": "live_rapid"
-      }
-    },
-    {
-      "rank": 27,
-      "id": "ClydeHillKid",
-      "name": "Joseph Levine",
-      "value": 2706.0,
-      "unit": "rating",
-      "meta": {
-        "username": "ClydeHillKid",
-        "title": "IM",
-        "country_url": "https://api.chess.com/pub/country/US",
         "category": "live_rapid"
       }
     },
@@ -572,19 +572,6 @@
     },
     {
       "rank": 44,
-      "id": "linlin1812",
-      "name": "Patrick Liu",
-      "value": 2682.0,
-      "unit": "rating",
-      "meta": {
-        "username": "linlin1812",
-        "title": "FM",
-        "country_url": "https://api.chess.com/pub/country/US",
-        "category": "live_rapid"
-      }
-    },
-    {
-      "rank": 45,
       "id": "TenisMaster",
       "name": "Yuniesky Quesada",
       "value": 2680.0,
@@ -597,7 +584,7 @@
       }
     },
     {
-      "rank": 46,
+      "rank": 45,
       "id": "grandmastergauri",
       "name": "Gauri Shankar",
       "value": 2680.0,
@@ -610,7 +597,7 @@
       }
     },
     {
-      "rank": 47,
+      "rank": 46,
       "id": "GMBenjaminBok",
       "name": "Benjamin Bok",
       "value": 2679.0,
@@ -623,7 +610,7 @@
       }
     },
     {
-      "rank": 48,
+      "rank": 47,
       "id": "JohnDanielBryantIII",
       "name": "John Daniel Bryant",
       "value": 2675.0,
@@ -636,7 +623,7 @@
       }
     },
     {
-      "rank": 49,
+      "rank": 48,
       "id": "deniss_dunaveckis",
       "name": "Deniss Dunaveckis",
       "value": 2673.0,
@@ -645,6 +632,19 @@
         "username": "deniss_dunaveckis",
         "title": null,
         "country_url": "https://api.chess.com/pub/country/LV",
+        "category": "live_rapid"
+      }
+    },
+    {
+      "rank": 49,
+      "id": "linlin1812",
+      "name": "Patrick Liu",
+      "value": 2673.0,
+      "unit": "rating",
+      "meta": {
+        "username": "linlin1812",
+        "title": "FM",
+        "country_url": "https://api.chess.com/pub/country/US",
         "category": "live_rapid"
       }
     },
@@ -666,7 +666,7 @@
     {
       "name": "Chess.com",
       "url": "https://api.chess.com/pub/leaderboards",
-      "fetched_at": "2026-12-24T03:19:11Z",
+      "fetched_at": "2026-12-24T11:32:38Z",
       "http_status": 200
     }
   ]
