@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0.0",
   "slug": "steam-top-played",
-  "generated_at": "2026-12-24T23:29:18Z",
-  "as_of": "2026-12-24T23:29:18Z",
+  "generated_at": "2026-12-25T06:08:45Z",
+  "as_of": "2026-12-25T06:08:45Z",
   "period": {
     "label": "live"
   },
@@ -15,7 +15,7 @@
       "rank": 1,
       "id": "730",
       "name": "Counter-Strike 2",
-      "value": 674747,
+      "value": 541235,
       "unit": "players",
       "meta": {
         "peak_in_game": 1255940,
@@ -26,7 +26,7 @@
       "rank": 2,
       "id": "570",
       "name": "Dota 2",
-      "value": 440992,
+      "value": 390980,
       "unit": "players",
       "meta": {
         "peak_in_game": 774351,
@@ -35,9 +35,20 @@
     },
     {
       "rank": 3,
+      "id": "578080",
+      "name": "PUBG: BATTLEGROUNDS",
+      "value": 313525,
+      "unit": "players",
+      "meta": {
+        "peak_in_game": 891468,
+        "appid": 578080
+      }
+    },
+    {
+      "rank": 4,
       "id": "2694490",
       "name": "Path of Exile 2",
-      "value": 363757,
+      "value": 263411,
       "unit": "players",
       "meta": {
         "peak_in_game": 425430,
@@ -45,21 +56,10 @@
       }
     },
     {
-      "rank": 4,
-      "id": "4262460",
-      "name": "ROB RUN",
-      "value": 273593,
-      "unit": "players",
-      "meta": {
-        "peak_in_game": 324095,
-        "appid": 4262460
-      }
-    },
-    {
       "rank": 5,
       "id": "3419430",
       "name": "Bongo Cat",
-      "value": 168832,
+      "value": 173439,
       "unit": "players",
       "meta": {
         "peak_in_game": 198383,
@@ -70,29 +70,29 @@
       "rank": 6,
       "id": "1422450",
       "name": "Deadlock",
-      "value": 142719,
+      "value": 134766,
       "unit": "players",
       "meta": {
-        "peak_in_game": 182680,
+        "peak_in_game": 173504,
         "appid": 1422450
       }
     },
     {
       "rank": 7,
-      "id": "578080",
-      "name": "PUBG: BATTLEGROUNDS",
-      "value": 114279,
+      "id": "4262460",
+      "name": "ROB RUN",
+      "value": 131666,
       "unit": "players",
       "meta": {
-        "peak_in_game": 891468,
-        "appid": 578080
+        "peak_in_game": 324095,
+        "appid": 4262460
       }
     },
     {
       "rank": 8,
       "id": "440",
       "name": "Team Fortress 2",
-      "value": 113338,
+      "value": 108327,
       "unit": "players",
       "meta": {
         "peak_in_game": 122988,
@@ -101,20 +101,9 @@
     },
     {
       "rank": 9,
-      "id": "252490",
-      "name": "Rust",
-      "value": 84303,
-      "unit": "players",
-      "meta": {
-        "peak_in_game": 116043,
-        "appid": 252490
-      }
-    },
-    {
-      "rank": 10,
       "id": "1782210",
       "name": "Crab Game",
-      "value": 84147,
+      "value": 83998,
       "unit": "players",
       "meta": {
         "peak_in_game": 84444,
@@ -122,54 +111,21 @@
       }
     },
     {
+      "rank": 10,
+      "id": "1172470",
+      "name": "Apex Legends™",
+      "value": 77613,
+      "unit": "players",
+      "meta": {
+        "peak_in_game": 200389,
+        "appid": 1172470
+      }
+    },
+    {
       "rank": 11,
-      "id": "359550",
-      "name": "Tom Clancy's Rainbow Six Siege",
-      "value": 71707,
-      "unit": "players",
-      "meta": {
-        "peak_in_game": 86539,
-        "appid": 359550
-      }
-    },
-    {
-      "rank": 12,
-      "id": "2767030",
-      "name": "Marvel Rivals",
-      "value": 66918,
-      "unit": "players",
-      "meta": {
-        "peak_in_game": 78842,
-        "appid": 2767030
-      }
-    },
-    {
-      "rank": 13,
-      "id": "3393110",
-      "name": "AION 2",
-      "value": 61863,
-      "unit": "players",
-      "meta": {
-        "peak_in_game": 81213,
-        "appid": 3393110
-      }
-    },
-    {
-      "rank": 14,
-      "id": "1938090",
-      "name": "Call of Duty®",
-      "value": 60209,
-      "unit": "players",
-      "meta": {
-        "peak_in_game": 74802,
-        "appid": 1938090
-      }
-    },
-    {
-      "rank": 15,
       "id": "431960",
       "name": "Wallpaper Engine",
-      "value": 55662,
+      "value": 76800,
       "unit": "players",
       "meta": {
         "peak_in_game": 112194,
@@ -177,21 +133,65 @@
       }
     },
     {
-      "rank": 16,
-      "id": "236390",
-      "name": "War Thunder",
-      "value": 54470,
+      "rank": 12,
+      "id": "2868840",
+      "name": "Slay the Spire 2",
+      "value": 73731,
       "unit": "players",
       "meta": {
-        "peak_in_game": 112240,
-        "appid": 236390
+        "peak_in_game": 119800,
+        "appid": 2868840
+      }
+    },
+    {
+      "rank": 13,
+      "id": "252490",
+      "name": "Rust",
+      "value": 59810,
+      "unit": "players",
+      "meta": {
+        "peak_in_game": 116043,
+        "appid": 252490
+      }
+    },
+    {
+      "rank": 14,
+      "id": "3678970",
+      "name": "TBH: Task Bar Hero",
+      "value": 59426,
+      "unit": "players",
+      "meta": {
+        "peak_in_game": 68985,
+        "appid": 3678970
+      }
+    },
+    {
+      "rank": 15,
+      "id": "2767030",
+      "name": "Marvel Rivals",
+      "value": 58840,
+      "unit": "players",
+      "meta": {
+        "peak_in_game": 70781,
+        "appid": 2767030
+      }
+    },
+    {
+      "rank": 16,
+      "id": "359550",
+      "name": "Tom Clancy's Rainbow Six Siege",
+      "value": 56974,
+      "unit": "players",
+      "meta": {
+        "peak_in_game": 78233,
+        "appid": 359550
       }
     },
     {
       "rank": 17,
       "id": "230410",
       "name": "Warframe",
-      "value": 50768,
+      "value": 56253,
       "unit": "players",
       "meta": {
         "peak_in_game": 79300,
@@ -200,108 +200,42 @@
     },
     {
       "rank": 18,
-      "id": "2868840",
-      "name": "Slay the Spire 2",
-      "value": 47507,
+      "id": "1938090",
+      "name": "Call of Duty®",
+      "value": 54798,
       "unit": "players",
       "meta": {
-        "peak_in_game": 119800,
-        "appid": 2868840
+        "peak_in_game": 74802,
+        "appid": 1938090
       }
     },
     {
       "rank": 19,
-      "id": "1172470",
-      "name": "Apex Legends™",
-      "value": 45916,
+      "id": "413150",
+      "name": "Stardew Valley",
+      "value": 52747,
       "unit": "players",
       "meta": {
-        "peak_in_game": 200389,
-        "appid": 1172470
+        "peak_in_game": 103294,
+        "appid": 413150
       }
     },
     {
       "rank": 20,
-      "id": "4080220",
-      "name": "EA SPORTS FC™ 27",
-      "value": 45672,
+      "id": "1973530",
+      "name": "Limbus Company",
+      "value": 51434,
       "unit": "players",
       "meta": {
-        "peak_in_game": 59223,
-        "appid": 4080220
+        "peak_in_game": 80061,
+        "appid": 1973530
       }
     },
     {
       "rank": 21,
-      "id": "322170",
-      "name": "Geometry Dash",
-      "value": 43277,
-      "unit": "players",
-      "meta": {
-        "peak_in_game": 53845,
-        "appid": 322170
-      }
-    },
-    {
-      "rank": 22,
-      "id": "3678970",
-      "name": "TBH: Task Bar Hero",
-      "value": 42463,
-      "unit": "players",
-      "meta": {
-        "peak_in_game": 68985,
-        "appid": 3678970
-      }
-    },
-    {
-      "rank": 23,
-      "id": "1091500",
-      "name": "Cyberpunk 2077",
-      "value": 42370,
-      "unit": "players",
-      "meta": {
-        "peak_in_game": 58549,
-        "appid": 1091500
-      }
-    },
-    {
-      "rank": 24,
-      "id": "1366800",
-      "name": "Crosshair X",
-      "value": 40114,
-      "unit": "players",
-      "meta": {
-        "peak_in_game": 42603,
-        "appid": 1366800
-      }
-    },
-    {
-      "rank": 25,
-      "id": "2357570",
-      "name": "Overwatch®",
-      "value": 40069,
-      "unit": "players",
-      "meta": {
-        "peak_in_game": 48482,
-        "appid": 2357570
-      }
-    },
-    {
-      "rank": 26,
-      "id": "381210",
-      "name": "Dead by Daylight",
-      "value": 39816,
-      "unit": "players",
-      "meta": {
-        "peak_in_game": 56530,
-        "appid": 381210
-      }
-    },
-    {
-      "rank": 27,
       "id": "438100",
       "name": "VRChat",
-      "value": 39615,
+      "value": 49908,
       "unit": "players",
       "meta": {
         "peak_in_game": 60212,
@@ -309,36 +243,102 @@
       }
     },
     {
-      "rank": 28,
-      "id": "4530370",
-      "name": "Football Manager 27",
-      "value": 39240,
+      "rank": 22,
+      "id": "236390",
+      "name": "War Thunder",
+      "value": 49845,
       "unit": "players",
       "meta": {
-        "peak_in_game": 59434,
-        "appid": 4530370
+        "peak_in_game": 112240,
+        "appid": 236390
+      }
+    },
+    {
+      "rank": 23,
+      "id": "3393110",
+      "name": "AION 2",
+      "value": 49204,
+      "unit": "players",
+      "meta": {
+        "peak_in_game": 81213,
+        "appid": 3393110
+      }
+    },
+    {
+      "rank": 24,
+      "id": "3240220",
+      "name": "Grand Theft Auto V Enhanced",
+      "value": 43436,
+      "unit": "players",
+      "meta": {
+        "peak_in_game": 83588,
+        "appid": 3240220
+      }
+    },
+    {
+      "rank": 25,
+      "id": "1623730",
+      "name": "Palworld",
+      "value": 43314,
+      "unit": "players",
+      "meta": {
+        "peak_in_game": 69090,
+        "appid": 1623730
+      }
+    },
+    {
+      "rank": 26,
+      "id": "2507950",
+      "name": "Delta Force",
+      "value": 38199,
+      "unit": "players",
+      "meta": {
+        "peak_in_game": 79214,
+        "appid": 2507950
+      }
+    },
+    {
+      "rank": 27,
+      "id": "1091500",
+      "name": "Cyberpunk 2077",
+      "value": 37195,
+      "unit": "players",
+      "meta": {
+        "peak_in_game": 58549,
+        "appid": 1091500
+      }
+    },
+    {
+      "rank": 28,
+      "id": "2357570",
+      "name": "Overwatch®",
+      "value": 36760,
+      "unit": "players",
+      "meta": {
+        "peak_in_game": 45235,
+        "appid": 2357570
       }
     },
     {
       "rank": 29,
-      "id": "1174180",
-      "name": "Red Dead Redemption 2",
-      "value": 36765,
+      "id": "381210",
+      "name": "Dead by Daylight",
+      "value": 34630,
       "unit": "players",
       "meta": {
-        "peak_in_game": 60329,
-        "appid": 1174180
+        "peak_in_game": 56530,
+        "appid": 381210
       }
     },
     {
       "rank": 30,
-      "id": "271590",
-      "name": "Grand Theft Auto V Legacy",
-      "value": 33996,
+      "id": "1174180",
+      "name": "Red Dead Redemption 2",
+      "value": 34074,
       "unit": "players",
       "meta": {
-        "peak_in_game": 64040,
-        "appid": 271590
+        "peak_in_game": 60329,
+        "appid": 1174180
       }
     }
   ],
@@ -346,9 +346,9 @@
     {
       "name": "Steam Web API",
       "url": "https://api.steampowered.com/ISteamChartsService/GetGamesByConcurrentPlayers/v1/",
-      "fetched_at": "2026-12-24T23:29:18Z",
+      "fetched_at": "2026-12-25T06:08:45Z",
       "http_status": 200
     }
   ],
-  "notes": "steam last_update=1798154765"
+  "notes": "steam last_update=1798178769"
 }
