@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0.0",
   "slug": "nba-standings",
-  "generated_at": "2026-12-25T13:54:09Z",
-  "as_of": "2026-12-25T13:54:09Z",
+  "generated_at": "2026-12-26T00:04:42Z",
+  "as_of": "2026-12-26T00:04:42Z",
   "period": {
     "label": "2026-27"
   },
@@ -15,12 +15,12 @@
       "rank": 1,
       "id": "24",
       "name": "San Antonio Spurs",
-      "value": 0.8125,
+      "value": 0.8182,
       "unit": "ratio",
       "meta": {
         "conference": "Western Conference",
         "conference_rank": 1,
-        "wins": 26.0,
+        "wins": 27.0,
         "losses": 6.0,
         "games_behind": 0.0,
         "playoff_seed": 1.0
@@ -37,7 +37,7 @@
         "conference_rank": 2,
         "wins": 23.0,
         "losses": 7.0,
-        "games_behind": 2.0,
+        "games_behind": 2.5,
         "playoff_seed": 2.0
       }
     },
@@ -45,12 +45,12 @@
       "rank": 3,
       "id": "2",
       "name": "Boston Celtics",
-      "value": 0.7333,
+      "value": 0.7419,
       "unit": "ratio",
       "meta": {
         "conference": "Eastern Conference",
         "conference_rank": 1,
-        "wins": 22.0,
+        "wins": 23.0,
         "losses": 8.0,
         "games_behind": 0.0,
         "playoff_seed": 1.0
@@ -67,7 +67,7 @@
         "conference_rank": 3,
         "wins": 22.0,
         "losses": 8.0,
-        "games_behind": 3.0,
+        "games_behind": 3.5,
         "playoff_seed": 3.0
       }
     },
@@ -82,27 +82,12 @@
         "conference_rank": 4,
         "wins": 21.0,
         "losses": 10.0,
-        "games_behind": 4.5,
+        "games_behind": 5.0,
         "playoff_seed": 4.0
       }
     },
     {
       "rank": 6,
-      "id": "14",
-      "name": "Miami Heat",
-      "value": 0.6667,
-      "unit": "ratio",
-      "meta": {
-        "conference": "Eastern Conference",
-        "conference_rank": 2,
-        "wins": 20.0,
-        "losses": 10.0,
-        "games_behind": 2.0,
-        "playoff_seed": 2.0
-      }
-    },
-    {
-      "rank": 7,
       "id": "29",
       "name": "Memphis Grizzlies",
       "value": 0.6562,
@@ -112,8 +97,23 @@
         "conference_rank": 5,
         "wins": 21.0,
         "losses": 11.0,
-        "games_behind": 5.0,
+        "games_behind": 5.5,
         "playoff_seed": 5.0
+      }
+    },
+    {
+      "rank": 7,
+      "id": "14",
+      "name": "Miami Heat",
+      "value": 0.6452,
+      "unit": "ratio",
+      "meta": {
+        "conference": "Eastern Conference",
+        "conference_rank": 2,
+        "wins": 20.0,
+        "losses": 11.0,
+        "games_behind": 3.0,
+        "playoff_seed": 2.0
       }
     },
     {
@@ -127,7 +127,7 @@
         "conference_rank": 3,
         "wins": 19.0,
         "losses": 11.0,
-        "games_behind": 3.0,
+        "games_behind": 3.5,
         "playoff_seed": 3.0
       }
     },
@@ -142,7 +142,7 @@
         "conference_rank": 4,
         "wins": 18.0,
         "losses": 11.0,
-        "games_behind": 3.5,
+        "games_behind": 4.0,
         "playoff_seed": 4.0
       }
     },
@@ -157,7 +157,7 @@
         "conference_rank": 6,
         "wins": 18.0,
         "losses": 11.0,
-        "games_behind": 6.5,
+        "games_behind": 7.0,
         "playoff_seed": 6.0
       }
     },
@@ -172,7 +172,7 @@
         "conference_rank": 7,
         "wins": 16.0,
         "losses": 12.0,
-        "games_behind": 8.0,
+        "games_behind": 8.5,
         "playoff_seed": 7.0
       }
     },
@@ -187,7 +187,7 @@
         "conference_rank": 5,
         "wins": 17.0,
         "losses": 13.0,
-        "games_behind": 5.0,
+        "games_behind": 5.5,
         "playoff_seed": 5.0
       }
     },
@@ -202,7 +202,7 @@
         "conference_rank": 8,
         "wins": 17.0,
         "losses": 13.0,
-        "games_behind": 8.0,
+        "games_behind": 8.5,
         "playoff_seed": 8.0
       }
     },
@@ -217,7 +217,7 @@
         "conference_rank": 9,
         "wins": 16.0,
         "losses": 14.0,
-        "games_behind": 9.0,
+        "games_behind": 9.5,
         "playoff_seed": 9.0
       }
     },
@@ -232,27 +232,12 @@
         "conference_rank": 6,
         "wins": 15.0,
         "losses": 14.0,
-        "games_behind": 6.5,
+        "games_behind": 7.0,
         "playoff_seed": 6.0
       }
     },
     {
       "rank": 16,
-      "id": "18",
-      "name": "New York Knicks",
-      "value": 0.5,
-      "unit": "ratio",
-      "meta": {
-        "conference": "Eastern Conference",
-        "conference_rank": 7,
-        "wins": 15.0,
-        "losses": 15.0,
-        "games_behind": 7.0,
-        "playoff_seed": 7.0
-      }
-    },
-    {
-      "rank": 17,
       "id": "9",
       "name": "Golden State Warriors",
       "value": 0.5,
@@ -262,12 +247,12 @@
         "conference_rank": 10,
         "wins": 15.0,
         "losses": 15.0,
-        "games_behind": 10.0,
+        "games_behind": 10.5,
         "playoff_seed": 10.0
       }
     },
     {
-      "rank": 18,
+      "rank": 17,
       "id": "21",
       "name": "Phoenix Suns",
       "value": 0.5,
@@ -277,8 +262,23 @@
         "conference_rank": 11,
         "wins": 15.0,
         "losses": 15.0,
-        "games_behind": 10.0,
+        "games_behind": 10.5,
         "playoff_seed": 11.0
+      }
+    },
+    {
+      "rank": 18,
+      "id": "18",
+      "name": "New York Knicks",
+      "value": 0.4839,
+      "unit": "ratio",
+      "meta": {
+        "conference": "Eastern Conference",
+        "conference_rank": 7,
+        "wins": 15.0,
+        "losses": 16.0,
+        "games_behind": 8.0,
+        "playoff_seed": 7.0
       }
     },
     {
@@ -292,7 +292,7 @@
         "conference_rank": 8,
         "wins": 14.0,
         "losses": 17.0,
-        "games_behind": 8.5,
+        "games_behind": 9.0,
         "playoff_seed": 8.0
       }
     },
@@ -307,7 +307,7 @@
         "conference_rank": 9,
         "wins": 13.0,
         "losses": 17.0,
-        "games_behind": 9.0,
+        "games_behind": 9.5,
         "playoff_seed": 9.0
       }
     },
@@ -322,7 +322,7 @@
         "conference_rank": 10,
         "wins": 13.0,
         "losses": 17.0,
-        "games_behind": 9.0,
+        "games_behind": 9.5,
         "playoff_seed": 10.0
       }
     },
@@ -337,7 +337,7 @@
         "conference_rank": 11,
         "wins": 12.0,
         "losses": 18.0,
-        "games_behind": 10.0,
+        "games_behind": 10.5,
         "playoff_seed": 11.0
       }
     },
@@ -352,7 +352,7 @@
         "conference_rank": 12,
         "wins": 11.0,
         "losses": 18.0,
-        "games_behind": 10.5,
+        "games_behind": 11.0,
         "playoff_seed": 12.0
       }
     },
@@ -367,7 +367,7 @@
         "conference_rank": 13,
         "wins": 11.0,
         "losses": 19.0,
-        "games_behind": 11.0,
+        "games_behind": 11.5,
         "playoff_seed": 13.0
       }
     },
@@ -382,7 +382,7 @@
         "conference_rank": 14,
         "wins": 11.0,
         "losses": 20.0,
-        "games_behind": 11.5,
+        "games_behind": 12.0,
         "playoff_seed": 14.0
       }
     },
@@ -397,7 +397,7 @@
         "conference_rank": 12,
         "wins": 8.0,
         "losses": 23.0,
-        "games_behind": 17.5,
+        "games_behind": 18.0,
         "playoff_seed": 12.0
       }
     },
@@ -412,7 +412,7 @@
         "conference_rank": 13,
         "wins": 8.0,
         "losses": 24.0,
-        "games_behind": 18.0,
+        "games_behind": 18.5,
         "playoff_seed": 13.0
       }
     },
@@ -427,7 +427,7 @@
         "conference_rank": 14,
         "wins": 6.0,
         "losses": 23.0,
-        "games_behind": 18.5,
+        "games_behind": 19.0,
         "playoff_seed": 14.0
       }
     },
@@ -442,7 +442,7 @@
         "conference_rank": 15,
         "wins": 5.0,
         "losses": 27.0,
-        "games_behind": 18.0,
+        "games_behind": 18.5,
         "playoff_seed": 15.0
       }
     },
@@ -457,7 +457,7 @@
         "conference_rank": 15,
         "wins": 4.0,
         "losses": 25.0,
-        "games_behind": 20.5,
+        "games_behind": 21.0,
         "playoff_seed": 15.0
       }
     }
@@ -466,7 +466,7 @@
     {
       "name": "ESPN",
       "url": "https://site.web.api.espn.com/apis/v2/sports/basketball/nba/standings",
-      "fetched_at": "2026-12-25T13:54:09Z",
+      "fetched_at": "2026-12-26T00:04:42Z",
       "http_status": 200
     }
   ]
