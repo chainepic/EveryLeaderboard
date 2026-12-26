@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0.0",
   "slug": "chess-com-blitz",
-  "generated_at": "2026-12-26T00:04:39Z",
-  "as_of": "2026-12-26T00:04:39Z",
+  "generated_at": "2026-12-26T05:58:30Z",
+  "as_of": "2026-12-26T05:58:30Z",
   "period": {
     "label": "live_blitz"
   },
@@ -208,19 +208,6 @@
     },
     {
       "rank": 16,
-      "id": "Konavets",
-      "name": "Sam Sevian",
-      "value": 3269.0,
-      "unit": "rating",
-      "meta": {
-        "username": "Konavets",
-        "title": "GM",
-        "country_url": "https://api.chess.com/pub/country/US",
-        "category": "live_blitz"
-      }
-    },
-    {
-      "rank": 17,
       "id": "Artur-too-old",
       "name": "Artur-too-old",
       "value": 3269.0,
@@ -229,6 +216,19 @@
         "username": "Artur-too-old",
         "title": "GM",
         "country_url": "https://api.chess.com/pub/country/BH",
+        "category": "live_blitz"
+      }
+    },
+    {
+      "rank": 17,
+      "id": "Konavets",
+      "name": "Sam Sevian",
+      "value": 3267.0,
+      "unit": "rating",
+      "meta": {
+        "username": "Konavets",
+        "title": "GM",
+        "country_url": "https://api.chess.com/pub/country/US",
         "category": "live_blitz"
       }
     },
@@ -379,7 +379,7 @@
       "rank": 29,
       "id": "wonderfultime",
       "name": "Tuan Minh Le",
-      "value": 3249.0,
+      "value": 3245.0,
       "unit": "rating",
       "meta": {
         "username": "wonderfultime",
@@ -405,7 +405,7 @@
       "rank": 31,
       "id": "spicycaterpillar",
       "name": "Ray Robson",
-      "value": 3233.0,
+      "value": 3235.0,
       "unit": "rating",
       "meta": {
         "username": "spicycaterpillar",
@@ -637,6 +637,19 @@
     },
     {
       "rank": 49,
+      "id": "rednova1729",
+      "name": "Awonder Liang",
+      "value": 3205.0,
+      "unit": "rating",
+      "meta": {
+        "username": "rednova1729",
+        "title": "GM",
+        "country_url": "https://api.chess.com/pub/country/US",
+        "category": "live_blitz"
+      }
+    },
+    {
+      "rank": 50,
       "id": "jefferyx",
       "name": "Jeffery Xiong",
       "value": 3205.0,
@@ -647,26 +660,13 @@
         "country_url": "https://api.chess.com/pub/country/US",
         "category": "live_blitz"
       }
-    },
-    {
-      "rank": 50,
-      "id": "Oleksandr_Bortnyk",
-      "name": "Oleksandr Bortnyk",
-      "value": 3204.0,
-      "unit": "rating",
-      "meta": {
-        "username": "Oleksandr_Bortnyk",
-        "title": "GM",
-        "country_url": "https://api.chess.com/pub/country/US",
-        "category": "live_blitz"
-      }
     }
   ],
   "source_fetched": [
     {
       "name": "Chess.com",
       "url": "https://api.chess.com/pub/leaderboards",
-      "fetched_at": "2026-12-26T00:04:39Z",
+      "fetched_at": "2026-12-26T05:58:30Z",
       "http_status": 200
     }
   ]

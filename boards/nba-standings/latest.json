@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0.0",
   "slug": "nba-standings",
-  "generated_at": "2026-12-26T00:04:42Z",
-  "as_of": "2026-12-26T00:04:42Z",
+  "generated_at": "2026-12-26T05:58:32Z",
+  "as_of": "2026-12-26T05:58:32Z",
   "period": {
     "label": "2026-27"
   },
@@ -28,21 +28,6 @@
     },
     {
       "rank": 2,
-      "id": "13",
-      "name": "Los Angeles Lakers",
-      "value": 0.7667,
-      "unit": "ratio",
-      "meta": {
-        "conference": "Western Conference",
-        "conference_rank": 2,
-        "wins": 23.0,
-        "losses": 7.0,
-        "games_behind": 2.5,
-        "playoff_seed": 2.0
-      }
-    },
-    {
-      "rank": 3,
       "id": "2",
       "name": "Boston Celtics",
       "value": 0.7419,
@@ -54,6 +39,21 @@
         "losses": 8.0,
         "games_behind": 0.0,
         "playoff_seed": 1.0
+      }
+    },
+    {
+      "rank": 3,
+      "id": "13",
+      "name": "Los Angeles Lakers",
+      "value": 0.7419,
+      "unit": "ratio",
+      "meta": {
+        "conference": "Western Conference",
+        "conference_rank": 2,
+        "wins": 23.0,
+        "losses": 8.0,
+        "games_behind": 3.0,
+        "playoff_seed": 2.0
       }
     },
     {
@@ -75,14 +75,14 @@
       "rank": 5,
       "id": "16",
       "name": "Minnesota Timberwolves",
-      "value": 0.6774,
+      "value": 0.6562,
       "unit": "ratio",
       "meta": {
         "conference": "Western Conference",
         "conference_rank": 4,
         "wins": 21.0,
-        "losses": 10.0,
-        "games_behind": 5.0,
+        "losses": 11.0,
+        "games_behind": 5.5,
         "playoff_seed": 4.0
       }
     },
@@ -103,8 +103,8 @@
     },
     {
       "rank": 7,
-      "id": "14",
-      "name": "Miami Heat",
+      "id": "20",
+      "name": "Philadelphia 76ers",
       "value": 0.6452,
       "unit": "ratio",
       "meta": {
@@ -118,16 +118,16 @@
     },
     {
       "rank": 8,
-      "id": "20",
-      "name": "Philadelphia 76ers",
-      "value": 0.6333,
+      "id": "14",
+      "name": "Miami Heat",
+      "value": 0.6452,
       "unit": "ratio",
       "meta": {
         "conference": "Eastern Conference",
         "conference_rank": 3,
-        "wins": 19.0,
+        "wins": 20.0,
         "losses": 11.0,
-        "games_behind": 3.5,
+        "games_behind": 3.0,
         "playoff_seed": 3.0
       }
     },
@@ -210,14 +210,14 @@
       "rank": 14,
       "id": "25",
       "name": "Oklahoma City Thunder",
-      "value": 0.5333,
+      "value": 0.5484,
       "unit": "ratio",
       "meta": {
         "conference": "Western Conference",
         "conference_rank": 9,
-        "wins": 16.0,
+        "wins": 17.0,
         "losses": 14.0,
-        "games_behind": 9.5,
+        "games_behind": 9.0,
         "playoff_seed": 9.0
       }
     },
@@ -466,7 +466,7 @@
     {
       "name": "ESPN",
       "url": "https://site.web.api.espn.com/apis/v2/sports/basketball/nba/standings",
-      "fetched_at": "2026-12-26T00:04:42Z",
+      "fetched_at": "2026-12-26T05:58:32Z",
       "http_status": 200
     }
   ]
