@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0.0",
   "slug": "nba-standings",
-  "generated_at": "2026-12-26T05:58:32Z",
-  "as_of": "2026-12-26T05:58:32Z",
+  "generated_at": "2026-12-26T13:13:00Z",
+  "as_of": "2026-12-26T13:13:00Z",
   "period": {
     "label": "2026-27"
   },
@@ -165,14 +165,14 @@
       "rank": 11,
       "id": "7",
       "name": "Denver Nuggets",
-      "value": 0.5714,
+      "value": 0.5862,
       "unit": "ratio",
       "meta": {
         "conference": "Western Conference",
         "conference_rank": 7,
-        "wins": 16.0,
+        "wins": 17.0,
         "losses": 12.0,
-        "games_behind": 8.5,
+        "games_behind": 8.0,
         "playoff_seed": 7.0
       }
     },
@@ -238,8 +238,8 @@
     },
     {
       "rank": 16,
-      "id": "9",
-      "name": "Golden State Warriors",
+      "id": "21",
+      "name": "Phoenix Suns",
       "value": 0.5,
       "unit": "ratio",
       "meta": {
@@ -253,21 +253,6 @@
     },
     {
       "rank": 17,
-      "id": "21",
-      "name": "Phoenix Suns",
-      "value": 0.5,
-      "unit": "ratio",
-      "meta": {
-        "conference": "Western Conference",
-        "conference_rank": 11,
-        "wins": 15.0,
-        "losses": 15.0,
-        "games_behind": 10.5,
-        "playoff_seed": 11.0
-      }
-    },
-    {
-      "rank": 18,
       "id": "18",
       "name": "New York Knicks",
       "value": 0.4839,
@@ -279,6 +264,21 @@
         "losses": 16.0,
         "games_behind": 8.0,
         "playoff_seed": 7.0
+      }
+    },
+    {
+      "rank": 18,
+      "id": "9",
+      "name": "Golden State Warriors",
+      "value": 0.4839,
+      "unit": "ratio",
+      "meta": {
+        "conference": "Western Conference",
+        "conference_rank": 11,
+        "wins": 15.0,
+        "losses": 16.0,
+        "games_behind": 11.0,
+        "playoff_seed": 11.0
       }
     },
     {
@@ -466,7 +466,7 @@
     {
       "name": "ESPN",
       "url": "https://site.web.api.espn.com/apis/v2/sports/basketball/nba/standings",
-      "fetched_at": "2026-12-26T05:58:32Z",
+      "fetched_at": "2026-12-26T13:13:00Z",
       "http_status": 200
     }
   ]
