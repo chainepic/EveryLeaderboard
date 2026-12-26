@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0.0",
   "slug": "soccer-pl-table",
-  "generated_at": "2026-12-26T18:08:45Z",
-  "as_of": "2026-12-26T18:08:45Z",
+  "generated_at": "2026-12-26T21:54:41Z",
+  "as_of": "2026-12-26T21:54:41Z",
   "period": {
     "label": "2026-27 English Premier League"
   },
@@ -63,14 +63,14 @@
       "rank": 4,
       "id": "364",
       "name": "Liverpool",
-      "value": 29.0,
+      "value": 30.0,
       "unit": "pts",
       "meta": {
         "group": "2026-27 English Premier League",
         "wins": 8.0,
         "losses": 3.0,
-        "ties": 5.0,
-        "games_played": 16.0,
+        "ties": 6.0,
+        "games_played": 17.0,
         "goal_diff": 7.0,
         "season": "2026-27 English Premier League"
       }
@@ -125,6 +125,22 @@
     },
     {
       "rank": 8,
+      "id": "306",
+      "name": "Hull City",
+      "value": 25.0,
+      "unit": "pts",
+      "meta": {
+        "group": "2026-27 English Premier League",
+        "wins": 6.0,
+        "losses": 4.0,
+        "ties": 7.0,
+        "games_played": 17.0,
+        "goal_diff": 6.0,
+        "season": "2026-27 English Premier League"
+      }
+    },
+    {
+      "rank": 9,
       "id": "361",
       "name": "Newcastle United",
       "value": 25.0,
@@ -136,22 +152,6 @@
         "ties": 4.0,
         "games_played": 16.0,
         "goal_diff": 4.0,
-        "season": "2026-27 English Premier League"
-      }
-    },
-    {
-      "rank": 9,
-      "id": "306",
-      "name": "Hull City",
-      "value": 24.0,
-      "unit": "pts",
-      "meta": {
-        "group": "2026-27 English Premier League",
-        "wins": 6.0,
-        "losses": 4.0,
-        "ties": 6.0,
-        "games_played": 16.0,
-        "goal_diff": 6.0,
         "season": "2026-27 English Premier League"
       }
     },
@@ -336,7 +336,7 @@
     {
       "name": "ESPN",
       "url": "https://site.web.api.espn.com/apis/v2/sports/soccer/eng.1/standings",
-      "fetched_at": "2026-12-26T18:08:45Z",
+      "fetched_at": "2026-12-26T21:54:41Z",
       "http_status": 200
     }
   ]
