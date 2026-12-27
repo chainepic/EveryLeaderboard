@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0.0",
   "slug": "chess-com-blitz",
-  "generated_at": "2026-12-27T16:15:12Z",
-  "as_of": "2026-12-27T16:15:12Z",
+  "generated_at": "2026-12-27T20:45:51Z",
+  "as_of": "2026-12-27T20:45:51Z",
   "period": {
     "label": "live_blitz"
   },
@@ -559,6 +559,19 @@
     },
     {
       "rank": 43,
+      "id": "Oleksandr_Bortnyk",
+      "name": "Oleksandr Bortnyk",
+      "value": 3214.0,
+      "unit": "rating",
+      "meta": {
+        "username": "Oleksandr_Bortnyk",
+        "title": "GM",
+        "country_url": "https://api.chess.com/pub/country/US",
+        "category": "live_blitz"
+      }
+    },
+    {
+      "rank": 44,
       "id": "frederiksvane",
       "name": "Frederik Svane",
       "value": 3213.0,
@@ -571,7 +584,7 @@
       }
     },
     {
-      "rank": 44,
+      "rank": 45,
       "id": "FairChess_on_YouTube",
       "name": "Dmitry Andreikin",
       "value": 3211.0,
@@ -584,7 +597,7 @@
       }
     },
     {
-      "rank": 45,
+      "rank": 46,
       "id": "lachesisQ",
       "name": "Ian Nepomniachtchi",
       "value": 3209.0,
@@ -597,7 +610,7 @@
       }
     },
     {
-      "rank": 46,
+      "rank": 47,
       "id": "Shield12",
       "name": "Shamsiddin Vokhidov",
       "value": 3208.0,
@@ -610,7 +623,7 @@
       }
     },
     {
-      "rank": 47,
+      "rank": 48,
       "id": "xiaotong2008",
       "name": "Xiao Tong",
       "value": 3207.0,
@@ -623,7 +636,7 @@
       }
     },
     {
-      "rank": 48,
+      "rank": 49,
       "id": "Orange_Ghost",
       "name": "Yoav Milikow",
       "value": 3206.0,
@@ -636,7 +649,7 @@
       }
     },
     {
-      "rank": 49,
+      "rank": 50,
       "id": "rednova1729",
       "name": "Awonder Liang",
       "value": 3205.0,
@@ -647,26 +660,13 @@
         "country_url": "https://api.chess.com/pub/country/US",
         "category": "live_blitz"
       }
-    },
-    {
-      "rank": 50,
-      "id": "jefferyx",
-      "name": "Jeffery Xiong",
-      "value": 3205.0,
-      "unit": "rating",
-      "meta": {
-        "username": "jefferyx",
-        "title": "GM",
-        "country_url": "https://api.chess.com/pub/country/US",
-        "category": "live_blitz"
-      }
     }
   ],
   "source_fetched": [
     {
       "name": "Chess.com",
       "url": "https://api.chess.com/pub/leaderboards",
-      "fetched_at": "2026-12-27T16:15:12Z",
+      "fetched_at": "2026-12-27T20:45:51Z",
       "http_status": 200
     }
   ]
