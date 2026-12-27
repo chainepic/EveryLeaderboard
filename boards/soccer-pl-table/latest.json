@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0.0",
   "slug": "soccer-pl-table",
-  "generated_at": "2026-12-26T21:54:41Z",
-  "as_of": "2026-12-26T21:54:41Z",
+  "generated_at": "2026-12-27T01:33:11Z",
+  "as_of": "2026-12-27T01:33:11Z",
   "period": {
     "label": "2026-27 English Premier League"
   },
@@ -29,6 +29,22 @@
     },
     {
       "rank": 2,
+      "id": "382",
+      "name": "Manchester City",
+      "value": 34.0,
+      "unit": "pts",
+      "meta": {
+        "group": "2026-27 English Premier League",
+        "wins": 10.0,
+        "losses": 3.0,
+        "ties": 4.0,
+        "games_played": 17.0,
+        "goal_diff": 12.0,
+        "season": "2026-27 English Premier League"
+      }
+    },
+    {
+      "rank": 3,
       "id": "331",
       "name": "Brighton & Hove Albion",
       "value": 33.0,
@@ -40,22 +56,6 @@
         "ties": 3.0,
         "games_played": 17.0,
         "goal_diff": 25.0,
-        "season": "2026-27 English Premier League"
-      }
-    },
-    {
-      "rank": 3,
-      "id": "382",
-      "name": "Manchester City",
-      "value": 31.0,
-      "unit": "pts",
-      "meta": {
-        "group": "2026-27 English Premier League",
-        "wins": 9.0,
-        "losses": 3.0,
-        "ties": 4.0,
-        "games_played": 16.0,
-        "goal_diff": 11.0,
         "season": "2026-27 English Premier League"
       }
     },
@@ -148,10 +148,10 @@
       "meta": {
         "group": "2026-27 English Premier League",
         "wins": 7.0,
-        "losses": 5.0,
+        "losses": 6.0,
         "ties": 4.0,
-        "games_played": 16.0,
-        "goal_diff": 4.0,
+        "games_played": 17.0,
+        "goal_diff": 3.0,
         "season": "2026-27 English Premier League"
       }
     },
@@ -336,7 +336,7 @@
     {
       "name": "ESPN",
       "url": "https://site.web.api.espn.com/apis/v2/sports/soccer/eng.1/standings",
-      "fetched_at": "2026-12-26T21:54:41Z",
+      "fetched_at": "2026-12-27T01:33:11Z",
       "http_status": 200
     }
   ]

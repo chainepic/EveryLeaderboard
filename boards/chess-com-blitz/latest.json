@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0.0",
   "slug": "chess-com-blitz",
-  "generated_at": "2026-12-26T21:54:38Z",
-  "as_of": "2026-12-26T21:54:38Z",
+  "generated_at": "2026-12-27T01:33:08Z",
+  "as_of": "2026-12-27T01:33:08Z",
   "period": {
     "label": "live_blitz"
   },
@@ -15,7 +15,7 @@
       "rank": 1,
       "id": "Hikaru",
       "name": "Hikaru Nakamura",
-      "value": 3440.0,
+      "value": 3425.0,
       "unit": "rating",
       "meta": {
         "username": "Hikaru",
@@ -403,32 +403,6 @@
     },
     {
       "rank": 31,
-      "id": "spicycaterpillar",
-      "name": "Ray Robson",
-      "value": 3235.0,
-      "unit": "rating",
-      "meta": {
-        "username": "spicycaterpillar",
-        "title": "GM",
-        "country_url": "https://api.chess.com/pub/country/US",
-        "category": "live_blitz"
-      }
-    },
-    {
-      "rank": 32,
-      "id": "PursuitOfHappyness2",
-      "name": "Abhimanyu Mishra",
-      "value": 3233.0,
-      "unit": "rating",
-      "meta": {
-        "username": "PursuitOfHappyness2",
-        "title": "GM",
-        "country_url": "https://api.chess.com/pub/country/US",
-        "category": "live_blitz"
-      }
-    },
-    {
-      "rank": 33,
       "id": "legendisback1",
       "name": "Yagiz Kaan Erdogmus",
       "value": 3231.0,
@@ -441,7 +415,7 @@
       }
     },
     {
-      "rank": 34,
+      "rank": 32,
       "id": "Parakon1",
       "name": "Kazybek Nogerbek",
       "value": 3230.0,
@@ -454,7 +428,7 @@
       }
     },
     {
-      "rank": 35,
+      "rank": 33,
       "id": "ChessBrah",
       "name": "Chessbrah TV",
       "value": 3230.0,
@@ -467,7 +441,7 @@
       }
     },
     {
-      "rank": 36,
+      "rank": 34,
       "id": "Parhamov",
       "name": "Parham Maghsoodloo",
       "value": 3229.0,
@@ -480,7 +454,7 @@
       }
     },
     {
-      "rank": 37,
+      "rank": 35,
       "id": "BogdanDeac",
       "name": "Bogdan Daniel Deac",
       "value": 3229.0,
@@ -493,7 +467,7 @@
       }
     },
     {
-      "rank": 38,
+      "rank": 36,
       "id": "BillieKimbah",
       "name": "Maxim Matlakov",
       "value": 3224.0,
@@ -506,7 +480,7 @@
       }
     },
     {
-      "rank": 39,
+      "rank": 37,
       "id": "Hakobyan_A",
       "name": "Aram Hakobyan",
       "value": 3223.0,
@@ -515,6 +489,32 @@
         "username": "Hakobyan_A",
         "title": "GM",
         "country_url": "https://api.chess.com/pub/country/AM",
+        "category": "live_blitz"
+      }
+    },
+    {
+      "rank": 38,
+      "id": "spicycaterpillar",
+      "name": "Ray Robson",
+      "value": 3222.0,
+      "unit": "rating",
+      "meta": {
+        "username": "spicycaterpillar",
+        "title": "GM",
+        "country_url": "https://api.chess.com/pub/country/US",
+        "category": "live_blitz"
+      }
+    },
+    {
+      "rank": 39,
+      "id": "PursuitOfHappyness2",
+      "name": "Abhimanyu Mishra",
+      "value": 3222.0,
+      "unit": "rating",
+      "meta": {
+        "username": "PursuitOfHappyness2",
+        "title": "GM",
+        "country_url": "https://api.chess.com/pub/country/US",
         "category": "live_blitz"
       }
     },
@@ -666,7 +666,7 @@
     {
       "name": "Chess.com",
       "url": "https://api.chess.com/pub/leaderboards",
-      "fetched_at": "2026-12-26T21:54:38Z",
+      "fetched_at": "2026-12-27T01:33:08Z",
       "http_status": 200
     }
   ]
