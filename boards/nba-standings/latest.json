@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0.0",
   "slug": "nba-standings",
-  "generated_at": "2026-12-27T20:45:53Z",
-  "as_of": "2026-12-27T20:45:53Z",
+  "generated_at": "2026-12-28T01:12:20Z",
+  "as_of": "2026-12-28T01:12:20Z",
   "period": {
     "label": "2026-27"
   },
@@ -60,14 +60,14 @@
       "rank": 4,
       "id": "10",
       "name": "Houston Rockets",
-      "value": 0.7333,
+      "value": 0.7097,
       "unit": "ratio",
       "meta": {
         "conference": "Western Conference",
         "conference_rank": 3,
         "wins": 22.0,
-        "losses": 8.0,
-        "games_behind": 3.5,
+        "losses": 9.0,
+        "games_behind": 4.0,
         "playoff_seed": 3.0
       }
     },
@@ -193,23 +193,23 @@
     },
     {
       "rank": 13,
-      "id": "22",
-      "name": "Portland Trail Blazers",
-      "value": 0.5484,
+      "id": "25",
+      "name": "Oklahoma City Thunder",
+      "value": 0.5625,
       "unit": "ratio",
       "meta": {
         "conference": "Western Conference",
         "conference_rank": 8,
-        "wins": 17.0,
+        "wins": 18.0,
         "losses": 14.0,
-        "games_behind": 9.0,
+        "games_behind": 8.5,
         "playoff_seed": 8.0
       }
     },
     {
       "rank": 14,
-      "id": "25",
-      "name": "Oklahoma City Thunder",
+      "id": "22",
+      "name": "Portland Trail Blazers",
       "value": 0.5484,
       "unit": "ratio",
       "meta": {
@@ -466,7 +466,7 @@
     {
       "name": "ESPN",
       "url": "https://site.web.api.espn.com/apis/v2/sports/basketball/nba/standings",
-      "fetched_at": "2026-12-27T20:45:53Z",
+      "fetched_at": "2026-12-28T01:12:20Z",
       "http_status": 200
     }
   ]

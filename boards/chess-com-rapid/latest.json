@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0.0",
   "slug": "chess-com-rapid",
-  "generated_at": "2026-12-27T20:45:51Z",
-  "as_of": "2026-12-27T20:45:51Z",
+  "generated_at": "2026-12-28T01:12:16Z",
+  "as_of": "2026-12-28T01:12:16Z",
   "period": {
     "label": "live_rapid"
   },
@@ -494,6 +494,19 @@
     },
     {
       "rank": 38,
+      "id": "JohnDanielBryantIII",
+      "name": "John Daniel Bryant",
+      "value": 2692.0,
+      "unit": "rating",
+      "meta": {
+        "username": "JohnDanielBryantIII",
+        "title": "IM",
+        "country_url": "https://api.chess.com/pub/country/US",
+        "category": "live_rapid"
+      }
+    },
+    {
+      "rank": 39,
       "id": "last8pawns",
       "name": "William Summerfield",
       "value": 2691.0,
@@ -501,19 +514,6 @@
       "meta": {
         "username": "last8pawns",
         "title": "NM",
-        "country_url": "https://api.chess.com/pub/country/US",
-        "category": "live_rapid"
-      }
-    },
-    {
-      "rank": 39,
-      "id": "JohnDanielBryantIII",
-      "name": "John Daniel Bryant",
-      "value": 2690.0,
-      "unit": "rating",
-      "meta": {
-        "username": "JohnDanielBryantIII",
-        "title": "IM",
         "country_url": "https://api.chess.com/pub/country/US",
         "category": "live_rapid"
       }
@@ -666,7 +666,7 @@
     {
       "name": "Chess.com",
       "url": "https://api.chess.com/pub/leaderboards",
-      "fetched_at": "2026-12-27T20:45:51Z",
+      "fetched_at": "2026-12-28T01:12:16Z",
       "http_status": 200
     }
   ]

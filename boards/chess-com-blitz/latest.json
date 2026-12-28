@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0.0",
   "slug": "chess-com-blitz",
-  "generated_at": "2026-12-27T20:45:51Z",
-  "as_of": "2026-12-27T20:45:51Z",
+  "generated_at": "2026-12-28T01:12:16Z",
+  "as_of": "2026-12-28T01:12:16Z",
   "period": {
     "label": "live_blitz"
   },
@@ -13,19 +13,6 @@
   "items": [
     {
       "rank": 1,
-      "id": "Hikaru",
-      "name": "Hikaru Nakamura",
-      "value": 3427.0,
-      "unit": "rating",
-      "meta": {
-        "username": "Hikaru",
-        "title": "GM",
-        "country_url": "https://api.chess.com/pub/country/US",
-        "category": "live_blitz"
-      }
-    },
-    {
-      "rank": 2,
       "id": "nihalsarin",
       "name": "Nihal Sarin",
       "value": 3413.0,
@@ -34,6 +21,19 @@
         "username": "nihalsarin",
         "title": "GM",
         "country_url": "https://api.chess.com/pub/country/CL",
+        "category": "live_blitz"
+      }
+    },
+    {
+      "rank": 2,
+      "id": "Hikaru",
+      "name": "Hikaru Nakamura",
+      "value": 3386.0,
+      "unit": "rating",
+      "meta": {
+        "username": "Hikaru",
+        "title": "GM",
+        "country_url": "https://api.chess.com/pub/country/US",
         "category": "live_blitz"
       }
     },
@@ -666,7 +666,7 @@
     {
       "name": "Chess.com",
       "url": "https://api.chess.com/pub/leaderboards",
-      "fetched_at": "2026-12-27T20:45:51Z",
+      "fetched_at": "2026-12-28T01:12:16Z",
       "http_status": 200
     }
   ]

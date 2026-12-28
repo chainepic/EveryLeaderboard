@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0.0",
   "slug": "soccer-pl-table",
-  "generated_at": "2026-12-27T20:45:54Z",
-  "as_of": "2026-12-27T20:45:54Z",
+  "generated_at": "2026-12-28T01:12:20Z",
+  "as_of": "2026-12-28T01:12:20Z",
   "period": {
     "label": "2026-27 English Premier League"
   },
@@ -15,14 +15,14 @@
       "rank": 1,
       "id": "359",
       "name": "Arsenal",
-      "value": 37.0,
+      "value": 38.0,
       "unit": "pts",
       "meta": {
         "group": "2026-27 English Premier League",
         "wins": 11.0,
         "losses": 1.0,
-        "ties": 4.0,
-        "games_played": 16.0,
+        "ties": 5.0,
+        "games_played": 17.0,
         "goal_diff": 14.0,
         "season": "2026-27 English Premier League"
       }
@@ -301,6 +301,22 @@
     },
     {
       "rank": 19,
+      "id": "384",
+      "name": "Crystal Palace",
+      "value": 13.0,
+      "unit": "pts",
+      "meta": {
+        "group": "2026-27 English Premier League",
+        "wins": 3.0,
+        "losses": 10.0,
+        "ties": 4.0,
+        "games_played": 17.0,
+        "goal_diff": -16.0,
+        "season": "2026-27 English Premier League"
+      }
+    },
+    {
+      "rank": 20,
       "id": "373",
       "name": "Ipswich Town",
       "value": 13.0,
@@ -314,29 +330,13 @@
         "goal_diff": -17.0,
         "season": "2026-27 English Premier League"
       }
-    },
-    {
-      "rank": 20,
-      "id": "384",
-      "name": "Crystal Palace",
-      "value": 12.0,
-      "unit": "pts",
-      "meta": {
-        "group": "2026-27 English Premier League",
-        "wins": 3.0,
-        "losses": 10.0,
-        "ties": 3.0,
-        "games_played": 16.0,
-        "goal_diff": -16.0,
-        "season": "2026-27 English Premier League"
-      }
     }
   ],
   "source_fetched": [
     {
       "name": "ESPN",
       "url": "https://site.web.api.espn.com/apis/v2/sports/soccer/eng.1/standings",
-      "fetched_at": "2026-12-27T20:45:54Z",
+      "fetched_at": "2026-12-28T01:12:20Z",
       "http_status": 200
     }
   ]
