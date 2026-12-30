@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0.0",
   "slug": "chess-com-rapid",
-  "generated_at": "2026-12-30T07:57:20Z",
-  "as_of": "2026-12-30T07:57:20Z",
+  "generated_at": "2026-12-30T16:10:49Z",
+  "as_of": "2026-12-30T16:10:49Z",
   "period": {
     "label": "live_rapid"
   },
@@ -624,19 +624,6 @@
     },
     {
       "rank": 48,
-      "id": "Chenitha201583",
-      "name": "Chenitha Karunasena",
-      "value": 2677.0,
-      "unit": "rating",
-      "meta": {
-        "username": "Chenitha201583",
-        "title": "CM",
-        "country_url": "https://api.chess.com/pub/country/LK",
-        "category": "live_rapid"
-      }
-    },
-    {
-      "rank": 49,
       "id": "jefferyx",
       "name": "Jeffery Xiong",
       "value": 2671.0,
@@ -649,7 +636,7 @@
       }
     },
     {
-      "rank": 50,
+      "rank": 49,
       "id": "nakajo",
       "name": "Mateus Nakajo de Mendonça",
       "value": 2669.0,
@@ -660,13 +647,26 @@
         "country_url": "https://api.chess.com/pub/country/BR",
         "category": "live_rapid"
       }
+    },
+    {
+      "rank": 50,
+      "id": "SpartanKing85",
+      "name": "SpartanKing85",
+      "value": 2668.0,
+      "unit": "rating",
+      "meta": {
+        "username": "SpartanKing85",
+        "title": null,
+        "country_url": "https://api.chess.com/pub/country/US",
+        "category": "live_rapid"
+      }
     }
   ],
   "source_fetched": [
     {
       "name": "Chess.com",
       "url": "https://api.chess.com/pub/leaderboards",
-      "fetched_at": "2026-12-30T07:57:20Z",
+      "fetched_at": "2026-12-30T16:10:49Z",
       "http_status": 200
     }
   ]
