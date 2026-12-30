@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0.0",
   "slug": "chess-com-blitz",
-  "generated_at": "2026-12-30T16:10:49Z",
-  "as_of": "2026-12-30T16:10:49Z",
+  "generated_at": "2026-12-30T22:09:25Z",
+  "as_of": "2026-12-30T22:09:25Z",
   "period": {
     "label": "live_blitz"
   },
@@ -13,6 +13,19 @@
   "items": [
     {
       "rank": 1,
+      "id": "Hikaru",
+      "name": "Hikaru Nakamura",
+      "value": 3415.0,
+      "unit": "rating",
+      "meta": {
+        "username": "Hikaru",
+        "title": "GM",
+        "country_url": "https://api.chess.com/pub/country/US",
+        "category": "live_blitz"
+      }
+    },
+    {
+      "rank": 2,
       "id": "nihalsarin",
       "name": "Nihal Sarin",
       "value": 3413.0,
@@ -21,19 +34,6 @@
         "username": "nihalsarin",
         "title": "GM",
         "country_url": "https://api.chess.com/pub/country/CL",
-        "category": "live_blitz"
-      }
-    },
-    {
-      "rank": 2,
-      "id": "Hikaru",
-      "name": "Hikaru Nakamura",
-      "value": 3411.0,
-      "unit": "rating",
-      "meta": {
-        "username": "Hikaru",
-        "title": "GM",
-        "country_url": "https://api.chess.com/pub/country/US",
         "category": "live_blitz"
       }
     },
@@ -481,6 +481,19 @@
     },
     {
       "rank": 37,
+      "id": "Parhamov",
+      "name": "Parham Maghsoodloo",
+      "value": 3219.0,
+      "unit": "rating",
+      "meta": {
+        "username": "Parhamov",
+        "title": "GM",
+        "country_url": "https://api.chess.com/pub/country/IR",
+        "category": "live_blitz"
+      }
+    },
+    {
+      "rank": 38,
       "id": "GMWSO",
       "name": "Wesley So",
       "value": 3219.0,
@@ -493,7 +506,7 @@
       }
     },
     {
-      "rank": 38,
+      "rank": 39,
       "id": "Jospem",
       "name": "Jose Martinez",
       "value": 3218.0,
@@ -506,7 +519,7 @@
       }
     },
     {
-      "rank": 39,
+      "rank": 40,
       "id": "Sargsyan_Shant",
       "name": "Shant Sargsyan",
       "value": 3217.0,
@@ -519,7 +532,7 @@
       }
     },
     {
-      "rank": 40,
+      "rank": 41,
       "id": "wonderfultime",
       "name": "Tuan Minh Le",
       "value": 3217.0,
@@ -532,7 +545,7 @@
       }
     },
     {
-      "rank": 41,
+      "rank": 42,
       "id": "rednova1729",
       "name": "Awonder Liang",
       "value": 3216.0,
@@ -545,7 +558,7 @@
       }
     },
     {
-      "rank": 42,
+      "rank": 43,
       "id": "Micki-taryan",
       "name": "Haik Martirosyan",
       "value": 3214.0,
@@ -558,7 +571,7 @@
       }
     },
     {
-      "rank": 43,
+      "rank": 44,
       "id": "TRadjabov",
       "name": "Teimour Radjabov",
       "value": 3212.0,
@@ -571,7 +584,7 @@
       }
     },
     {
-      "rank": 44,
+      "rank": 45,
       "id": "FairChess_on_YouTube",
       "name": "Dmitry Andreikin",
       "value": 3211.0,
@@ -584,7 +597,7 @@
       }
     },
     {
-      "rank": 45,
+      "rank": 46,
       "id": "lachesisQ",
       "name": "Ian Nepomniachtchi",
       "value": 3209.0,
@@ -597,7 +610,7 @@
       }
     },
     {
-      "rank": 46,
+      "rank": 47,
       "id": "Oleksandr_Bortnyk",
       "name": "Oleksandr Bortnyk",
       "value": 3209.0,
@@ -610,7 +623,7 @@
       }
     },
     {
-      "rank": 47,
+      "rank": 48,
       "id": "Shield12",
       "name": "Shamsiddin Vokhidov",
       "value": 3208.0,
@@ -623,7 +636,7 @@
       }
     },
     {
-      "rank": 48,
+      "rank": 49,
       "id": "xiaotong2008",
       "name": "Xiao Tong",
       "value": 3207.0,
@@ -636,7 +649,7 @@
       }
     },
     {
-      "rank": 49,
+      "rank": 50,
       "id": "Dr_Tyger",
       "name": "Haowen Xue",
       "value": 3207.0,
@@ -647,26 +660,13 @@
         "country_url": "https://api.chess.com/pub/country/CN",
         "category": "live_blitz"
       }
-    },
-    {
-      "rank": 50,
-      "id": "Orange_Ghost",
-      "name": "Yoav Milikow",
-      "value": 3206.0,
-      "unit": "rating",
-      "meta": {
-        "username": "Orange_Ghost",
-        "title": "IM",
-        "country_url": "https://api.chess.com/pub/country/IL",
-        "category": "live_blitz"
-      }
     }
   ],
   "source_fetched": [
     {
       "name": "Chess.com",
       "url": "https://api.chess.com/pub/leaderboards",
-      "fetched_at": "2026-12-30T16:10:49Z",
+      "fetched_at": "2026-12-30T22:09:25Z",
       "http_status": 200
     }
   ]
