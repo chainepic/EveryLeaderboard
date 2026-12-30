@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0.0",
   "slug": "chess-com-blitz",
-  "generated_at": "2026-12-30T00:43:06Z",
-  "as_of": "2026-12-30T00:43:06Z",
+  "generated_at": "2026-12-30T07:57:20Z",
+  "as_of": "2026-12-30T07:57:20Z",
   "period": {
     "label": "live_blitz"
   },
@@ -28,7 +28,7 @@
       "rank": 2,
       "id": "Hikaru",
       "name": "Hikaru Nakamura",
-      "value": 3405.0,
+      "value": 3411.0,
       "unit": "rating",
       "meta": {
         "username": "Hikaru",
@@ -351,6 +351,19 @@
     },
     {
       "rank": 27,
+      "id": "spicycaterpillar",
+      "name": "Ray Robson",
+      "value": 3241.0,
+      "unit": "rating",
+      "meta": {
+        "username": "spicycaterpillar",
+        "title": "GM",
+        "country_url": "https://api.chess.com/pub/country/US",
+        "category": "live_blitz"
+      }
+    },
+    {
+      "rank": 28,
       "id": "Artur-too-old",
       "name": "Artur-too-old",
       "value": 3240.0,
@@ -359,19 +372,6 @@
         "username": "Artur-too-old",
         "title": "GM",
         "country_url": "https://api.chess.com/pub/country/BH",
-        "category": "live_blitz"
-      }
-    },
-    {
-      "rank": 28,
-      "id": "spicycaterpillar",
-      "name": "Ray Robson",
-      "value": 3231.0,
-      "unit": "rating",
-      "meta": {
-        "username": "spicycaterpillar",
-        "title": "GM",
-        "country_url": "https://api.chess.com/pub/country/US",
         "category": "live_blitz"
       }
     },
@@ -666,7 +666,7 @@
     {
       "name": "Chess.com",
       "url": "https://api.chess.com/pub/leaderboards",
-      "fetched_at": "2026-12-30T00:43:06Z",
+      "fetched_at": "2026-12-30T07:57:20Z",
       "http_status": 200
     }
   ]
