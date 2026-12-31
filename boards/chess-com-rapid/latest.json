@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0.0",
   "slug": "chess-com-rapid",
-  "generated_at": "2026-12-31T02:46:07Z",
-  "as_of": "2026-12-31T02:46:07Z",
+  "generated_at": "2026-12-31T11:02:53Z",
+  "as_of": "2026-12-31T11:02:53Z",
   "period": {
     "label": "live_rapid"
   },
@@ -507,6 +507,19 @@
     },
     {
       "rank": 39,
+      "id": "ClydeHillKid",
+      "name": "Joseph Levine",
+      "value": 2695.0,
+      "unit": "rating",
+      "meta": {
+        "username": "ClydeHillKid",
+        "title": "IM",
+        "country_url": "https://api.chess.com/pub/country/US",
+        "category": "live_rapid"
+      }
+    },
+    {
+      "rank": 40,
       "id": "Aoitsukibluemoon",
       "name": "Wang Hao",
       "value": 2694.0,
@@ -515,19 +528,6 @@
         "username": "Aoitsukibluemoon",
         "title": "GM",
         "country_url": "https://api.chess.com/pub/country/JP",
-        "category": "live_rapid"
-      }
-    },
-    {
-      "rank": 40,
-      "id": "ClydeHillKid",
-      "name": "Joseph Levine",
-      "value": 2693.0,
-      "unit": "rating",
-      "meta": {
-        "username": "ClydeHillKid",
-        "title": "IM",
-        "country_url": "https://api.chess.com/pub/country/US",
         "category": "live_rapid"
       }
     },
@@ -611,6 +611,19 @@
     },
     {
       "rank": 47,
+      "id": "Saif_Malek04",
+      "name": "Saif Malek",
+      "value": 2675.0,
+      "unit": "rating",
+      "meta": {
+        "username": "Saif_Malek04",
+        "title": "CM",
+        "country_url": "https://api.chess.com/pub/country/JO",
+        "category": "live_rapid"
+      }
+    },
+    {
+      "rank": 48,
       "id": "jefferyx",
       "name": "Jeffery Xiong",
       "value": 2671.0,
@@ -623,7 +636,7 @@
       }
     },
     {
-      "rank": 48,
+      "rank": 49,
       "id": "nakajo",
       "name": "Mateus Nakajo de Mendonça",
       "value": 2669.0,
@@ -636,7 +649,7 @@
       }
     },
     {
-      "rank": 49,
+      "rank": 50,
       "id": "SpartanKing85",
       "name": "SpartanKing85",
       "value": 2668.0,
@@ -647,26 +660,13 @@
         "country_url": "https://api.chess.com/pub/country/US",
         "category": "live_rapid"
       }
-    },
-    {
-      "rank": 50,
-      "id": "MKRasljechess",
-      "name": "I R",
-      "value": 2668.0,
-      "unit": "rating",
-      "meta": {
-        "username": "MKRasljechess",
-        "title": null,
-        "country_url": "https://api.chess.com/pub/country/HR",
-        "category": "live_rapid"
-      }
     }
   ],
   "source_fetched": [
     {
       "name": "Chess.com",
       "url": "https://api.chess.com/pub/leaderboards",
-      "fetched_at": "2026-12-31T02:46:07Z",
+      "fetched_at": "2026-12-31T11:02:53Z",
       "http_status": 200
     }
   ]
