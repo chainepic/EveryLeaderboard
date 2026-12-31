@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0.0",
   "slug": "chess-com-blitz",
-  "generated_at": "2026-12-30T22:09:25Z",
-  "as_of": "2026-12-30T22:09:25Z",
+  "generated_at": "2026-12-31T02:46:07Z",
+  "as_of": "2026-12-31T02:46:07Z",
   "period": {
     "label": "live_blitz"
   },
@@ -260,12 +260,12 @@
     },
     {
       "rank": 20,
-      "id": "Philippians46",
-      "name": "Andy Woodward",
-      "value": 3258.0,
+      "id": "Konavets",
+      "name": "Sam Sevian",
+      "value": 3257.0,
       "unit": "rating",
       "meta": {
-        "username": "Philippians46",
+        "username": "Konavets",
         "title": "GM",
         "country_url": "https://api.chess.com/pub/country/US",
         "category": "live_blitz"
@@ -273,12 +273,12 @@
     },
     {
       "rank": 21,
-      "id": "Konavets",
-      "name": "Sam Sevian",
+      "id": "Philippians46",
+      "name": "Andy Woodward",
       "value": 3257.0,
       "unit": "rating",
       "meta": {
-        "username": "Konavets",
+        "username": "Philippians46",
         "title": "GM",
         "country_url": "https://api.chess.com/pub/country/US",
         "category": "live_blitz"
@@ -377,6 +377,19 @@
     },
     {
       "rank": 29,
+      "id": "Parhamov",
+      "name": "Parham Maghsoodloo",
+      "value": 3238.0,
+      "unit": "rating",
+      "meta": {
+        "username": "Parhamov",
+        "title": "GM",
+        "country_url": "https://api.chess.com/pub/country/IR",
+        "category": "live_blitz"
+      }
+    },
+    {
+      "rank": 30,
       "id": "legendisback1",
       "name": "Yagiz Kaan Erdogmus",
       "value": 3231.0,
@@ -389,7 +402,7 @@
       }
     },
     {
-      "rank": 30,
+      "rank": 31,
       "id": "Parakon1",
       "name": "Kazybek Nogerbek",
       "value": 3230.0,
@@ -402,7 +415,7 @@
       }
     },
     {
-      "rank": 31,
+      "rank": 32,
       "id": "ChessBrah",
       "name": "Chessbrah TV",
       "value": 3230.0,
@@ -415,7 +428,7 @@
       }
     },
     {
-      "rank": 32,
+      "rank": 33,
       "id": "BogdanDeac",
       "name": "Bogdan Daniel Deac",
       "value": 3229.0,
@@ -428,7 +441,7 @@
       }
     },
     {
-      "rank": 33,
+      "rank": 34,
       "id": "Zhigalko_Sergei",
       "name": "Sergei Zhigalko",
       "value": 3225.0,
@@ -441,7 +454,7 @@
       }
     },
     {
-      "rank": 34,
+      "rank": 35,
       "id": "BillieKimbah",
       "name": "Maxim Matlakov",
       "value": 3224.0,
@@ -454,7 +467,7 @@
       }
     },
     {
-      "rank": 35,
+      "rank": 36,
       "id": "Hakobyan_A",
       "name": "Aram Hakobyan",
       "value": 3223.0,
@@ -467,7 +480,7 @@
       }
     },
     {
-      "rank": 36,
+      "rank": 37,
       "id": "PursuitOfHappyness2",
       "name": "Abhimanyu Mishra",
       "value": 3222.0,
@@ -476,19 +489,6 @@
         "username": "PursuitOfHappyness2",
         "title": "GM",
         "country_url": "https://api.chess.com/pub/country/US",
-        "category": "live_blitz"
-      }
-    },
-    {
-      "rank": 37,
-      "id": "Parhamov",
-      "name": "Parham Maghsoodloo",
-      "value": 3219.0,
-      "unit": "rating",
-      "meta": {
-        "username": "Parhamov",
-        "title": "GM",
-        "country_url": "https://api.chess.com/pub/country/IR",
         "category": "live_blitz"
       }
     },
@@ -666,7 +666,7 @@
     {
       "name": "Chess.com",
       "url": "https://api.chess.com/pub/leaderboards",
-      "fetched_at": "2026-12-30T22:09:25Z",
+      "fetched_at": "2026-12-31T02:46:07Z",
       "http_status": 200
     }
   ]

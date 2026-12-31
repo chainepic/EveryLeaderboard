@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0.0",
   "slug": "nba-standings",
-  "generated_at": "2026-12-30T22:09:28Z",
-  "as_of": "2026-12-30T22:09:28Z",
+  "generated_at": "2026-12-31T02:46:09Z",
+  "as_of": "2026-12-31T02:46:09Z",
   "period": {
     "label": "2026-27"
   },
@@ -148,23 +148,23 @@
     },
     {
       "rank": 10,
-      "id": "1",
-      "name": "Atlanta Hawks",
-      "value": 0.5938,
+      "id": "8",
+      "name": "Detroit Pistons",
+      "value": 0.6061,
       "unit": "ratio",
       "meta": {
         "conference": "Eastern Conference",
         "conference_rank": 4,
-        "wins": 19.0,
+        "wins": 20.0,
         "losses": 13.0,
-        "games_behind": 5.0,
+        "games_behind": 4.5,
         "playoff_seed": 4.0
       }
     },
     {
       "rank": 11,
-      "id": "8",
-      "name": "Detroit Pistons",
+      "id": "1",
+      "name": "Atlanta Hawks",
       "value": 0.5938,
       "unit": "ratio",
       "meta": {
@@ -405,14 +405,14 @@
       "rank": 27,
       "id": "3",
       "name": "New Orleans Pelicans",
-      "value": 0.2353,
+      "value": 0.2286,
       "unit": "ratio",
       "meta": {
         "conference": "Western Conference",
         "conference_rank": 13,
         "wins": 8.0,
-        "losses": 26.0,
-        "games_behind": 20.5,
+        "losses": 27.0,
+        "games_behind": 21.0,
         "playoff_seed": 13.0
       }
     },
@@ -466,7 +466,7 @@
     {
       "name": "ESPN",
       "url": "https://site.web.api.espn.com/apis/v2/sports/basketball/nba/standings",
-      "fetched_at": "2026-12-30T22:09:28Z",
+      "fetched_at": "2026-12-31T02:46:09Z",
       "http_status": 200
     }
   ]
