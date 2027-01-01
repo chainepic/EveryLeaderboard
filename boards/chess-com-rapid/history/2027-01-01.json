@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0.0",
   "slug": "chess-com-rapid",
-  "generated_at": "2027-01-01T08:26:30Z",
-  "as_of": "2027-01-01T08:26:30Z",
+  "generated_at": "2027-01-01T17:29:15Z",
+  "as_of": "2027-01-01T17:29:15Z",
   "period": {
     "label": "live_rapid"
   },
@@ -351,19 +351,6 @@
     },
     {
       "rank": 27,
-      "id": "JohnDanielBryantIII",
-      "name": "John Daniel Bryant",
-      "value": 2706.0,
-      "unit": "rating",
-      "meta": {
-        "username": "JohnDanielBryantIII",
-        "title": "IM",
-        "country_url": "https://api.chess.com/pub/country/US",
-        "category": "live_rapid"
-      }
-    },
-    {
-      "rank": 28,
       "id": "Deptraingaochesss",
       "name": "Hà Tiến Quang Nhật",
       "value": 2703.0,
@@ -376,7 +363,7 @@
       }
     },
     {
-      "rank": 29,
+      "rank": 28,
       "id": "1800_strength",
       "name": "Dachey Lin",
       "value": 2702.0,
@@ -389,7 +376,7 @@
       }
     },
     {
-      "rank": 30,
+      "rank": 29,
       "id": "knighthunter2026",
       "name": "Vidip Kona",
       "value": 2702.0,
@@ -397,6 +384,19 @@
       "meta": {
         "username": "knighthunter2026",
         "title": "NM",
+        "country_url": "https://api.chess.com/pub/country/US",
+        "category": "live_rapid"
+      }
+    },
+    {
+      "rank": 30,
+      "id": "JohnDanielBryantIII",
+      "name": "John Daniel Bryant",
+      "value": 2702.0,
+      "unit": "rating",
+      "meta": {
+        "username": "JohnDanielBryantIII",
+        "title": "IM",
         "country_url": "https://api.chess.com/pub/country/US",
         "category": "live_rapid"
       }
@@ -520,6 +520,19 @@
     },
     {
       "rank": 40,
+      "id": "BehaveLang",
+      "name": "Chris Angel Salvador",
+      "value": 2692.0,
+      "unit": "rating",
+      "meta": {
+        "username": "BehaveLang",
+        "title": null,
+        "country_url": "https://api.chess.com/pub/country/PH",
+        "category": "live_rapid"
+      }
+    },
+    {
+      "rank": 41,
       "id": "DrakePizza011",
       "name": "Melvin Ral Lustig",
       "value": 2689.0,
@@ -532,7 +545,7 @@
       }
     },
     {
-      "rank": 41,
+      "rank": 42,
       "id": "grandmastergauri",
       "name": "Gauri Shankar",
       "value": 2689.0,
@@ -545,7 +558,20 @@
       }
     },
     {
-      "rank": 42,
+      "rank": 43,
+      "id": "Swaraj266",
+      "name": "Swaraj Maher",
+      "value": 2688.0,
+      "unit": "rating",
+      "meta": {
+        "username": "Swaraj266",
+        "title": null,
+        "country_url": "https://api.chess.com/pub/country/IN",
+        "category": "live_rapid"
+      }
+    },
+    {
+      "rank": 44,
       "id": "Tchebytchev",
       "name": "Tchebytchev",
       "value": 2687.0,
@@ -558,7 +584,7 @@
       }
     },
     {
-      "rank": 43,
+      "rank": 45,
       "id": "RaunakSadhwani2005",
       "name": "Raunak Sadhwani",
       "value": 2686.0,
@@ -571,7 +597,7 @@
       }
     },
     {
-      "rank": 44,
+      "rank": 46,
       "id": "chessdude",
       "name": "Daniel Sadzikowski",
       "value": 2686.0,
@@ -584,20 +610,7 @@
       }
     },
     {
-      "rank": 45,
-      "id": "BehaveLang",
-      "name": "Chris Angel Salvador",
-      "value": 2685.0,
-      "unit": "rating",
-      "meta": {
-        "username": "BehaveLang",
-        "title": null,
-        "country_url": "https://api.chess.com/pub/country/PH",
-        "category": "live_rapid"
-      }
-    },
-    {
-      "rank": 46,
+      "rank": 47,
       "id": "Adept",
       "name": "Vladyslav Khil",
       "value": 2681.0,
@@ -610,7 +623,7 @@
       }
     },
     {
-      "rank": 47,
+      "rank": 48,
       "id": "Saif_Malek04",
       "name": "Saif Malek",
       "value": 2677.0,
@@ -619,19 +632,6 @@
         "username": "Saif_Malek04",
         "title": "CM",
         "country_url": "https://api.chess.com/pub/country/JO",
-        "category": "live_rapid"
-      }
-    },
-    {
-      "rank": 48,
-      "id": "Swaraj266",
-      "name": "Swaraj Maher",
-      "value": 2673.0,
-      "unit": "rating",
-      "meta": {
-        "username": "Swaraj266",
-        "title": null,
-        "country_url": "https://api.chess.com/pub/country/IN",
         "category": "live_rapid"
       }
     },
@@ -666,7 +666,7 @@
     {
       "name": "Chess.com",
       "url": "https://api.chess.com/pub/leaderboards",
-      "fetched_at": "2027-01-01T08:26:30Z",
+      "fetched_at": "2027-01-01T17:29:15Z",
       "http_status": 200
     }
   ]
