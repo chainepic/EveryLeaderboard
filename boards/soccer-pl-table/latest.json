@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0.0",
   "slug": "soccer-pl-table",
-  "generated_at": "2027-01-01T17:29:17Z",
-  "as_of": "2027-01-01T17:29:17Z",
+  "generated_at": "2027-01-01T23:43:42Z",
+  "as_of": "2027-01-01T23:43:42Z",
   "period": {
     "label": "2026-27 English Premier League"
   },
@@ -61,6 +61,22 @@
     },
     {
       "rank": 4,
+      "id": "357",
+      "name": "Leeds United",
+      "value": 33.0,
+      "unit": "pts",
+      "meta": {
+        "group": "2026-27 English Premier League",
+        "wins": 9.0,
+        "losses": 4.0,
+        "ties": 6.0,
+        "games_played": 19.0,
+        "goal_diff": 15.0,
+        "season": "2026-27 English Premier League"
+      }
+    },
+    {
+      "rank": 5,
       "id": "364",
       "name": "Liverpool",
       "value": 33.0,
@@ -72,22 +88,6 @@
         "ties": 6.0,
         "games_played": 18.0,
         "goal_diff": 10.0,
-        "season": "2026-27 English Premier League"
-      }
-    },
-    {
-      "rank": 5,
-      "id": "357",
-      "name": "Leeds United",
-      "value": 30.0,
-      "unit": "pts",
-      "meta": {
-        "group": "2026-27 English Premier League",
-        "wins": 8.0,
-        "losses": 4.0,
-        "ties": 6.0,
-        "games_played": 18.0,
-        "goal_diff": 13.0,
         "season": "2026-27 English Premier League"
       }
     },
@@ -228,10 +228,10 @@
       "meta": {
         "group": "2026-27 English Premier League",
         "wins": 4.0,
-        "losses": 7.0,
+        "losses": 8.0,
         "ties": 7.0,
-        "games_played": 18.0,
-        "goal_diff": -7.0,
+        "games_played": 19.0,
+        "goal_diff": -9.0,
         "season": "2026-27 English Premier League"
       }
     },
@@ -336,7 +336,7 @@
     {
       "name": "ESPN",
       "url": "https://site.web.api.espn.com/apis/v2/sports/soccer/eng.1/standings",
-      "fetched_at": "2027-01-01T17:29:17Z",
+      "fetched_at": "2027-01-01T23:43:42Z",
       "http_status": 200
     }
   ]

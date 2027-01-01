@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0.0",
   "slug": "chess-com-blitz",
-  "generated_at": "2027-01-01T17:29:15Z",
-  "as_of": "2027-01-01T17:29:15Z",
+  "generated_at": "2027-01-01T23:43:39Z",
+  "as_of": "2027-01-01T23:43:39Z",
   "period": {
     "label": "live_blitz"
   },
@@ -15,7 +15,7 @@
       "rank": 1,
       "id": "Hikaru",
       "name": "Hikaru Nakamura",
-      "value": 3425.0,
+      "value": 3434.0,
       "unit": "rating",
       "meta": {
         "username": "Hikaru",
@@ -78,6 +78,19 @@
     },
     {
       "rank": 6,
+      "id": "gurelediz",
+      "name": "Ediz Gürel",
+      "value": 3302.0,
+      "unit": "rating",
+      "meta": {
+        "username": "gurelediz",
+        "title": "GM",
+        "country_url": "https://api.chess.com/pub/country/TR",
+        "category": "live_blitz"
+      }
+    },
+    {
+      "rank": 7,
       "id": "GMBrewChess",
       "name": "Brewington Hardaway",
       "value": 3300.0,
@@ -90,7 +103,7 @@
       }
     },
     {
-      "rank": 7,
+      "rank": 8,
       "id": "GHANDEEVAM2003",
       "name": "Arjun Erigaisi",
       "value": 3298.0,
@@ -103,7 +116,7 @@
       }
     },
     {
-      "rank": 8,
+      "rank": 9,
       "id": "vi_pranav",
       "name": "Pranav V",
       "value": 3295.0,
@@ -112,19 +125,6 @@
         "username": "vi_pranav",
         "title": "GM",
         "country_url": "https://api.chess.com/pub/country/IN",
-        "category": "live_blitz"
-      }
-    },
-    {
-      "rank": 9,
-      "id": "gurelediz",
-      "name": "Ediz Gürel",
-      "value": 3294.0,
-      "unit": "rating",
-      "meta": {
-        "username": "gurelediz",
-        "title": "GM",
-        "country_url": "https://api.chess.com/pub/country/TR",
         "category": "live_blitz"
       }
     },
@@ -234,6 +234,19 @@
     },
     {
       "rank": 18,
+      "id": "Konavets",
+      "name": "Sam Sevian",
+      "value": 3269.0,
+      "unit": "rating",
+      "meta": {
+        "username": "Konavets",
+        "title": "GM",
+        "country_url": "https://api.chess.com/pub/country/US",
+        "category": "live_blitz"
+      }
+    },
+    {
+      "rank": 19,
       "id": "FabianoCaruana",
       "name": "Fabiano Caruana",
       "value": 3263.0,
@@ -246,7 +259,7 @@
       }
     },
     {
-      "rank": 19,
+      "rank": 20,
       "id": "Sina-Movahed",
       "name": "Sina Movahed",
       "value": 3262.0,
@@ -255,19 +268,6 @@
         "username": "Sina-Movahed",
         "title": "GM",
         "country_url": "https://api.chess.com/pub/country/IR",
-        "category": "live_blitz"
-      }
-    },
-    {
-      "rank": 20,
-      "id": "Konavets",
-      "name": "Sam Sevian",
-      "value": 3257.0,
-      "unit": "rating",
-      "meta": {
-        "username": "Konavets",
-        "title": "GM",
-        "country_url": "https://api.chess.com/pub/country/US",
         "category": "live_blitz"
       }
     },
@@ -561,7 +561,7 @@
       "rank": 43,
       "id": "dropstoneDP",
       "name": "David Paravyan",
-      "value": 3211.0,
+      "value": 3212.0,
       "unit": "rating",
       "meta": {
         "username": "dropstoneDP",
@@ -666,7 +666,7 @@
     {
       "name": "Chess.com",
       "url": "https://api.chess.com/pub/leaderboards",
-      "fetched_at": "2027-01-01T17:29:15Z",
+      "fetched_at": "2027-01-01T23:43:39Z",
       "http_status": 200
     }
   ]

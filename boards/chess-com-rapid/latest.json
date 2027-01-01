@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0.0",
   "slug": "chess-com-rapid",
-  "generated_at": "2027-01-01T17:29:15Z",
-  "as_of": "2027-01-01T17:29:15Z",
+  "generated_at": "2027-01-01T23:43:39Z",
+  "as_of": "2027-01-01T23:43:39Z",
   "period": {
     "label": "live_rapid"
   },
@@ -637,6 +637,19 @@
     },
     {
       "rank": 49,
+      "id": "Soloctavian",
+      "name": "Stein Aarland",
+      "value": 2674.0,
+      "unit": "rating",
+      "meta": {
+        "username": "Soloctavian",
+        "title": "FM",
+        "country_url": "https://api.chess.com/pub/country/NO",
+        "category": "live_rapid"
+      }
+    },
+    {
+      "rank": 50,
       "id": "jefferyx",
       "name": "Jeffery Xiong",
       "value": 2671.0,
@@ -647,26 +660,13 @@
         "country_url": "https://api.chess.com/pub/country/US",
         "category": "live_rapid"
       }
-    },
-    {
-      "rank": 50,
-      "id": "nakajo",
-      "name": "Mateus Nakajo de Mendonça",
-      "value": 2669.0,
-      "unit": "rating",
-      "meta": {
-        "username": "nakajo",
-        "title": "FM",
-        "country_url": "https://api.chess.com/pub/country/BR",
-        "category": "live_rapid"
-      }
     }
   ],
   "source_fetched": [
     {
       "name": "Chess.com",
       "url": "https://api.chess.com/pub/leaderboards",
-      "fetched_at": "2027-01-01T17:29:15Z",
+      "fetched_at": "2027-01-01T23:43:39Z",
       "http_status": 200
     }
   ]
