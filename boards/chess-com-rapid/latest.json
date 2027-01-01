@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0.0",
   "slug": "chess-com-rapid",
-  "generated_at": "2027-01-01T00:42:03Z",
-  "as_of": "2027-01-01T00:42:03Z",
+  "generated_at": "2027-01-01T08:26:30Z",
+  "as_of": "2027-01-01T08:26:30Z",
   "period": {
     "label": "live_rapid"
   },
@@ -351,6 +351,19 @@
     },
     {
       "rank": 27,
+      "id": "JohnDanielBryantIII",
+      "name": "John Daniel Bryant",
+      "value": 2706.0,
+      "unit": "rating",
+      "meta": {
+        "username": "JohnDanielBryantIII",
+        "title": "IM",
+        "country_url": "https://api.chess.com/pub/country/US",
+        "category": "live_rapid"
+      }
+    },
+    {
+      "rank": 28,
       "id": "Deptraingaochesss",
       "name": "Hà Tiến Quang Nhật",
       "value": 2703.0,
@@ -363,7 +376,7 @@
       }
     },
     {
-      "rank": 28,
+      "rank": 29,
       "id": "1800_strength",
       "name": "Dachey Lin",
       "value": 2702.0,
@@ -376,7 +389,7 @@
       }
     },
     {
-      "rank": 29,
+      "rank": 30,
       "id": "knighthunter2026",
       "name": "Vidip Kona",
       "value": 2702.0,
@@ -389,7 +402,7 @@
       }
     },
     {
-      "rank": 30,
+      "rank": 31,
       "id": "WIDBIFS",
       "name": "Erik Obgolts",
       "value": 2701.0,
@@ -402,7 +415,7 @@
       }
     },
     {
-      "rank": 31,
+      "rank": 32,
       "id": "KNVB",
       "name": "Aman Hambleton",
       "value": 2701.0,
@@ -411,19 +424,6 @@
         "username": "KNVB",
         "title": "GM",
         "country_url": "https://api.chess.com/pub/country/CA",
-        "category": "live_rapid"
-      }
-    },
-    {
-      "rank": 32,
-      "id": "JohnDanielBryantIII",
-      "name": "John Daniel Bryant",
-      "value": 2701.0,
-      "unit": "rating",
-      "meta": {
-        "username": "JohnDanielBryantIII",
-        "title": "IM",
-        "country_url": "https://api.chess.com/pub/country/US",
         "category": "live_rapid"
       }
     },
@@ -585,6 +585,19 @@
     },
     {
       "rank": 45,
+      "id": "BehaveLang",
+      "name": "Chris Angel Salvador",
+      "value": 2685.0,
+      "unit": "rating",
+      "meta": {
+        "username": "BehaveLang",
+        "title": null,
+        "country_url": "https://api.chess.com/pub/country/PH",
+        "category": "live_rapid"
+      }
+    },
+    {
+      "rank": 46,
       "id": "Adept",
       "name": "Vladyslav Khil",
       "value": 2681.0,
@@ -597,7 +610,7 @@
       }
     },
     {
-      "rank": 46,
+      "rank": 47,
       "id": "Saif_Malek04",
       "name": "Saif Malek",
       "value": 2677.0,
@@ -610,20 +623,20 @@
       }
     },
     {
-      "rank": 47,
-      "id": "BehaveLang",
-      "name": "Chris Angel Salvador",
-      "value": 2675.0,
+      "rank": 48,
+      "id": "Swaraj266",
+      "name": "Swaraj Maher",
+      "value": 2673.0,
       "unit": "rating",
       "meta": {
-        "username": "BehaveLang",
+        "username": "Swaraj266",
         "title": null,
-        "country_url": "https://api.chess.com/pub/country/PH",
+        "country_url": "https://api.chess.com/pub/country/IN",
         "category": "live_rapid"
       }
     },
     {
-      "rank": 48,
+      "rank": 49,
       "id": "jefferyx",
       "name": "Jeffery Xiong",
       "value": 2671.0,
@@ -636,7 +649,7 @@
       }
     },
     {
-      "rank": 49,
+      "rank": 50,
       "id": "nakajo",
       "name": "Mateus Nakajo de Mendonça",
       "value": 2669.0,
@@ -647,26 +660,13 @@
         "country_url": "https://api.chess.com/pub/country/BR",
         "category": "live_rapid"
       }
-    },
-    {
-      "rank": 50,
-      "id": "SpartanKing85",
-      "name": "SpartanKing85",
-      "value": 2668.0,
-      "unit": "rating",
-      "meta": {
-        "username": "SpartanKing85",
-        "title": null,
-        "country_url": "https://api.chess.com/pub/country/US",
-        "category": "live_rapid"
-      }
     }
   ],
   "source_fetched": [
     {
       "name": "Chess.com",
       "url": "https://api.chess.com/pub/leaderboards",
-      "fetched_at": "2027-01-01T00:42:03Z",
+      "fetched_at": "2027-01-01T08:26:30Z",
       "http_status": 200
     }
   ]

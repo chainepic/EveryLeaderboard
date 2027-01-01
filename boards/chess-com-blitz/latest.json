@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0.0",
   "slug": "chess-com-blitz",
-  "generated_at": "2027-01-01T00:42:02Z",
-  "as_of": "2027-01-01T00:42:02Z",
+  "generated_at": "2027-01-01T08:26:30Z",
+  "as_of": "2027-01-01T08:26:30Z",
   "period": {
     "label": "live_blitz"
   },
@@ -13,6 +13,19 @@
   "items": [
     {
       "rank": 1,
+      "id": "Hikaru",
+      "name": "Hikaru Nakamura",
+      "value": 3425.0,
+      "unit": "rating",
+      "meta": {
+        "username": "Hikaru",
+        "title": "GM",
+        "country_url": "https://api.chess.com/pub/country/US",
+        "category": "live_blitz"
+      }
+    },
+    {
+      "rank": 2,
       "id": "nihalsarin",
       "name": "Nihal Sarin",
       "value": 3413.0,
@@ -21,19 +34,6 @@
         "username": "nihalsarin",
         "title": "GM",
         "country_url": "https://api.chess.com/pub/country/CL",
-        "category": "live_blitz"
-      }
-    },
-    {
-      "rank": 2,
-      "id": "Hikaru",
-      "name": "Hikaru Nakamura",
-      "value": 3397.0,
-      "unit": "rating",
-      "meta": {
-        "username": "Hikaru",
-        "title": "GM",
-        "country_url": "https://api.chess.com/pub/country/US",
         "category": "live_blitz"
       }
     },
@@ -236,7 +236,7 @@
       "rank": 18,
       "id": "FabianoCaruana",
       "name": "Fabiano Caruana",
-      "value": 3270.0,
+      "value": 3263.0,
       "unit": "rating",
       "meta": {
         "username": "FabianoCaruana",
@@ -416,19 +416,6 @@
     },
     {
       "rank": 32,
-      "id": "Parhamov",
-      "name": "Parham Maghsoodloo",
-      "value": 3225.0,
-      "unit": "rating",
-      "meta": {
-        "username": "Parhamov",
-        "title": "GM",
-        "country_url": "https://api.chess.com/pub/country/IR",
-        "category": "live_blitz"
-      }
-    },
-    {
-      "rank": 33,
       "id": "BillieKimbah",
       "name": "Maxim Matlakov",
       "value": 3224.0,
@@ -441,7 +428,7 @@
       }
     },
     {
-      "rank": 34,
+      "rank": 33,
       "id": "Hakobyan_A",
       "name": "Aram Hakobyan",
       "value": 3223.0,
@@ -454,7 +441,7 @@
       }
     },
     {
-      "rank": 35,
+      "rank": 34,
       "id": "PursuitOfHappyness2",
       "name": "Abhimanyu Mishra",
       "value": 3222.0,
@@ -463,6 +450,19 @@
         "username": "PursuitOfHappyness2",
         "title": "GM",
         "country_url": "https://api.chess.com/pub/country/US",
+        "category": "live_blitz"
+      }
+    },
+    {
+      "rank": 35,
+      "id": "Parhamov",
+      "name": "Parham Maghsoodloo",
+      "value": 3222.0,
+      "unit": "rating",
+      "meta": {
+        "username": "Parhamov",
+        "title": "GM",
+        "country_url": "https://api.chess.com/pub/country/IR",
         "category": "live_blitz"
       }
     },
@@ -481,19 +481,6 @@
     },
     {
       "rank": 37,
-      "id": "Zhigalko_Sergei",
-      "name": "Sergei Zhigalko",
-      "value": 3222.0,
-      "unit": "rating",
-      "meta": {
-        "username": "Zhigalko_Sergei",
-        "title": "GM",
-        "country_url": "https://api.chess.com/pub/country/XX",
-        "category": "live_blitz"
-      }
-    },
-    {
-      "rank": 38,
       "id": "GMWSO",
       "name": "Wesley So",
       "value": 3219.0,
@@ -506,7 +493,7 @@
       }
     },
     {
-      "rank": 39,
+      "rank": 38,
       "id": "legendisback1",
       "name": "Yagiz Kaan Erdogmus",
       "value": 3219.0,
@@ -515,6 +502,19 @@
         "username": "legendisback1",
         "title": "GM",
         "country_url": "https://api.chess.com/pub/country/TR",
+        "category": "live_blitz"
+      }
+    },
+    {
+      "rank": 39,
+      "id": "MITerryble",
+      "name": "Renato Terry",
+      "value": 3218.0,
+      "unit": "rating",
+      "meta": {
+        "username": "MITerryble",
+        "title": "IM",
+        "country_url": "https://api.chess.com/pub/country/PE",
         "category": "live_blitz"
       }
     },
@@ -666,7 +666,7 @@
     {
       "name": "Chess.com",
       "url": "https://api.chess.com/pub/leaderboards",
-      "fetched_at": "2027-01-01T00:42:02Z",
+      "fetched_at": "2027-01-01T08:26:30Z",
       "http_status": 200
     }
   ]
