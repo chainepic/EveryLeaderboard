@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0.0",
   "slug": "nba-standings",
-  "generated_at": "2027-01-01T23:43:42Z",
-  "as_of": "2027-01-01T23:43:42Z",
+  "generated_at": "2027-01-02T06:29:19Z",
+  "as_of": "2027-01-02T06:29:19Z",
   "period": {
     "label": "2026-27"
   },
@@ -15,12 +15,12 @@
       "rank": 1,
       "id": "24",
       "name": "San Antonio Spurs",
-      "value": 0.8333,
+      "value": 0.8378,
       "unit": "ratio",
       "meta": {
         "conference": "Western Conference",
         "conference_rank": 1,
-        "wins": 30.0,
+        "wins": 31.0,
         "losses": 6.0,
         "games_behind": 0.0,
         "playoff_seed": 1.0
@@ -28,6 +28,21 @@
     },
     {
       "rank": 2,
+      "id": "2",
+      "name": "Boston Celtics",
+      "value": 0.7647,
+      "unit": "ratio",
+      "meta": {
+        "conference": "Eastern Conference",
+        "conference_rank": 1,
+        "wins": 26.0,
+        "losses": 8.0,
+        "games_behind": 0.0,
+        "playoff_seed": 1.0
+      }
+    },
+    {
+      "rank": 3,
       "id": "13",
       "name": "Los Angeles Lakers",
       "value": 0.7647,
@@ -37,66 +52,51 @@
         "conference_rank": 2,
         "wins": 26.0,
         "losses": 8.0,
-        "games_behind": 3.0,
+        "games_behind": 3.5,
         "playoff_seed": 2.0
       }
     },
     {
-      "rank": 3,
-      "id": "2",
-      "name": "Boston Celtics",
-      "value": 0.7576,
-      "unit": "ratio",
-      "meta": {
-        "conference": "Eastern Conference",
-        "conference_rank": 1,
-        "wins": 25.0,
-        "losses": 8.0,
-        "games_behind": 0.0,
-        "playoff_seed": 1.0
-      }
-    },
-    {
       "rank": 4,
-      "id": "10",
-      "name": "Houston Rockets",
-      "value": 0.6667,
-      "unit": "ratio",
-      "meta": {
-        "conference": "Western Conference",
-        "conference_rank": 3,
-        "wins": 22.0,
-        "losses": 11.0,
-        "games_behind": 6.5,
-        "playoff_seed": 3.0
-      }
-    },
-    {
-      "rank": 5,
       "id": "20",
       "name": "Philadelphia 76ers",
-      "value": 0.6471,
+      "value": 0.6571,
       "unit": "ratio",
       "meta": {
         "conference": "Eastern Conference",
         "conference_rank": 2,
-        "wins": 22.0,
+        "wins": 23.0,
         "losses": 12.0,
         "games_behind": 3.5,
         "playoff_seed": 2.0
       }
     },
     {
-      "rank": 6,
+      "rank": 5,
       "id": "6",
       "name": "Dallas Mavericks",
-      "value": 0.6452,
+      "value": 0.6562,
+      "unit": "ratio",
+      "meta": {
+        "conference": "Western Conference",
+        "conference_rank": 3,
+        "wins": 21.0,
+        "losses": 11.0,
+        "games_behind": 7.5,
+        "playoff_seed": 3.0
+      }
+    },
+    {
+      "rank": 6,
+      "id": "10",
+      "name": "Houston Rockets",
+      "value": 0.6471,
       "unit": "ratio",
       "meta": {
         "conference": "Western Conference",
         "conference_rank": 4,
-        "wins": 20.0,
-        "losses": 11.0,
+        "wins": 22.0,
+        "losses": 12.0,
         "games_behind": 7.5,
         "playoff_seed": 4.0
       }
@@ -112,7 +112,7 @@
         "conference_rank": 5,
         "wins": 22.0,
         "losses": 13.0,
-        "games_behind": 7.5,
+        "games_behind": 8.0,
         "playoff_seed": 5.0
       }
     },
@@ -127,20 +127,20 @@
         "conference_rank": 6,
         "wins": 22.0,
         "losses": 13.0,
-        "games_behind": 7.5,
+        "games_behind": 8.0,
         "playoff_seed": 6.0
       }
     },
     {
       "rank": 9,
-      "id": "1",
-      "name": "Atlanta Hawks",
-      "value": 0.6061,
+      "id": "8",
+      "name": "Detroit Pistons",
+      "value": 0.6176,
       "unit": "ratio",
       "meta": {
         "conference": "Eastern Conference",
         "conference_rank": 3,
-        "wins": 20.0,
+        "wins": 21.0,
         "losses": 13.0,
         "games_behind": 5.0,
         "playoff_seed": 3.0
@@ -148,8 +148,8 @@
     },
     {
       "rank": 10,
-      "id": "8",
-      "name": "Detroit Pistons",
+      "id": "1",
+      "name": "Atlanta Hawks",
       "value": 0.6061,
       "unit": "ratio",
       "meta": {
@@ -157,7 +157,7 @@
         "conference_rank": 4,
         "wins": 20.0,
         "losses": 13.0,
-        "games_behind": 5.0,
+        "games_behind": 5.5,
         "playoff_seed": 4.0
       }
     },
@@ -172,7 +172,7 @@
         "conference_rank": 7,
         "wins": 19.0,
         "losses": 13.0,
-        "games_behind": 9.0,
+        "games_behind": 9.5,
         "playoff_seed": 7.0
       }
     },
@@ -187,7 +187,7 @@
         "conference_rank": 5,
         "wins": 20.0,
         "losses": 14.0,
-        "games_behind": 5.5,
+        "games_behind": 6.0,
         "playoff_seed": 5.0
       }
     },
@@ -202,27 +202,12 @@
         "conference_rank": 8,
         "wins": 20.0,
         "losses": 14.0,
-        "games_behind": 9.0,
+        "games_behind": 9.5,
         "playoff_seed": 8.0
       }
     },
     {
       "rank": 14,
-      "id": "19",
-      "name": "Orlando Magic",
-      "value": 0.5455,
-      "unit": "ratio",
-      "meta": {
-        "conference": "Eastern Conference",
-        "conference_rank": 6,
-        "wins": 18.0,
-        "losses": 15.0,
-        "games_behind": 7.0,
-        "playoff_seed": 6.0
-      }
-    },
-    {
-      "rank": 15,
       "id": "22",
       "name": "Portland Trail Blazers",
       "value": 0.5455,
@@ -232,8 +217,23 @@
         "conference_rank": 9,
         "wins": 18.0,
         "losses": 15.0,
-        "games_behind": 10.5,
+        "games_behind": 11.0,
         "playoff_seed": 9.0
+      }
+    },
+    {
+      "rank": 15,
+      "id": "19",
+      "name": "Orlando Magic",
+      "value": 0.5294,
+      "unit": "ratio",
+      "meta": {
+        "conference": "Eastern Conference",
+        "conference_rank": 6,
+        "wins": 18.0,
+        "losses": 16.0,
+        "games_behind": 8.0,
+        "playoff_seed": 6.0
       }
     },
     {
@@ -247,7 +247,7 @@
         "conference_rank": 10,
         "wins": 18.0,
         "losses": 16.0,
-        "games_behind": 11.0,
+        "games_behind": 11.5,
         "playoff_seed": 10.0
       }
     },
@@ -262,7 +262,7 @@
         "conference_rank": 7,
         "wins": 17.0,
         "losses": 17.0,
-        "games_behind": 8.5,
+        "games_behind": 9.0,
         "playoff_seed": 7.0
       }
     },
@@ -277,7 +277,7 @@
         "conference_rank": 11,
         "wins": 17.0,
         "losses": 17.0,
-        "games_behind": 12.0,
+        "games_behind": 12.5,
         "playoff_seed": 11.0
       }
     },
@@ -292,14 +292,14 @@
         "conference_rank": 8,
         "wins": 16.0,
         "losses": 18.0,
-        "games_behind": 9.5,
+        "games_behind": 10.0,
         "playoff_seed": 8.0
       }
     },
     {
       "rank": 20,
-      "id": "11",
-      "name": "Indiana Pacers",
+      "id": "28",
+      "name": "Toronto Raptors",
       "value": 0.4412,
       "unit": "ratio",
       "meta": {
@@ -307,20 +307,20 @@
         "conference_rank": 9,
         "wins": 15.0,
         "losses": 19.0,
-        "games_behind": 10.5,
+        "games_behind": 11.0,
         "playoff_seed": 9.0
       }
     },
     {
       "rank": 21,
-      "id": "30",
-      "name": "Charlotte Hornets",
-      "value": 0.4242,
+      "id": "11",
+      "name": "Indiana Pacers",
+      "value": 0.4412,
       "unit": "ratio",
       "meta": {
         "conference": "Eastern Conference",
         "conference_rank": 10,
-        "wins": 14.0,
+        "wins": 15.0,
         "losses": 19.0,
         "games_behind": 11.0,
         "playoff_seed": 10.0
@@ -328,8 +328,8 @@
     },
     {
       "rank": 22,
-      "id": "28",
-      "name": "Toronto Raptors",
+      "id": "30",
+      "name": "Charlotte Hornets",
       "value": 0.4242,
       "unit": "ratio",
       "meta": {
@@ -337,7 +337,7 @@
         "conference_rank": 11,
         "wins": 14.0,
         "losses": 19.0,
-        "games_behind": 11.0,
+        "games_behind": 11.5,
         "playoff_seed": 11.0
       }
     },
@@ -352,7 +352,7 @@
         "conference_rank": 12,
         "wins": 13.0,
         "losses": 20.0,
-        "games_behind": 12.0,
+        "games_behind": 12.5,
         "playoff_seed": 12.0
       }
     },
@@ -367,7 +367,7 @@
         "conference_rank": 13,
         "wins": 13.0,
         "losses": 21.0,
-        "games_behind": 12.5,
+        "games_behind": 13.0,
         "playoff_seed": 13.0
       }
     },
@@ -375,14 +375,14 @@
       "rank": 25,
       "id": "27",
       "name": "Washington Wizards",
-      "value": 0.3529,
+      "value": 0.3429,
       "unit": "ratio",
       "meta": {
         "conference": "Eastern Conference",
         "conference_rank": 14,
         "wins": 12.0,
-        "losses": 22.0,
-        "games_behind": 13.5,
+        "losses": 23.0,
+        "games_behind": 14.5,
         "playoff_seed": 14.0
       }
     },
@@ -390,14 +390,14 @@
       "rank": 26,
       "id": "26",
       "name": "Utah Jazz",
-      "value": 0.2647,
+      "value": 0.2571,
       "unit": "ratio",
       "meta": {
         "conference": "Western Conference",
         "conference_rank": 12,
         "wins": 9.0,
-        "losses": 25.0,
-        "games_behind": 20.0,
+        "losses": 26.0,
+        "games_behind": 21.0,
         "playoff_seed": 12.0
       }
     },
@@ -412,7 +412,7 @@
         "conference_rank": 13,
         "wins": 8.0,
         "losses": 28.0,
-        "games_behind": 22.0,
+        "games_behind": 22.5,
         "playoff_seed": 13.0
       }
     },
@@ -420,14 +420,14 @@
       "rank": 28,
       "id": "12",
       "name": "LA Clippers",
-      "value": 0.1818,
+      "value": 0.1765,
       "unit": "ratio",
       "meta": {
         "conference": "Western Conference",
         "conference_rank": 14,
         "wins": 6.0,
-        "losses": 27.0,
-        "games_behind": 22.5,
+        "losses": 28.0,
+        "games_behind": 23.5,
         "playoff_seed": 14.0
       }
     },
@@ -435,14 +435,14 @@
       "rank": 29,
       "id": "15",
       "name": "Milwaukee Bucks",
-      "value": 0.1429,
+      "value": 0.1389,
       "unit": "ratio",
       "meta": {
         "conference": "Eastern Conference",
         "conference_rank": 15,
         "wins": 5.0,
-        "losses": 30.0,
-        "games_behind": 21.0,
+        "losses": 31.0,
+        "games_behind": 22.0,
         "playoff_seed": 15.0
       }
     },
@@ -457,7 +457,7 @@
         "conference_rank": 15,
         "wins": 4.0,
         "losses": 28.0,
-        "games_behind": 24.0,
+        "games_behind": 24.5,
         "playoff_seed": 15.0
       }
     }
@@ -466,7 +466,7 @@
     {
       "name": "ESPN",
       "url": "https://site.web.api.espn.com/apis/v2/sports/basketball/nba/standings",
-      "fetched_at": "2027-01-01T23:43:42Z",
+      "fetched_at": "2027-01-02T06:29:19Z",
       "http_status": 200
     }
   ]

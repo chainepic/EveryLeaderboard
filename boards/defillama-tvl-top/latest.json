@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0.0",
   "slug": "defillama-tvl-top",
-  "generated_at": "2027-01-01T00:42:03Z",
-  "as_of": "2027-01-01T00:42:03Z",
+  "generated_at": "2027-01-02T06:29:17Z",
+  "as_of": "2027-01-02T06:29:17Z",
   "period": {
     "label": "live"
   },
@@ -15,7 +15,7 @@
       "rank": 1,
       "id": "binance-cex",
       "name": "Binance CEX",
-      "value": 99495062958.97768,
+      "value": 96660168448.73557,
       "unit": "USD",
       "meta": {
         "category": "CEX",
@@ -27,7 +27,7 @@
       "rank": 2,
       "id": "okx",
       "name": "OKX",
-      "value": 24653427552.73803,
+      "value": 23981309987.806496,
       "unit": "USD",
       "meta": {
         "category": "CEX",
@@ -39,7 +39,7 @@
       "rank": 3,
       "id": "lido-liquid-staking",
       "name": "Lido Liquid Staking",
-      "value": 15466133229.21284,
+      "value": 14770753391.936764,
       "unit": "USD",
       "meta": {
         "category": "Liquid Staking",
@@ -51,7 +51,7 @@
       "rank": 4,
       "id": "aave-v3",
       "name": "Aave V3",
-      "value": 12911795635.047316,
+      "value": 12194953714.603287,
       "unit": "USD",
       "meta": {
         "category": "Lending",
@@ -63,7 +63,7 @@
       "rank": 5,
       "id": "bybit",
       "name": "Bybit",
-      "value": 12114327116.080673,
+      "value": 11879084937.249805,
       "unit": "USD",
       "meta": {
         "category": "CEX",
@@ -75,7 +75,7 @@
       "rank": 6,
       "id": "robinhood",
       "name": "Robinhood",
-      "value": 10341598527.639654,
+      "value": 9793214423.205412,
       "unit": "USD",
       "meta": {
         "category": "CEX",
@@ -87,7 +87,7 @@
       "rank": 7,
       "id": "bitfinex",
       "name": "Bitfinex",
-      "value": 9958218722.60429,
+      "value": 9503711686.517595,
       "unit": "USD",
       "meta": {
         "category": "CEX",
@@ -99,7 +99,7 @@
       "rank": 8,
       "id": "morpho-blue",
       "name": "Morpho Blue",
-      "value": 8899593996.866411,
+      "value": 8665020121.074562,
       "unit": "USD",
       "meta": {
         "category": "Lending",
@@ -111,7 +111,7 @@
       "rank": 9,
       "id": "ssv-network",
       "name": "SSV Network",
-      "value": 8476167368.940073,
+      "value": 8258951085.834818,
       "unit": "USD",
       "meta": {
         "category": "Staking Pool",
@@ -123,7 +123,7 @@
       "rank": 10,
       "id": "layerzero-v2",
       "name": "LayerZero V2",
-      "value": 6956317354.680519,
+      "value": 6837675463.829646,
       "unit": "USD",
       "meta": {
         "category": "Bridge",
@@ -135,7 +135,7 @@
       "rank": 11,
       "id": "binance-staked-eth",
       "name": "Binance staked ETH",
-      "value": 6215160423.31213,
+      "value": 5927237262.985572,
       "unit": "USD",
       "meta": {
         "category": "Liquid Staking",
@@ -147,7 +147,7 @@
       "rank": 12,
       "id": "wbtc",
       "name": "WBTC",
-      "value": 5790642300.900886,
+      "value": 5527248344.209341,
       "unit": "USD",
       "meta": {
         "category": "Bridge",
@@ -159,7 +159,7 @@
       "rank": 13,
       "id": "hyperliquid-bridge",
       "name": "Hyperliquid Bridge",
-      "value": 5403328216.191045,
+      "value": 5406340258.785349,
       "unit": "USD",
       "meta": {
         "category": "Bridge",
@@ -169,21 +169,9 @@
     },
     {
       "rank": 14,
-      "id": "coinbase-bridge",
-      "name": "Coinbase Bridge",
-      "value": 5220364033.158251,
-      "unit": "USD",
-      "meta": {
-        "category": "Bridge",
-        "chain": "Multi-Chain",
-        "symbol": "-"
-      }
-    },
-    {
-      "rank": 15,
       "id": "ethena-usde",
       "name": "Ethena USDe",
-      "value": 5081546263.658976,
+      "value": 5074007308.536619,
       "unit": "USD",
       "meta": {
         "category": "Basis Trading",
@@ -192,34 +180,22 @@
       }
     },
     {
-      "rank": 16,
-      "id": "gate",
-      "name": "Gate",
-      "value": 4611655960.0201235,
+      "rank": 15,
+      "id": "coinbase-bridge",
+      "name": "Coinbase Bridge",
+      "value": 4967640929.418779,
       "unit": "USD",
       "meta": {
-        "category": "CEX",
-        "chain": "Multi-Chain",
-        "symbol": "GT"
-      }
-    },
-    {
-      "rank": 17,
-      "id": "bitget",
-      "name": "Bitget",
-      "value": 4549760159.831301,
-      "unit": "USD",
-      "meta": {
-        "category": "CEX",
+        "category": "Bridge",
         "chain": "Multi-Chain",
         "symbol": "-"
       }
     },
     {
-      "rank": 18,
+      "rank": 16,
       "id": "sky-lending",
       "name": "Sky Lending",
-      "value": 4319065855.961335,
+      "value": 4532096035.187804,
       "unit": "USD",
       "meta": {
         "category": "CDP",
@@ -228,22 +204,34 @@
       }
     },
     {
-      "rank": 19,
-      "id": "eigencloud",
-      "name": "EigenCloud",
-      "value": 3360953419.2164955,
+      "rank": 17,
+      "id": "gate",
+      "name": "Gate",
+      "value": 4506979836.986647,
       "unit": "USD",
       "meta": {
-        "category": "Restaking",
-        "chain": "Ethereum",
-        "symbol": "EIGEN"
+        "category": "CEX",
+        "chain": "Multi-Chain",
+        "symbol": "GT"
       }
     },
     {
-      "rank": 20,
+      "rank": 18,
+      "id": "bitget",
+      "name": "Bitget",
+      "value": 4440955013.831354,
+      "unit": "USD",
+      "meta": {
+        "category": "CEX",
+        "chain": "Multi-Chain",
+        "symbol": "-"
+      }
+    },
+    {
+      "rank": 19,
       "id": "binance-bitcoin",
       "name": "Binance Bitcoin",
-      "value": 3352846700.7183356,
+      "value": 3188665647.878097,
       "unit": "USD",
       "meta": {
         "category": "Bridge",
@@ -252,10 +240,22 @@
       }
     },
     {
+      "rank": 20,
+      "id": "eigencloud",
+      "name": "EigenCloud",
+      "value": 3169792410.5906105,
+      "unit": "USD",
+      "meta": {
+        "category": "Restaking",
+        "chain": "Ethereum",
+        "symbol": "EIGEN"
+      }
+    },
+    {
       "rank": 21,
       "id": "gemini",
       "name": "Gemini",
-      "value": 3304138329.2419143,
+      "value": 3157578768.5128837,
       "unit": "USD",
       "meta": {
         "category": "CEX",
@@ -267,7 +267,7 @@
       "rank": 22,
       "id": "ether.fi-stake",
       "name": "ether.fi Stake",
-      "value": 3191330509.200052,
+      "value": 3064819731.049217,
       "unit": "USD",
       "meta": {
         "category": "Liquid Staking",
@@ -279,7 +279,7 @@
       "rank": 23,
       "id": "htx",
       "name": "HTX",
-      "value": 3068944240.422899,
+      "value": 3009302476.1844006,
       "unit": "USD",
       "meta": {
         "category": "CEX",
@@ -289,21 +289,9 @@
     },
     {
       "rank": 24,
-      "id": "sparklend",
-      "name": "SparkLend",
-      "value": 3012590868.7779803,
-      "unit": "USD",
-      "meta": {
-        "category": "Lending",
-        "chain": "Multi-Chain",
-        "symbol": "SPK"
-      }
-    },
-    {
-      "rank": 25,
       "id": "bitstamp",
       "name": "Bitstamp",
-      "value": 2920604928.366916,
+      "value": 2970648223.765822,
       "unit": "USD",
       "meta": {
         "category": "CEX",
@@ -312,10 +300,22 @@
       }
     },
     {
+      "rank": 25,
+      "id": "sparklend",
+      "name": "SparkLend",
+      "value": 2958852981.901789,
+      "unit": "USD",
+      "meta": {
+        "category": "Lending",
+        "chain": "Multi-Chain",
+        "symbol": "SPK"
+      }
+    },
+    {
       "rank": 26,
       "id": "mexc",
       "name": "MEXC",
-      "value": 2895293677.2837605,
+      "value": 2843481157.974259,
       "unit": "USD",
       "meta": {
         "category": "CEX",
@@ -327,7 +327,7 @@
       "rank": 27,
       "id": "justlend-strx",
       "name": "JustLend sTRX",
-      "value": 2837900270.2090964,
+      "value": 2801711655.2598553,
       "unit": "USD",
       "meta": {
         "category": "Liquid Staking",
@@ -339,7 +339,7 @@
       "rank": 28,
       "id": "tenet",
       "name": "TENET",
-      "value": 2833957360.7008896,
+      "value": 2770230643.3329186,
       "unit": "USD",
       "meta": {
         "category": "Bridge",
@@ -351,7 +351,7 @@
       "rank": 29,
       "id": "sentora-curator",
       "name": "Sentora Curator",
-      "value": 2711692110.223976,
+      "value": 2695222955.5329924,
       "unit": "USD",
       "meta": {
         "category": "Risk Curators",
@@ -363,7 +363,7 @@
       "rank": 30,
       "id": "justlend-v1",
       "name": "JustLend V1",
-      "value": 2622138820.306152,
+      "value": 2581904963.1754017,
       "unit": "USD",
       "meta": {
         "category": "Lending",
@@ -375,7 +375,7 @@
       "rank": 31,
       "id": "arbitrum-bridge",
       "name": "Arbitrum Bridge",
-      "value": 2541825842.1859355,
+      "value": 2450827787.543967,
       "unit": "USD",
       "meta": {
         "category": "Canonical Bridge",
@@ -387,7 +387,7 @@
       "rank": 32,
       "id": "steakhouse-financial",
       "name": "Steakhouse Financial",
-      "value": 2281037264.746969,
+      "value": 2266874896.525509,
       "unit": "USD",
       "meta": {
         "category": "Risk Curators",
@@ -399,7 +399,7 @@
       "rank": 33,
       "id": "base-bridge",
       "name": "Base Bridge",
-      "value": 2049545759.53298,
+      "value": 1940629911.9675891,
       "unit": "USD",
       "meta": {
         "category": "Canonical Bridge",
@@ -411,7 +411,7 @@
       "rank": 34,
       "id": "polygon-bridge",
       "name": "Polygon Bridge",
-      "value": 1925507775.5884001,
+      "value": 1888999497.922967,
       "unit": "USD",
       "meta": {
         "category": "Canonical Bridge",
@@ -423,7 +423,7 @@
       "rank": 35,
       "id": "kucoin",
       "name": "KuCoin",
-      "value": 1836404961.7220268,
+      "value": 1789903173.525262,
       "unit": "USD",
       "meta": {
         "category": "CEX",
@@ -435,7 +435,7 @@
       "rank": 36,
       "id": "maple",
       "name": "Maple",
-      "value": 1807822737.6929724,
+      "value": 1775730814.6942594,
       "unit": "USD",
       "meta": {
         "category": "Lending",
@@ -447,7 +447,7 @@
       "rank": 37,
       "id": "ccip",
       "name": "CCIP",
-      "value": 1722157630.0111141,
+      "value": 1706042405.5590968,
       "unit": "USD",
       "meta": {
         "category": "Bridge",
@@ -457,9 +457,21 @@
     },
     {
       "rank": 38,
+      "id": "spark-savings",
+      "name": "Spark Savings",
+      "value": 1579825580.7669957,
+      "unit": "USD",
+      "meta": {
+        "category": "Yield",
+        "chain": "Multi-Chain",
+        "symbol": "SPK"
+      }
+    },
+    {
+      "rank": 39,
       "id": "justcryptos",
       "name": "JustCryptos",
-      "value": 1647425976.47,
+      "value": 1574439564.13,
       "unit": "USD",
       "meta": {
         "category": "Bridge",
@@ -468,22 +480,10 @@
       }
     },
     {
-      "rank": 39,
-      "id": "crypto-com",
-      "name": "Crypto-com",
-      "value": 1611013495.7802472,
-      "unit": "USD",
-      "meta": {
-        "category": "CEX",
-        "chain": "Multi-Chain",
-        "symbol": "-"
-      }
-    },
-    {
       "rank": 40,
       "id": "hyperliquid-earn",
       "name": "Hyperliquid Earn",
-      "value": 1591730386.3874817,
+      "value": 1554074729.5987844,
       "unit": "USD",
       "meta": {
         "category": "Lending",
@@ -493,21 +493,21 @@
     },
     {
       "rank": 41,
-      "id": "spark-savings",
-      "name": "Spark Savings",
-      "value": 1558046128.5380788,
+      "id": "crypto-com",
+      "name": "Crypto-com",
+      "value": 1536994108.847398,
       "unit": "USD",
       "meta": {
-        "category": "Yield",
+        "category": "CEX",
         "chain": "Multi-Chain",
-        "symbol": "SPK"
+        "symbol": "-"
       }
     },
     {
       "rank": 42,
       "id": "falcon-finance",
       "name": "Falcon Finance",
-      "value": 1457459985.3270967,
+      "value": 1457811357.029393,
       "unit": "USD",
       "meta": {
         "category": "Basis Trading",
@@ -519,7 +519,7 @@
       "rank": 43,
       "id": "spark-liquidity-layer",
       "name": "Spark Liquidity Layer",
-      "value": 1367557634.314694,
+      "value": 1410659763.0466504,
       "unit": "USD",
       "meta": {
         "category": "Onchain Capital Allocator",
@@ -529,21 +529,21 @@
     },
     {
       "rank": 44,
-      "id": "gauntlet",
-      "name": "Gauntlet",
-      "value": 1365923099.9117079,
+      "id": "grove-finance",
+      "name": "Grove Finance",
+      "value": 1333297629.6825101,
       "unit": "USD",
       "meta": {
-        "category": "Risk Curators",
+        "category": "Onchain Capital Allocator",
         "chain": "Multi-Chain",
-        "symbol": "-"
+        "symbol": "GROVE"
       }
     },
     {
       "rank": 45,
       "id": "veda",
       "name": "Veda",
-      "value": 1361574102.5983396,
+      "value": 1321065434.6172347,
       "unit": "USD",
       "meta": {
         "category": "Onchain Capital Allocator",
@@ -553,21 +553,21 @@
     },
     {
       "rank": 46,
-      "id": "grove-finance",
-      "name": "Grove Finance",
-      "value": 1330126493.3959146,
+      "id": "gauntlet",
+      "name": "Gauntlet",
+      "value": 1314500223.9730837,
       "unit": "USD",
       "meta": {
-        "category": "Onchain Capital Allocator",
+        "category": "Risk Curators",
         "chain": "Multi-Chain",
-        "symbol": "GROVE"
+        "symbol": "-"
       }
     },
     {
       "rank": 47,
       "id": "obol",
       "name": "Obol",
-      "value": 1274092213.8583033,
+      "value": 1253515929.5052211,
       "unit": "USD",
       "meta": {
         "category": "Staking Pool",
@@ -579,7 +579,7 @@
       "rank": 48,
       "id": "uniswap-v3",
       "name": "Uniswap V3",
-      "value": 1141304190.839286,
+      "value": 1106747356.8147254,
       "unit": "USD",
       "meta": {
         "category": "Dexs",
@@ -591,7 +591,7 @@
       "rank": 49,
       "id": "aave-v4",
       "name": "Aave V4",
-      "value": 1066416821.6836699,
+      "value": 1042494701.0387287,
       "unit": "USD",
       "meta": {
         "category": "Lending",
@@ -601,14 +601,14 @@
     },
     {
       "rank": 50,
-      "id": "bitkub",
-      "name": "Bitkub",
-      "value": 1017269954.6553006,
+      "id": "usdd-smart-allocator",
+      "name": "USDD Smart Allocator",
+      "value": 1027111011.8247494,
       "unit": "USD",
       "meta": {
-        "category": "CEX",
+        "category": "Onchain Capital Allocator",
         "chain": "Multi-Chain",
-        "symbol": "KUB"
+        "symbol": "-"
       }
     }
   ],
@@ -616,7 +616,7 @@
     {
       "name": "DeFiLlama",
       "url": "https://api.llama.fi/protocols",
-      "fetched_at": "2027-01-01T00:42:03Z",
+      "fetched_at": "2027-01-02T06:29:17Z",
       "http_status": 200
     }
   ]

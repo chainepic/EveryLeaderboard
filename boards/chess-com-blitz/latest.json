@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0.0",
   "slug": "chess-com-blitz",
-  "generated_at": "2027-01-01T23:43:39Z",
-  "as_of": "2027-01-01T23:43:39Z",
+  "generated_at": "2027-01-02T06:29:17Z",
+  "as_of": "2027-01-02T06:29:17Z",
   "period": {
     "label": "live_blitz"
   },
@@ -351,19 +351,6 @@
     },
     {
       "rank": 27,
-      "id": "mishanick",
-      "name": "Aleksei Sarana",
-      "value": 3243.0,
-      "unit": "rating",
-      "meta": {
-        "username": "mishanick",
-        "title": "GM",
-        "country_url": "https://api.chess.com/pub/country/RS",
-        "category": "live_blitz"
-      }
-    },
-    {
-      "rank": 28,
       "id": "spicycaterpillar",
       "name": "Ray Robson",
       "value": 3241.0,
@@ -376,7 +363,7 @@
       }
     },
     {
-      "rank": 29,
+      "rank": 28,
       "id": "Parakon1",
       "name": "Kazybek Nogerbek",
       "value": 3230.0,
@@ -389,7 +376,7 @@
       }
     },
     {
-      "rank": 30,
+      "rank": 29,
       "id": "ChessBrah",
       "name": "Chessbrah TV",
       "value": 3230.0,
@@ -402,7 +389,7 @@
       }
     },
     {
-      "rank": 31,
+      "rank": 30,
       "id": "BogdanDeac",
       "name": "Bogdan Daniel Deac",
       "value": 3229.0,
@@ -411,6 +398,19 @@
         "username": "BogdanDeac",
         "title": "GM",
         "country_url": "https://api.chess.com/pub/country/RO",
+        "category": "live_blitz"
+      }
+    },
+    {
+      "rank": 31,
+      "id": "mishanick",
+      "name": "Aleksei Sarana",
+      "value": 3226.0,
+      "unit": "rating",
+      "meta": {
+        "username": "mishanick",
+        "title": "GM",
+        "country_url": "https://api.chess.com/pub/country/RS",
         "category": "live_blitz"
       }
     },
@@ -468,6 +468,19 @@
     },
     {
       "rank": 36,
+      "id": "Dr_Tyger",
+      "name": "Haowen Xue",
+      "value": 3221.0,
+      "unit": "rating",
+      "meta": {
+        "username": "Dr_Tyger",
+        "title": "GM",
+        "country_url": "https://api.chess.com/pub/country/CN",
+        "category": "live_blitz"
+      }
+    },
+    {
+      "rank": 37,
       "id": "GMWSO",
       "name": "Wesley So",
       "value": 3219.0,
@@ -480,7 +493,7 @@
       }
     },
     {
-      "rank": 37,
+      "rank": 38,
       "id": "legendisback1",
       "name": "Yagiz Kaan Erdogmus",
       "value": 3219.0,
@@ -493,7 +506,7 @@
       }
     },
     {
-      "rank": 38,
+      "rank": 39,
       "id": "MITerryble",
       "name": "Renato Terry",
       "value": 3218.0,
@@ -506,7 +519,7 @@
       }
     },
     {
-      "rank": 39,
+      "rank": 40,
       "id": "Sargsyan_Shant",
       "name": "Shant Sargsyan",
       "value": 3217.0,
@@ -519,7 +532,7 @@
       }
     },
     {
-      "rank": 40,
+      "rank": 41,
       "id": "rednova1729",
       "name": "Awonder Liang",
       "value": 3216.0,
@@ -532,7 +545,7 @@
       }
     },
     {
-      "rank": 41,
+      "rank": 42,
       "id": "Micki-taryan",
       "name": "Haik Martirosyan",
       "value": 3214.0,
@@ -545,7 +558,7 @@
       }
     },
     {
-      "rank": 42,
+      "rank": 43,
       "id": "Hakobyan_A",
       "name": "Aram Hakobyan",
       "value": 3214.0,
@@ -558,7 +571,7 @@
       }
     },
     {
-      "rank": 43,
+      "rank": 44,
       "id": "dropstoneDP",
       "name": "David Paravyan",
       "value": 3212.0,
@@ -567,19 +580,6 @@
         "username": "dropstoneDP",
         "title": "GM",
         "country_url": "https://api.chess.com/pub/country/RU",
-        "category": "live_blitz"
-      }
-    },
-    {
-      "rank": 44,
-      "id": "Dr_Tyger",
-      "name": "Haowen Xue",
-      "value": 3211.0,
-      "unit": "rating",
-      "meta": {
-        "username": "Dr_Tyger",
-        "title": "GM",
-        "country_url": "https://api.chess.com/pub/country/CN",
         "category": "live_blitz"
       }
     },
@@ -666,7 +666,7 @@
     {
       "name": "Chess.com",
       "url": "https://api.chess.com/pub/leaderboards",
-      "fetched_at": "2027-01-01T23:43:39Z",
+      "fetched_at": "2027-01-02T06:29:17Z",
       "http_status": 200
     }
   ]
