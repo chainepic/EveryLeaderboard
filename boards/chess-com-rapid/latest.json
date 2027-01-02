@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0.0",
   "slug": "chess-com-rapid",
-  "generated_at": "2027-01-02T06:29:17Z",
-  "as_of": "2027-01-02T06:29:17Z",
+  "generated_at": "2027-01-02T14:33:45Z",
+  "as_of": "2027-01-02T14:33:45Z",
   "period": {
     "label": "live_rapid"
   },
@@ -533,6 +533,19 @@
     },
     {
       "rank": 41,
+      "id": "Swaraj266",
+      "name": "Swaraj Maher",
+      "value": 2693.0,
+      "unit": "rating",
+      "meta": {
+        "username": "Swaraj266",
+        "title": null,
+        "country_url": "https://api.chess.com/pub/country/IN",
+        "category": "live_rapid"
+      }
+    },
+    {
+      "rank": 42,
       "id": "DrakePizza011",
       "name": "Melvin Ral Lustig",
       "value": 2689.0,
@@ -545,7 +558,7 @@
       }
     },
     {
-      "rank": 42,
+      "rank": 43,
       "id": "grandmastergauri",
       "name": "Gauri Shankar",
       "value": 2689.0,
@@ -554,19 +567,6 @@
         "username": "grandmastergauri",
         "title": "IM",
         "country_url": "https://api.chess.com/pub/country/US",
-        "category": "live_rapid"
-      }
-    },
-    {
-      "rank": 43,
-      "id": "Swaraj266",
-      "name": "Swaraj Maher",
-      "value": 2688.0,
-      "unit": "rating",
-      "meta": {
-        "username": "Swaraj266",
-        "title": null,
-        "country_url": "https://api.chess.com/pub/country/IN",
         "category": "live_rapid"
       }
     },
@@ -637,14 +637,14 @@
     },
     {
       "rank": 49,
-      "id": "Soloctavian",
-      "name": "Stein Aarland",
-      "value": 2674.0,
+      "id": "bibidypoppity",
+      "name": "bibidypoppity",
+      "value": 2673.0,
       "unit": "rating",
       "meta": {
-        "username": "Soloctavian",
-        "title": "FM",
-        "country_url": "https://api.chess.com/pub/country/NO",
+        "username": "bibidypoppity",
+        "title": null,
+        "country_url": "https://api.chess.com/pub/country/RS",
         "category": "live_rapid"
       }
     },
@@ -666,7 +666,7 @@
     {
       "name": "Chess.com",
       "url": "https://api.chess.com/pub/leaderboards",
-      "fetched_at": "2027-01-02T06:29:17Z",
+      "fetched_at": "2027-01-02T14:33:45Z",
       "http_status": 200
     }
   ]

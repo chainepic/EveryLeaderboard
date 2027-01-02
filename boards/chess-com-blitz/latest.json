@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0.0",
   "slug": "chess-com-blitz",
-  "generated_at": "2027-01-02T06:29:17Z",
-  "as_of": "2027-01-02T06:29:17Z",
+  "generated_at": "2027-01-02T14:33:45Z",
+  "as_of": "2027-01-02T14:33:45Z",
   "period": {
     "label": "live_blitz"
   },
@@ -78,6 +78,19 @@
     },
     {
       "rank": 6,
+      "id": "GMBrewChess",
+      "name": "Brewington Hardaway",
+      "value": 3308.0,
+      "unit": "rating",
+      "meta": {
+        "username": "GMBrewChess",
+        "title": "GM",
+        "country_url": "https://api.chess.com/pub/country/US",
+        "category": "live_blitz"
+      }
+    },
+    {
+      "rank": 7,
       "id": "gurelediz",
       "name": "Ediz Gürel",
       "value": 3302.0,
@@ -86,19 +99,6 @@
         "username": "gurelediz",
         "title": "GM",
         "country_url": "https://api.chess.com/pub/country/TR",
-        "category": "live_blitz"
-      }
-    },
-    {
-      "rank": 7,
-      "id": "GMBrewChess",
-      "name": "Brewington Hardaway",
-      "value": 3300.0,
-      "unit": "rating",
-      "meta": {
-        "username": "GMBrewChess",
-        "title": "GM",
-        "country_url": "https://api.chess.com/pub/country/US",
         "category": "live_blitz"
       }
     },
@@ -666,7 +666,7 @@
     {
       "name": "Chess.com",
       "url": "https://api.chess.com/pub/leaderboards",
-      "fetched_at": "2027-01-02T06:29:17Z",
+      "fetched_at": "2027-01-02T14:33:45Z",
       "http_status": 200
     }
   ]
