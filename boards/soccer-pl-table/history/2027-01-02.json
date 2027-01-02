@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0.0",
   "slug": "soccer-pl-table",
-  "generated_at": "2027-01-02T14:33:47Z",
-  "as_of": "2027-01-02T14:33:47Z",
+  "generated_at": "2027-01-02T20:04:07Z",
+  "as_of": "2027-01-02T20:04:07Z",
   "period": {
     "label": "2026-27 English Premier League"
   },
@@ -15,15 +15,15 @@
       "rank": 1,
       "id": "359",
       "name": "Arsenal",
-      "value": 41.0,
+      "value": 44.0,
       "unit": "pts",
       "meta": {
         "group": "2026-27 English Premier League",
-        "wins": 12.0,
+        "wins": 13.0,
         "losses": 1.0,
         "ties": 5.0,
-        "games_played": 18.0,
-        "goal_diff": 15.0,
+        "games_played": 19.0,
+        "goal_diff": 17.0,
         "season": "2026-27 English Premier League"
       }
     },
@@ -45,6 +45,22 @@
     },
     {
       "rank": 3,
+      "id": "364",
+      "name": "Liverpool",
+      "value": 36.0,
+      "unit": "pts",
+      "meta": {
+        "group": "2026-27 English Premier League",
+        "wins": 10.0,
+        "losses": 3.0,
+        "ties": 6.0,
+        "games_played": 19.0,
+        "goal_diff": 11.0,
+        "season": "2026-27 English Premier League"
+      }
+    },
+    {
+      "rank": 4,
       "id": "382",
       "name": "Manchester City",
       "value": 35.0,
@@ -60,7 +76,7 @@
       }
     },
     {
-      "rank": 4,
+      "rank": 5,
       "id": "357",
       "name": "Leeds United",
       "value": 33.0,
@@ -76,33 +92,17 @@
       }
     },
     {
-      "rank": 5,
-      "id": "364",
-      "name": "Liverpool",
-      "value": 33.0,
-      "unit": "pts",
-      "meta": {
-        "group": "2026-27 English Premier League",
-        "wins": 9.0,
-        "losses": 3.0,
-        "ties": 6.0,
-        "games_played": 18.0,
-        "goal_diff": 10.0,
-        "season": "2026-27 English Premier League"
-      }
-    },
-    {
       "rank": 6,
       "id": "337",
       "name": "Brentford",
-      "value": 29.0,
+      "value": 30.0,
       "unit": "pts",
       "meta": {
         "group": "2026-27 English Premier League",
         "wins": 7.0,
         "losses": 3.0,
-        "ties": 8.0,
-        "games_played": 18.0,
+        "ties": 9.0,
+        "games_played": 19.0,
         "goal_diff": 14.0,
         "season": "2026-27 English Premier League"
       }
@@ -127,20 +127,52 @@
       "rank": 8,
       "id": "362",
       "name": "Aston Villa",
-      "value": 28.0,
+      "value": 29.0,
       "unit": "pts",
       "meta": {
         "group": "2026-27 English Premier League",
         "wins": 7.0,
         "losses": 4.0,
-        "ties": 7.0,
-        "games_played": 18.0,
+        "ties": 8.0,
+        "games_played": 19.0,
         "goal_diff": 5.0,
         "season": "2026-27 English Premier League"
       }
     },
     {
       "rank": 9,
+      "id": "306",
+      "name": "Hull City",
+      "value": 28.0,
+      "unit": "pts",
+      "meta": {
+        "group": "2026-27 English Premier League",
+        "wins": 7.0,
+        "losses": 5.0,
+        "ties": 7.0,
+        "games_played": 19.0,
+        "goal_diff": 2.0,
+        "season": "2026-27 English Premier League"
+      }
+    },
+    {
+      "rank": 10,
+      "id": "349",
+      "name": "AFC Bournemouth",
+      "value": 27.0,
+      "unit": "pts",
+      "meta": {
+        "group": "2026-27 English Premier League",
+        "wins": 7.0,
+        "losses": 6.0,
+        "ties": 6.0,
+        "games_played": 19.0,
+        "goal_diff": 1.0,
+        "season": "2026-27 English Premier League"
+      }
+    },
+    {
+      "rank": 11,
       "id": "361",
       "name": "Newcastle United",
       "value": 26.0,
@@ -152,38 +184,6 @@
         "ties": 5.0,
         "games_played": 18.0,
         "goal_diff": 3.0,
-        "season": "2026-27 English Premier League"
-      }
-    },
-    {
-      "rank": 10,
-      "id": "349",
-      "name": "AFC Bournemouth",
-      "value": 26.0,
-      "unit": "pts",
-      "meta": {
-        "group": "2026-27 English Premier League",
-        "wins": 7.0,
-        "losses": 6.0,
-        "ties": 5.0,
-        "games_played": 18.0,
-        "goal_diff": 1.0,
-        "season": "2026-27 English Premier League"
-      }
-    },
-    {
-      "rank": 11,
-      "id": "306",
-      "name": "Hull City",
-      "value": 25.0,
-      "unit": "pts",
-      "meta": {
-        "group": "2026-27 English Premier League",
-        "wins": 6.0,
-        "losses": 5.0,
-        "ties": 7.0,
-        "games_played": 18.0,
-        "goal_diff": 1.0,
         "season": "2026-27 English Premier League"
       }
     },
@@ -207,15 +207,15 @@
       "rank": 13,
       "id": "393",
       "name": "Nottingham Forest",
-      "value": 19.0,
+      "value": 22.0,
       "unit": "pts",
       "meta": {
         "group": "2026-27 English Premier League",
-        "wins": 4.0,
+        "wins": 5.0,
         "losses": 7.0,
         "ties": 7.0,
-        "games_played": 18.0,
-        "goal_diff": -6.0,
+        "games_played": 19.0,
+        "goal_diff": -5.0,
         "season": "2026-27 English Premier League"
       }
     },
@@ -237,24 +237,24 @@
     },
     {
       "rank": 15,
-      "id": "366",
-      "name": "Sunderland",
+      "id": "360",
+      "name": "Manchester United",
       "value": 17.0,
       "unit": "pts",
       "meta": {
         "group": "2026-27 English Premier League",
         "wins": 4.0,
-        "losses": 9.0,
+        "losses": 10.0,
         "ties": 5.0,
-        "games_played": 18.0,
-        "goal_diff": -11.0,
+        "games_played": 19.0,
+        "goal_diff": -12.0,
         "season": "2026-27 English Premier League"
       }
     },
     {
       "rank": 16,
-      "id": "360",
-      "name": "Manchester United",
+      "id": "366",
+      "name": "Sunderland",
       "value": 17.0,
       "unit": "pts",
       "meta": {
@@ -276,15 +276,31 @@
       "meta": {
         "group": "2026-27 English Premier League",
         "wins": 5.0,
-        "losses": 12.0,
+        "losses": 13.0,
         "ties": 1.0,
-        "games_played": 18.0,
-        "goal_diff": -21.0,
+        "games_played": 19.0,
+        "goal_diff": -22.0,
         "season": "2026-27 English Premier League"
       }
     },
     {
       "rank": 18,
+      "id": "384",
+      "name": "Crystal Palace",
+      "value": 14.0,
+      "unit": "pts",
+      "meta": {
+        "group": "2026-27 English Premier League",
+        "wins": 3.0,
+        "losses": 11.0,
+        "ties": 5.0,
+        "games_played": 19.0,
+        "goal_diff": -18.0,
+        "season": "2026-27 English Premier League"
+      }
+    },
+    {
+      "rank": 19,
       "id": "370",
       "name": "Fulham",
       "value": 13.0,
@@ -292,26 +308,10 @@
       "meta": {
         "group": "2026-27 English Premier League",
         "wins": 2.0,
-        "losses": 9.0,
+        "losses": 10.0,
         "ties": 7.0,
-        "games_played": 18.0,
-        "goal_diff": -13.0,
-        "season": "2026-27 English Premier League"
-      }
-    },
-    {
-      "rank": 19,
-      "id": "384",
-      "name": "Crystal Palace",
-      "value": 13.0,
-      "unit": "pts",
-      "meta": {
-        "group": "2026-27 English Premier League",
-        "wins": 3.0,
-        "losses": 11.0,
-        "ties": 4.0,
-        "games_played": 18.0,
-        "goal_diff": -18.0,
+        "games_played": 19.0,
+        "goal_diff": -14.0,
         "season": "2026-27 English Premier League"
       }
     },
@@ -324,10 +324,10 @@
       "meta": {
         "group": "2026-27 English Premier League",
         "wins": 3.0,
-        "losses": 11.0,
+        "losses": 12.0,
         "ties": 4.0,
-        "games_played": 18.0,
-        "goal_diff": -21.0,
+        "games_played": 19.0,
+        "goal_diff": -23.0,
         "season": "2026-27 English Premier League"
       }
     }
@@ -336,7 +336,7 @@
     {
       "name": "ESPN",
       "url": "https://site.web.api.espn.com/apis/v2/sports/soccer/eng.1/standings",
-      "fetched_at": "2027-01-02T14:33:47Z",
+      "fetched_at": "2027-01-02T20:04:07Z",
       "http_status": 200
     }
   ]
